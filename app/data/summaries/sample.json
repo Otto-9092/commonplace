@@ -1,0 +1,310 @@
+{
+ "cards": {
+  "epictetus-golden-sayings:26": {
+   "work": "The Golden Sayings of Epictetus",
+   "author": "Epictetus",
+   "pool": "stoics",
+   "summaries": {}
+  },
+  "seneca-letters:1030": {
+   "work": "Moral Letters to Lucilius",
+   "author": "Seneca",
+   "pool": "stoics",
+   "summaries": {}
+  },
+  "epictetus-discourses:697": {
+   "work": "The Discourses of Epictetus",
+   "author": "Epictetus",
+   "pool": "stoics",
+   "summaries": {}
+  },
+  "marcus-aurelius-meditations:416": {
+   "work": "The Meditations (Thoughts) of Marcus Aurelius",
+   "author": "Marcus Aurelius",
+   "pool": "stoics",
+   "summaries": {}
+  },
+  "seneca-letters:408": {
+   "work": "Moral Letters to Lucilius",
+   "author": "Seneca",
+   "pool": "stoics",
+   "summaries": {}
+  },
+  "seneca-letters:512": {
+   "work": "Moral Letters to Lucilius",
+   "author": "Seneca",
+   "pool": "stoics",
+   "summaries": {}
+  },
+  "epictetus-discourses:626": {
+   "work": "The Discourses of Epictetus",
+   "author": "Epictetus",
+   "pool": "stoics",
+   "summaries": {}
+  },
+  "epictetus-golden-sayings:234": {
+   "work": "The Golden Sayings of Epictetus",
+   "author": "Epictetus",
+   "pool": "stoics",
+   "summaries": {}
+  },
+  "cicero-friendship-old-age:200": {
+   "work": "On Friendship and On Old Age",
+   "author": "Cicero",
+   "pool": "stoics",
+   "summaries": {}
+  },
+  "epictetus-discourses:698": {
+   "work": "The Discourses of Epictetus",
+   "author": "Epictetus",
+   "pool": "stoics",
+   "summaries": {}
+  },
+  "seneca-dialogues:221": {
+   "work": "Minor Dialogues (incl. On the Shortness of Life, On Anger, On the Happy Life)",
+   "author": "Seneca",
+   "pool": "stoics",
+   "summaries": {}
+  },
+  "seneca-dialogues:129": {
+   "work": "Minor Dialogues (incl. On the Shortness of Life, On Anger, On the Happy Life)",
+   "author": "Seneca",
+   "pool": "stoics",
+   "summaries": {}
+  },
+  "seneca-dialogues:334": {
+   "work": "Minor Dialogues (incl. On the Shortness of Life, On Anger, On the Happy Life)",
+   "author": "Seneca",
+   "pool": "stoics",
+   "summaries": {}
+  },
+  "cicero-on-duties:340": {
+   "work": "On Duties (De Officiis)",
+   "author": "Cicero",
+   "pool": "stoics",
+   "summaries": {}
+  },
+  "epictetus-enchiridion:48": {
+   "work": "The Enchiridion (Manual)",
+   "author": "Epictetus",
+   "pool": "stoics",
+   "summaries": {}
+  },
+  "cicero-on-duties:399": {
+   "work": "On Duties (De Officiis)",
+   "author": "Cicero",
+   "pool": "stoics",
+   "summaries": {}
+  },
+  "marcus-aurelius-meditations:359": {
+   "work": "The Meditations (Thoughts) of Marcus Aurelius",
+   "author": "Marcus Aurelius",
+   "pool": "stoics",
+   "summaries": {}
+  },
+  "cicero-on-duties:395": {
+   "work": "On Duties (De Officiis)",
+   "author": "Cicero",
+   "pool": "stoics",
+   "summaries": {}
+  },
+  "marcus-aurelius-meditations:440": {
+   "work": "The Meditations (Thoughts) of Marcus Aurelius",
+   "author": "Marcus Aurelius",
+   "pool": "stoics",
+   "summaries": {}
+  },
+  "epictetus-golden-sayings:200": {
+   "work": "The Golden Sayings of Epictetus",
+   "author": "Epictetus",
+   "pool": "stoics",
+   "summaries": {}
+  },
+  "tacitus-annals:229": {
+   "work": "The Annals",
+   "author": "Tacitus",
+   "pool": "history",
+   "summaries": {}
+  },
+  "thucydides-war:1338": {
+   "work": "History of the Peloponnesian War",
+   "author": "Thucydides",
+   "pool": "history",
+   "summaries": {}
+  },
+  "gibbon-decline-fall-1:559": {
+   "work": "The History of the Decline and Fall of the Roman Empire, Vol. 1",
+   "author": "Edward Gibbon",
+   "pool": "history",
+   "summaries": {}
+  },
+  "herodotus-histories:1007": {
+   "work": "The History of Herodotus",
+   "author": "Herodotus",
+   "pool": "history",
+   "summaries": {}
+  },
+  "plutarch-lives:1430": {
+   "work": "Plutarch's Lives",
+   "author": "Plutarch",
+   "pool": "history",
+   "summaries": {}
+  },
+  "plutarch-lives:3358": {
+   "work": "Plutarch's Lives",
+   "author": "Plutarch",
+   "pool": "history",
+   "summaries": {}
+  },
+  "suetonius-caesars:78": {
+   "work": "The Lives of the Twelve Caesars",
+   "author": "Suetonius",
+   "pool": "history",
+   "summaries": {}
+  },
+  "tacitus-annals:125": {
+   "work": "The Annals",
+   "author": "Tacitus",
+   "pool": "history",
+   "summaries": {}
+  },
+  "federalist-papers:1093": {
+   "work": "The Federalist Papers",
+   "author": "Alexander Hamilton, James Madison, John Jay",
+   "pool": "history",
+   "summaries": {}
+  },
+  "gibbon-decline-fall-1:243": {
+   "work": "The History of the Decline and Fall of the Roman Empire, Vol. 1",
+   "author": "Edward Gibbon",
+   "pool": "history",
+   "summaries": {}
+  },
+  "livy-rome-1-8:248": {
+   "work": "The History of Rome, Books 1–8",
+   "author": "Livy",
+   "pool": "history",
+   "summaries": {}
+  },
+  "suetonius-caesars:209": {
+   "work": "The Lives of the Twelve Caesars",
+   "author": "Suetonius",
+   "pool": "history",
+   "summaries": {}
+  },
+  "augustine-confessions:457": {
+   "work": "The Confessions",
+   "author": "Saint Augustine",
+   "pool": "harvard",
+   "summaries": {}
+  },
+  "augustine-confessions:170": {
+   "work": "The Confessions",
+   "author": "Saint Augustine",
+   "pool": "harvard",
+   "summaries": {}
+  },
+  "plato-apology:55": {
+   "work": "Apology",
+   "author": "Plato",
+   "pool": "harvard",
+   "summaries": {}
+  },
+  "bacon-essays:164": {
+   "work": "Essays, Civil and Moral",
+   "author": "Francis Bacon",
+   "pool": "harvard",
+   "summaries": {}
+  },
+  "plato-phaedo:47": {
+   "work": "Phaedo",
+   "author": "Plato",
+   "pool": "harvard",
+   "summaries": {}
+  },
+  "bacon-essays:159": {
+   "work": "Essays, Civil and Moral",
+   "author": "Francis Bacon",
+   "pool": "harvard",
+   "summaries": {}
+  },
+  "hc10-the-wealth-of-nations:1337": {
+   "work": "The Wealth of Nations",
+   "author": "Adam Smith",
+   "pool": "harvard_ocr",
+   "summaries": {}
+  },
+  "hc44-psalms:186": {
+   "work": "Psalms",
+   "author": "The Bible",
+   "pool": "harvard_ocr",
+   "summaries": {}
+  },
+  "hc23-two-years-before-the-mast:373": {
+   "work": "Two Years Before the Mast",
+   "author": "Richard Henry Dana Jr.",
+   "pool": "harvard_ocr",
+   "summaries": {}
+  },
+  "hc14-don-quixote:713": {
+   "work": "Don Quixote",
+   "author": "Miguel de Cervantes",
+   "pool": "harvard_ocr",
+   "summaries": {}
+  },
+  "hc17-folk-lore-and-fable-aesop-grimm-andersen:598": {
+   "work": "Folk-Lore and Fable: Aesop, Grimm, Andersen",
+   "author": "Aesop; the Brothers Grimm; Hans Christian Andersen",
+   "pool": "harvard_ocr",
+   "summaries": {}
+  },
+  "hc24-on-the-revolution-in-france:35": {
+   "work": "On the Revolution in France",
+   "author": "Edmund Burke",
+   "pool": "harvard_ocr",
+   "summaries": {}
+  },
+  "hc48-thoughts-and-minor-works:173": {
+   "work": "Thoughts and Minor Works",
+   "author": "Blaise Pascal",
+   "pool": "harvard_ocr",
+   "summaries": {}
+  },
+  "hc16-stories-from-the-thousand-and-one-nights:1035": {
+   "work": "Stories from the Thousand and One Nights",
+   "author": "Anonymous",
+   "pool": "harvard_ocr",
+   "summaries": {}
+  },
+  "hc38-the-germ-theory:19": {
+   "work": "The Germ Theory",
+   "author": "Louis Pasteur",
+   "pool": "harvard_ocr",
+   "summaries": {}
+  },
+  "hc06-poems-and-songs:525": {
+   "work": "Poems and Songs",
+   "author": "Robert Burns",
+   "pool": "harvard_ocr",
+   "summaries": {}
+  },
+  "hc49-beowulf:78": {
+   "work": "Beowulf",
+   "author": "Anonymous",
+   "pool": "harvard_ocr",
+   "summaries": {}
+  },
+  "hc39-preface-to-lyrical-ballads-l8oo:20": {
+   "work": "Preface: TO LYRICAL BALLADS (l8oo)",
+   "author": "William Wordsworth",
+   "pool": "harvard_ocr",
+   "summaries": {}
+  }
+ },
+ "usage": {},
+ "models": {
+  "claude-haiku-5-5": "Haiku 5.5",
+  "claude-sonnet-5-5": "Sonnet 5.5",
+  "claude-opus-5-5": "Opus 5.5"
+ }
+}
