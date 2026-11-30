@@ -58,6 +58,12 @@ const workById = id => catalog.works.find(w => w.id === id);
 async function cardsOf(workId) {
   if (!cardCache.has(workId)) cardCache.set(workId, getJSON(`${DATA}cards/${workId}.json`)
     .then(d => Array.isArray(d) ? d : d.cards.map(c => ({ ...d.meta, ...c })))   // each card gets author, work, translator, source, rights
+    .then(async cards => {
+      // optional AI "modern reading" for this work (data/summaries/<work>.json); the passage itself is never changed
+      const sm = await getJSON(`${DATA}summaries/${workId}.json`).catch(() => null);
+      if (sm) cards.forEach(c => { const m = sm.cards?.[c.id]; if (m) c.modern = { ...m, model: sm.model_label }; });
+      return cards;
+    })
     .catch(e => { cardCache.delete(workId); throw e; }));
   return cardCache.get(workId);
 }
@@ -134,6 +140,12 @@ function lvMatch(card) {
   return null;
 }
 
+function modernHTML(plain, today, model, open = false) {
+  return `<details class="modern"${open ? " open" : ""}><summary>Modern reading <span class="ai-tag">AI · ${esc(model || "")}</span></summary>
+    ${plain ? `<p><b>In plain English.</b> ${esc(plain)}</p>` : ""}${today ? `<p><b>Use it today.</b> ${esc(today)}</p>` : ""}
+    <p class="small muted">Written by an AI model from the passage above. The original text is what the author wrote.</p></details>`;
+}
+
 function cardHTML(card, opts = {}) {
   const saved = !!state.saves[card.id];
   const note = state.notes[card.id]?.text;
@@ -147,6 +159,7 @@ function cardHTML(card, opts = {}) {
     <h2 class="card-title">${esc(card.title)}</h2>
     <div class="passage${clamp}">${paras(card.text)}</div>
     ${clamp ? `<button class="more-btn" data-act="expand">Read more</button>` : ""}
+    ${card.modern ? modernHTML(card.modern.plain_english, card.modern.use_today, card.modern.model) : ""}
     ${note ? `<div class="note">${esc(note)}</div>` : ""}
     ${card.tags?.length ? `<div class="tags">${card.tags.map(t => `<a class="tag" href="#/search?theme=${enc(t)}">${esc(t)}</a>`).join("")}</div>` : ""}
     <div class="provenance">${rightsBadge(card.rights)}${tr}${tr ? " · " : ""}${card.rights?.ocr ? `<span title="Text from the OCR of the 1909–10 printed volume; may contain scanning errors">scan text</span> · ` : ""}<a href="${esc(card.source_url)}" target="_blank" rel="noopener">source</a></div>
@@ -321,6 +334,7 @@ const routes = [
   [/^#\/pod\/(\d+)$/, podcastView, null, "listen"],
   [/^#\/search/, searchView, "Search", "search"],
   [/^#\/settings$/, settingsView, "Settings", null],
+  [/^#\/sample$/, sampleView, "Summary sample", null],
 ];
 function query() { const q = location.hash.split("?")[1] || ""; return Object.fromEntries(new URLSearchParams(q)); }
 function setTitle(t) { $("#screenTitle").textContent = t; document.title = t === "Commonplace" ? t : `${t} · Commonplace`; }
@@ -769,6 +783,31 @@ async function podcastView({ params: [i] }) {
   $("#rm").onclick = () => { if (confirm(`Remove ${f.title}?`)) { state.feeds.splice(Number(i), 1); save(); location.hash = "#/listen"; } };
 }
 
+/* ------------------------------------------------------------------ AI SUMMARY SAMPLE (compare models) */
+async function sampleView() {
+  const d = await getJSON(DATA + "summaries/sample.json").catch(() => null);
+  if (!d) { view.innerHTML = `<div class="empty">No sample yet. It appears here after <code>python pipeline/summarize.py --sample</code> runs.</div>`; return; }
+  await loadLibrivox();
+  const models = Object.keys(d.models || {});
+  const cost = Object.values(d.usage || {}).map(u => `<li><b>${esc(u.label)}</b>: whole library ≈ $${u.full_library_batch_usd} with the batch discount (sample cost $${u.sample_cost_usd})</li>`).join("");
+  const blocks = [];
+  for (const id of Object.keys(d.cards)) {
+    const card = await cardById(id).catch(() => null);
+    if (!card) continue;
+    const e = d.cards[id];
+    // shuffle model order per card so the position doesn't give the model away
+    const order = [...models].sort((a, b) => (hash32(id + a) % 97) - (hash32(id + b) % 97));
+    const versions = order.map((m, i) => {
+      const s = e.summaries[m] || {};
+      return `<div class="version"><div class="eyebrow">Version ${"ABC"[i]} <span class="reveal" data-model="${esc(d.models[m])}">· tap to reveal model</span>${s.words ? ` · ${s.words} words` : ""}</div>
+        ${s.error ? `<p class="muted">No summary (${esc(s.error)})</p>` : `<p><b>In plain English.</b> ${esc(s.plain_english || "")}</p><p><b>Use it today.</b> ${esc(s.use_today || "")}</p>`}</div>`;
+    }).join("");
+    blocks.push(cardHTML(card, { full: true }) + `<div class="compare">${versions}</div>`);
+  }
+  view.innerHTML = `<div class="banner small">Each card was summarized by three models. The A/B/C order is shuffled on every card; tap “reveal” to see which model wrote it.<ul>${cost}</ul></div>` + blocks.join("");
+  view.querySelectorAll(".reveal").forEach(el => el.onclick = () => { el.textContent = "· " + el.dataset.model; });
+}
+
 /* ------------------------------------------------------------------ SETTINGS */
 function applySettings() {
   const s = state.settings;
@@ -794,6 +833,9 @@ async function settingsView() {
     <button class="btn block" id="dl">Download whole library for offline</button><p class="small muted" id="dlst"></p>
     <h3>Backup</h3>
     <div class="btn-row"><button class="btn" id="exp">Export backup</button><label class="btn" style="margin:0">Import backup<input type="file" id="imp" accept="application/json,.json" hidden></label></div>
+    <h3>AI modern readings</h3>
+    <p class="small muted">Optional plain-English summaries shown under a passage, never instead of it.</p>
+    <a class="btn block" href="#/sample">Compare the 50-card sample</a>
     <h3>About the texts</h3>
     <p class="small muted">Every text is public domain in the U.S. (original and translation published before 1930) unless marked otherwise. Each card shows its rights status, translator and source. Built ${esc(catalog.generated)} · ${catalog.works.length} works · ${catalog.works.reduce((a, w) => a + w.cards, 0).toLocaleString()} cards.</p>`;
   view.querySelectorAll("[data-th]").forEach(b => b.onclick = () => { s.theme = b.dataset.th; save(); applySettings(); route(); });

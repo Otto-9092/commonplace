@@ -157,3 +157,13 @@ details summary { cursor: pointer; font-weight: 600; padding: 8px 0; }
 .ep { padding: 12px 0; border-bottom: 1px solid var(--line); }
 .ep .t { font-weight: 600; }
 .ep .d { font-size: 14px; color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+
+/* ---------- AI modern reading */
+.modern { background: var(--surface-2); border-radius: 10px; padding: 8px 12px; margin: 4px 0 10px; font-size: 16px; }
+.modern summary { font-weight: 650; cursor: pointer; }
+.modern p { margin: 6px 0; }
+.ai-tag { font-size: 11px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-3); margin-left: 6px; }
+.compare { margin: -8px 0 22px; }
+.version { background: var(--surface-2); border-radius: 12px; padding: 10px 14px; margin: 8px 0; font-size: 16px; }
+.version p { margin: 6px 0; }
+.reveal { color: var(--ink-3); text-transform: none; letter-spacing: 0; font-weight: 600; cursor: pointer; }
