@@ -1,0 +1,1138 @@
+{
+ "cards": {
+  "epictetus-golden-sayings:26": {
+   "work": "The Golden Sayings of Epictetus",
+   "author": "Epictetus",
+   "pool": "stoics",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Epictetus describes a man who vowed to live by his principles, then the moment he reached the city and got an imperial dispatch, dropped every resolution and piled on more duties. Epictetus says he would love to remind him of his earlier promise. He clarifies that he is not against active public life; the real difference is that most people spend their days calculating how to profit from goods and land, while a thinking person should first understand how the world is run, where reason fits in it, and what their own true good and harm are.",
+     "use_today": "When a new demand or opportunity arrives at work, pause before saying yes and ask whether it fits the priorities you already set. Write those priorities down, so when a new request arrives you can check it against them instead of letting urgency decide for you.",
+     "words": 143
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Epictetus mocks a man who vowed to live wisely, then dropped every resolution the moment a letter from the Emperor arrived, and has been swamped with duties ever since. He adds that he is no enemy of active life. But most people's busyness is only scheming for profit. A rational being should instead study how the world is ordered, his place in it, and what truly counts as good or bad for him.",
+     "use_today": "Notice which new demand makes you abandon your own plans, such as a boss's email or a client's urgent ask. Before reacting, write down one priority and a clear reason for it, so busyness doesn't quietly replace what actually matters.",
+     "words": 113
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Epictetus describes a man who vowed to live quietly, but forgot his resolutions the moment an imperial letter arrived and has been piling up affairs ever since. Epictetus isn't against an active life; the difference is focus. Most people spend their days scheming for profit, while he urges learning how the world is ordered, what a reasoning person's place in it is, and where real good and evil lie.",
+     "use_today": "Write down your priorities before a promotion offer or big opportunity arrives. When it comes, reread them and ask whether accepting serves those values or just adds more busyness.",
+     "words": 98
+    }
+   }
+  },
+  "seneca-letters:1030": {
+   "work": "Moral Letters to Lucilius",
+   "author": "Seneca",
+   "pool": "stoics",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Seneca marvels at nature's visible order: the sun rising and setting, the heavens turning, the stars moving, eclipses, and sudden lights in the sky. Nature displays these openly overhead. But she buried gold, silver, and iron, as if they were too dangerous to leave in our care, since precious metals breed conflict. The passage contrasts nature's open, harmless wonders with the hidden, troublesome wealth that people dig up and fight over.",
+     "use_today": "Notice what you chase. Much of the trouble people face comes from wanting money and possessions that stir greed and quarrels, while free, shared things like daylight, the sky, and the seasons cost nothing and bring no rivalry. Before a costly goal, ask whether it will bring peace or conflict.",
+     "words": 121
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Seneca describes what Nature openly gave humanity: the sun's rising and setting, the turning heavens, the slow yet swift stars, eclipses, meteors and other sudden wonders in the sky. All of this she placed above our heads, for everyone to see. Gold, silver, and the iron that wars over them, she buried underground, as if too dangerous to leave in our hands.",
+     "use_today": "Notice where your attention and effort go. The best things (sunsets, sleep, friendships, a walk) are free and in plain sight, while the things people fight over, like money and status, are what cause strife. Before chasing a raise or a rivalry, spend a few minutes outside looking up, and reset your sense of value.",
+     "words": 117
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Seneca says Nature placed her true wonders in plain view overhead: sunrise and sunset, day and night, the vast, swift orbits of the stars, regular eclipses, and sudden sights like meteors and silent flashes of light. But gold, silver, and the iron used to fight over them she buried underground, as if they were too dangerous to trust us with. The point: what is truly valuable is freely displayed, while what breeds greed was hidden.",
+     "use_today": "When you feel pulled to chase more money or possessions, take ten minutes outside at dusk or under the night sky. Notice what is free and abundant, then ask whether the thing you are chasing is worth the conflict it brings.",
+     "words": 116
+    }
+   }
+  },
+  "epictetus-discourses:697": {
+   "work": "The Discourses of Epictetus",
+   "author": "Epictetus",
+   "pool": "stoics",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Epictetus asks what greater punishment there is for an untaught person than to be grieved, to lament, to envy and to be constantly disappointed and unhappy. He asks how one could free oneself from this. His answer is to drop desire entirely, direct aversion only at what lies within our control, and let go of things outside us such as body, property, reputation, power and status. Otherwise we stay enslaved to others. He closes by telling the reader to keep Cleanthes' words ready.",
+     "use_today": "Next time you feel stuck in envy or disappointment, list what is actually in your control, such as your effort, your words and your response, and put your energy there. Let go of outcomes like promotions, others' opinions or a rival's success that you cannot command.",
+     "words": 129
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Epictetus says the real punishment for those who ignore wisdom is a life of grief, envy, complaint and disappointment. The cure, he says, is to stop craving things outside your control, and to avoid only what you can actually influence. Body, money, reputation, power and even your books can be taken or blocked by others, so attaching your happiness to them makes you a slave. He then points to Cleanthes' words as a reminder to accept fate.",
+     "use_today": "Before a stressful situation, such as a layoff rumor, a performance review or a social media pile-on, sort your worries into what you control (your effort, your reaction) and what you don't (others' opinions, outcomes). Put your energy only into the first list.",
+     "words": 120
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Epictetus says the real punishment for someone who ignores how life works isn't external: it's grief, envy, disappointment and misery. The way out is to drop desire for outside things, reserve aversion for what's in your control, and let go of attachment to body, money, reputation, books, busyness, power or obscurity. Cling to any of these and you become dependent on others. He then points to a saying of Cleanthes to keep handy.",
+     "use_today": "When you feel envy or disappointment at work, ask what you were attached to: a title, praise, a raise. Shift your effort to what you control, like your preparation and conduct.",
+     "words": 104
+    }
+   }
+  },
+  "marcus-aurelius-meditations:416": {
+   "work": "The Meditations (Thoughts) of Marcus Aurelius",
+   "author": "Marcus Aurelius",
+   "pool": "stoics",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Marcus says that everything we are made of eventually breaks down and returns to the universal order of nature, whether through dispersal or through fire and endless change. Your body is not the same material you were born with; it was built up recently from food and air, and that new material is what changes. The part your mother gave you is not what is shifting. Even if that original part is tied closely to the changing part, that doesn't undermine the point.",
+     "use_today": "Remember that your body is constantly renewed, so worries about aging, illness or appearance can be held more lightly. Accepting that change is natural can ease fear about getting older and help you focus on looking after the body you have now.",
+     "words": 125
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Marcus says death is just matter breaking up or changing form, with its parts returning to the universe's governing reason, whether that reason is burned up periodically or endlessly renewed. Your body's material isn't truly yours from birth; it was added recently through food and air. What changes at death is that borrowed stuff, not the self your mother bore.",
+     "use_today": "When you fear loss or change, remember that your body, job titles, and possessions are all on loan and constantly turning over. Hold them loosely, and put your energy into your character and choices, which are truly yours.",
+     "words": 98
+    },
+    "claude-opus-5-5": {
+     "plain_english": "At death, the body's elements either scatter or turn back into earth and air, returning to the universe, whether the cosmos ends in fire or keeps renewing itself. Don't think your physical matter has been yours since birth; it was built up recently from food and breath. That borrowed stuff is what changes and dissolves, not your essential self. Even if the two seem tightly bound together, the point still holds.",
+     "use_today": "When aging or illness unsettles you, remember your body is constantly replaced material on loan. Put your sense of self in your character and choices rather than in your looks or physical condition.",
+     "words": 104
+    }
+   }
+  },
+  "seneca-letters:408": {
+   "work": "Moral Letters to Lucilius",
+   "author": "Seneca",
+   "pool": "stoics",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Seneca says that even a brave, untroubled person can feel a sudden jolt of shock or dizziness at something frightening, like a threatening scene, a sudden shape in the dark, or standing at a cliff edge. Those reactions are natural bodily responses that reason can't fully stop, and they are not the same as fear. Some courageous people can face their own bloodshed but faint at the sight of others' wounds, and some would rather be struck than watch it happen.",
+     "use_today": "When you feel a flinch or a jolt before a hard meeting or bad news, you don't have to read it as cowardice or a sign you're failing. Notice the reaction, let it pass, and then act on your judgment anyway.",
+     "words": 122
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "After a frightening dark passage, Seneca admits he felt a jolt and a change in himself, though not real fear. He says even a person fortune can't shake will shiver and turn pale. Some bodily reactions, like frowning at danger, flinching at surprises, or dizziness at a cliff edge, are natural and can't be argued away. They are not cowardice. Brave people may still faint at the sight of blood.",
+     "use_today": "Don't judge yourself for a racing heart or shaky hands before a big presentation, a hard talk, or a medical visit. These reactions are normal, not proof you lack courage. Acknowledge them, breathe, and act anyway.",
+     "words": 106
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Passing through a dark tunnel, Seneca felt a jolt of unease. He says even a truly wise person, beyond fortune's reach, would feel such jolts. Some reactions are built into the body: frowning at grim sights, flinching at sudden shocks, dizziness at a cliff edge, fainting at blood. These aren't fear or cowardice, just nature, and reason can't fully switch them off.",
+     "use_today": "When your heart pounds before a presentation or you wince at a hospital visit, don't read it as weakness. Accept the reflex, then judge yourself by what you choose to do next.",
+     "words": 94
+    }
+   }
+  },
+  "seneca-letters:512": {
+   "work": "Moral Letters to Lucilius",
+   "author": "Seneca",
+   "pool": "stoics",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Seneca argues that virtue is simply right reasoning, and that every virtue is a right reason. Right reasons are equally right, so the good actions that come from them are equally good, whatever their size or visibility. A big heroic deed and a small kind act are equal as virtuous acts. Likewise, all good people are equal in their goodness, even though they differ in age, looks, wealth, status, or fame.",
+     "use_today": "When you judge yourself against others at work or online, remember that a quiet, honest job done well counts as much as a visible success. Measure your conduct by whether your reasons were sound, not by your title, income, or audience.",
+     "words": 112
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Seneca argues that virtue is simply right reason, and right reasons are all equally right. So honourable actions are equal too, whatever their size or glamour: the circumstances may be grand or humble, but the goodness is the same. Likewise, good men are equal as good men, even if they differ in age, looks, wealth, or fame.",
+     "use_today": "Don't rank your character by visibility. Honest work on an unnoticed task, or fairness toward someone who can't repay you, counts as much as a headline achievement. Judge yourself and others by the quality of choices, not status or audience.",
+     "words": 97
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Seneca argues that virtue is simply right reason, and since right reason is either right or not, all virtues are equal. So are all honourable actions: their circumstances differ, grand or humble, broad or narrow, but what makes them good is the same. Likewise, good people are equal as good people, despite differences in age, looks, wealth, or fame.",
+     "use_today": "When you judge your own day, ask whether you acted rightly, not how impressive the stage was. Handling a small customer complaint with integrity counts as much as a big boardroom decision.",
+     "words": 91
+    }
+   }
+  },
+  "epictetus-discourses:626": {
+   "work": "The Discourses of Epictetus",
+   "author": "Epictetus",
+   "pool": "stoics",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "A slave longs for freedom because he thinks freedom will end all his troubles. Epictetus points out that once freed, the man has no home, no food, and no one to support him, so he goes looking for a rich patron to flatter, or works at hard labor, sometimes ending up in worse servitude than before. Even if he gets rich without knowing what is truly good, he falls into some desire and longs to be a slave again. The lesson is that outward circumstances such as legal status do not by themselves bring freedom or happiness.",
+     "use_today": "Before pinning hopes on a big change, such as a new job, a move, or a windfall, ask whether you have the inner judgment to handle it well. Many people chase a new situation expecting relief, then find the same anxieties follow them, so it helps to work on your own habits of mind first.",
+     "words": 152
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Epictetus describes a slave who thinks release will bring instant happiness: no worries, equal to everyone, free to go anywhere. Once freed, though, he has no food or income, so he flatters people for a meal or does brutal work, ending up in a worse bondage. Even if he gets rich, he lacks understanding of what is truly good, becomes enslaved to a passion, and wishes he were a slave again.",
+     "use_today": "Before chasing a change like quitting a job, retiring, or winning money, ask what you'll actually do with the freedom. Freedom from a boss means little if you're still ruled by cravings, status-hunger, or fear. Build judgment and self-discipline first.",
+     "words": 111
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Epictetus says a slave longs for freedom, imagining it will bring instant happiness, equality, and the ability to go anywhere. But once freed, he has no food, so he flatters patrons for meals, takes brutal labor, or finds a worse dependency. Even if he gets rich, lacking any real understanding of what is good, he becomes enslaved to a love affair and wishes he were a slave again. Outward freedom alone doesn't make anyone free.",
+     "use_today": "Before chasing a big external change, like quitting a job, a raise, or retirement, ask what specific problem it solves. If your habits, fears, or cravings will come along, expect new chains. Work on those inner patterns alongside the outward move.",
+     "words": 116
+    }
+   }
+  },
+  "epictetus-golden-sayings:234": {
+   "work": "The Golden Sayings of Epictetus",
+   "author": "Epictetus",
+   "pool": "stoics",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "The hymn says nothing happens in the world, on land, sea, or sky, that is not part of God's ordering, except the foolish and wicked deeds of people. God can turn disorder into harmony and hatred into love, and weaves good and evil into one supreme reason. Yet many people ignore this universal law: some chase ambition, some chase wealth, some chase pleasure, and all drift from living rightly.",
+     "use_today": "When a project or relationship goes badly, ask whether you are chasing ambition, money, or comfort at the cost of doing what is right. Checking your motives against your values can redirect your effort.",
+     "words": 103
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "This part of Cleanthes' hymn to Zeus says nothing happens in the universe without God, except what fools and sinners do. God turns disorder into harmony and hatred into love, fitting good and evil into one rational order. Yet the wicked ignore this universal law, each chasing ambition, money, or pleasure instead of living nobly.",
+     "use_today": "When life feels chaotic or unfair, ask whether you're resisting how things actually are. Before chasing a promotion, a bigger paycheck, or comfort, check whether the goal serves a decent life or merely feeds appetite. Calm acceptance of what you can't change frees energy for acting well.",
+     "words": 102
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Cleanthes praises Zeus as the Reason running through everything: nothing happens apart from it except the deeds of fools and wrongdoers. God can turn discord into harmony and hatred into love, weaving good and bad into one order. Yet the wicked ignore this universal law. Chasing what they think is good, some strive for status, some for money, some for pleasure, all working against the law that would make life noble.",
+     "use_today": "When you feel driven, ask which pull is steering you: ambition, money, or comfort. Then check whether the choice fits a steady principle you would endorse calmly, not just the craving of the moment.",
+     "words": 105
+    }
+   }
+  },
+  "cicero-friendship-old-age:200": {
+   "work": "On Friendship and On Old Age",
+   "author": "Cicero",
+   "pool": "stoics",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Cicero argues that wise people face death more calmly than foolish ones, because a clear-sighted soul sees that death leads to something better. He says he eagerly looks forward to meeting great men of the past, both those he knew and those he has read about. He would refuse even a god's offer to restart life as a baby, comparing it to a runner who has finished the race and would not want to be sent back to the start.",
+     "use_today": "Facing an ending, such as retirement or leaving a job, becomes easier when you judge your life by what you completed rather than what you lost. Reflecting on a full run can help you close chapters with gratitude instead of dread.",
+     "words": 121
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Cicero, speaking as the aged Cato, argues that the wisest people face death most calmly because their clearer vision lets them see they are heading toward something better. He looks forward to meeting the revered fathers and heroes he knew, read about, or wrote about. No one could talk him into starting over; he wouldn't trade old age for a second childhood, just as a runner who has finished the race wouldn't want to go back to the starting gate.",
+     "use_today": "Don't envy your younger self or chase a do-over. Value the finish line you've earned, and let experience and perspective steady you when facing big transitions like retirement, aging, or loss.",
+     "words": 111
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Cato, the speaker, argues that the wisest people face death most calmly, because they see further and sense they are heading somewhere better. He longs to meet the departed fathers of his young listeners, and the great figures he has only read about or written about. No one could pull him back or magically make him young again; having run life's full race, he would refuse to restart it.",
+     "use_today": "When a long chapter ends, such as retirement, a finished career, or children leaving home, treat it as a race completed rather than something to cling to. Look ahead to what comes next.",
+     "words": 102
+    }
+   }
+  },
+  "epictetus-discourses:698": {
+   "work": "The Discourses of Epictetus",
+   "author": "Epictetus",
+   "pool": "stoics",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Epictetus says that if you keep wanting particular outcomes, such as going to Rome, Athens, or even prison, you are setting yourself up for trouble. If you get what you want, you become conceited; if you don't, you become miserable. He urges giving up these fixed wants in favor of real happiness: being free of strong passions and disturbance, and not letting your peace depend on other people. Even a pleasant place like Athens or a busy one like Rome is not the source of that calm.",
+     "use_today": "Before a job interview, a move, or a big purchase, notice when you need one specific result to feel okay. Then name the outcome you prefer, but tie your sense of well-being to how you handle it, not to whether it happens, which lowers the sting of rejection and the hollowness of getting what you wanted.",
+     "words": 143
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Epictetus says to accept wherever fate sends you, whether Rome, exile, Athens, or prison. The moment you fix on a place you must have, you are trapped: if you don't get it you're miserable, and if you do, you become puffed up over something that doesn't deserve it. Athens is pleasant, but a calm mind that depends on no one else is worth far more.",
+     "use_today": "Next time you obsess over a promotion, a city, or a particular outcome, ask whether your peace depends on it. Make your plans, pursue them, but decide in advance you'll be fine either way. Then a rejection or a reassignment stings less, and a win doesn't go to your head.",
+     "words": 115
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Epictetus prays to be led wherever fate sends him: Rome, a barren island of exile, Athens, or prison, and he will go willingly. Once you start craving a particular outcome, like getting to Athens, you're trapped: failure makes you miserable, success makes you smug over something that doesn't deserve it. Athens may be pleasant, but peace of mind, and not depending on anyone, is worth far more.",
+     "use_today": "When hoping for a promotion, transfer, or move, notice when wanting turns into needing. Prepare to do good work whichever way the decision lands, so the outcome can't rattle you.",
+     "words": 97
+    }
+   }
+  },
+  "seneca-dialogues:221": {
+   "work": "Minor Dialogues (incl. On the Shortness of Life, On Anger, On the Happy Life)",
+   "author": "Seneca",
+   "pool": "stoics",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Seneca says we cannot even claim to be fully innocent: we have done, thought, wished for, and encouraged wrong, and we only stayed blameless sometimes because we failed. So we should judge wrongdoers more fairly and not be angry at ourselves, which would leave us angry at everyone. We also should not blame the gods, since suffering comes from the shared condition of mortal life, not their decree. When someone insults us, we should first ask whether we insulted them.",
+     "use_today": "When a colleague criticizes your work or a friend snaps at you, pause and check your own record first. Admitting your own faults makes you less quick to take offense and more patient with others and yourself.",
+     "words": 117
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Seneca says none of us is truly innocent: we've done, thought, wanted, or urged wrong, and some of us stayed clean only because we failed. So we should judge wrongdoers more fairly, accept fair criticism, and avoid raging at ourselves or the gods. Illness and pain are part of being human, not divine punishment. If someone slanders you, remember how often you've slandered others.",
+     "use_today": "Before firing off an angry reply to criticism or gossip, pause and recall a time you said something similar about someone else. That memory often turns anger into patience, and makes it easier to forgive a colleague's mistake or hear feedback without defensiveness.",
+     "words": 107
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Seneca argues that none of us is truly innocent, even by the narrowest standard. We have done, thought, wished for and encouraged wrong, and sometimes stayed innocent only because we failed. Remembering this should make us fairer to others' faults and open to criticism. Don't rage at ourselves or the gods. Suffering comes from the common lot of mortals, and illness is how a frail body eventually lets us leave it. If someone insults you, ask whether you insulted them first, and how often you speak ill of others.",
+     "use_today": "When you hear a coworker criticized you behind your back, pause before reacting. Honestly recall when you last complained about them, or anyone, and let that cool your anger before you respond.",
+     "words": 121
+    }
+   }
+  },
+  "seneca-dialogues:129": {
+   "work": "Minor Dialogues (incl. On the Shortness of Life, On Anger, On the Happy Life)",
+   "author": "Seneca",
+   "pool": "stoics",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Seneca argues that reason should not borrow the help of strong emotions to do its job. Calling anger to fight sloth, or greed to beat fear, just swaps one vice for another, leaving a person ruled by passion. Virtue that depends on vice is unstable, and if reason needs passion to act, it becomes no better than passion itself.",
+     "use_today": "When you need to get something done, rely on clear reasons and habits rather than stirring up anger, anxiety, or greed to push yourself. Motivating yourself with fear or resentment may work briefly but leaves you more restless and easier to manipulate.",
+     "words": 101
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Seneca argues that reason should never recruit wild emotions to help it, since it can only control one passion by setting another against it: fear against anger, anger against laziness, greed against timidity. A mind that is steady only because of its flaws is never truly at rest. If reason can't act without passion's help, it's no better than passion, and passion alone is reckless while reason alone is powerless.",
+     "use_today": "Notice when you rely on a bad motive to get good results, like panic to meet deadlines or anger to stand up for yourself. Build calmer drivers instead: clear priorities, routines, and a firm sense of why the task matters.",
+     "words": 110
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Seneca argues reason should never recruit wild emotions as helpers, since it can't control them and can only check one by setting another against it: fear against anger, anger against laziness, greed against timidity. A mind that is brave only through anger, hardworking only through greed, or calm only through fear is never at peace; it lives under the rule of its passions. And if reason can't act without passion, it becomes no better than passion.",
+     "use_today": "Notice when you rely on anger to confront someone, or anxiety to meet a deadline. Try building the habit from a clear reason instead: write down why the task matters and act on that, calmly.",
+     "words": 111
+    }
+   }
+  },
+  "seneca-dialogues:334": {
+   "work": "Minor Dialogues (incl. On the Shortness of Life, On Anger, On the Happy Life)",
+   "author": "Seneca",
+   "pool": "stoics",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Seneca asks whether we should get angry over tiny sums, like a few coins or a shilling a slave has not accounted for, or over a sick, old moneylender who rages at unpaid pence even on his deathbed. He says that even a huge fortune, dug from mines or hidden in hoards, is not worth a frown from a good person. Such money-anger is so absurd it is almost laughable.",
+     "use_today": "Before getting irritated over a small bill, a lost receipt, or a few dollars a roommate owes, ask whether the amount is really worth the stress, since your peace of mind is worth far more than the money.",
+     "words": 108
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Seneca mocks people who rage over tiny sums. An old man with no heir, near death, fumes over a few coins. A gout-crippled moneylender demands his interest even mid-attack. Seneca says all the world's buried treasure wouldn't be worth a wrinkle on a good man's brow, and the things that make us weep deserve ridicule.",
+     "use_today": "Before getting angry over a billing error, a split restaurant tab, or a late payment, ask what the amount is actually worth compared to your peace and health. If it's small, let it go or settle it calmly.",
+     "words": 93
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Seneca mocks people who explode over tiny sums: a dying, heirless old man raging over a few coins a slave charged him, or a gout-crippled lender who can't even count yet hounds debtors for interest while in agony. Even all the wealth in every mine and buried hoard, he says, wouldn't be worth a good person's frown. The things we weep over deserve laughter.",
+     "use_today": "Next time a small charge, a late repayment, or a billing error makes you furious, ask what the anger is costing you compared with the money involved. Fix it calmly, or let it go.",
+     "words": 98
+    }
+   }
+  },
+  "cicero-on-duties:340": {
+   "work": "On Duties (De Officiis)",
+   "author": "Cicero",
+   "pool": "stoics",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Cicero stages a debate. Antipater argues that natural human bonds of fellowship mean we owe others a share of what we have. The other speaker replies that if fellowship abolished private property, we could never sell anything and would have to give everything away. Cicero then notes the real disagreement: nobody claims an act is wrong yet worth doing because it pays; each side argues either that an act is useful and not wrong, or that it should be avoided because it is wrong.",
+     "use_today": "When a sharp deal tempts you, ask whether it is merely profitable or actually fair. Setting the two questions apart keeps you from excusing a wrong act just because it pays, and from treating ordinary fair trade as if it were theft.",
+     "words": 126
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Cicero stages a debate between two Stoics over a seller who knows something the buyer doesn't. One says nature binds all people together, so he must tell. The other replies that fellowship can't mean no private property, or we'd give everything away. Cicero then notes that neither man defends doing wrong for profit; both agree only the honorable is truly useful, and they argue about whether the act is honorable.",
+     "use_today": "When tempted to hide a flaw in a car you're selling or downplay a risk to a client, ask the honesty question first, not the profit question. Fair dealing doesn't require giving things away, but it does forbid exploiting what the other person can't see.",
+     "words": 115
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Continuing the debate over whether a seller must disclose everything (the grain merchant case), Antipater argues that nature's bonds between people oblige full disclosure. Diogenes replies that those bonds don't abolish private property; otherwise we'd give everything away rather than sell. Cicero notes that neither side says 'it's wrong but profitable, so I'll do it.' One claims the act is advantageous and not wrong; the other says it's wrong and so shouldn't be done.",
+     "use_today": "In a tough business call, don't argue 'it's wrong but worth it.' Ask only whether it is actually wrong. If it is, profit doesn't settle the question.",
+     "words": 101
+    }
+   }
+  },
+  "epictetus-enchiridion:48": {
+   "work": "The Enchiridion (Manual)",
+   "author": "Epictetus",
+   "pool": "stoics",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Epictetus gives three rules for social visits. Don't go to other people's readings or visit powerful people too eagerly. If you do attend, be serious and calm without being rude. Before meeting someone of higher status, imagine how a wise figure like Socrates or Zeno would act, so you know how to behave. When visiting the powerful, expect to be ignored or turned away, and if you must go anyway, accept it without calling the trip a waste. Resenting such treatment shows you are upset by outward things.",
+     "use_today": "Before a meeting with a senior manager or a important client, pick a calm role model and ask how they'd behave, then go in composed. If the appointment falls through or they seem distracted, don't treat the wasted trip as an insult; judge it by whether you did your part well.",
+     "words": 139
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Epictetus gives advice on social outings. Don't rush to attend other people's readings or performances, and if you go, stay composed and be agreeable. Before meeting someone important, imagine how a wise person would act. Before visiting the powerful, expect to be turned away or ignored; if duty still requires the visit, accept whatever happens without complaining it was a waste.",
+     "use_today": "Before a networking event or a meeting with a senior executive, expect delays, brush-offs, or a distracted audience, and decide in advance how you'll carry yourself. If it goes badly, you won't feel cheated. Let your own conduct, not their response, define success.",
+     "words": 104
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Don't rush to attend people's public readings, but if you go, stay composed and don't be unpleasant. Before meeting someone important, ask how Socrates or Zeno would act, and you'll handle it well. Before visiting powerful people, expect to be kept waiting, turned away, or ignored. If duty still requires going, accept whatever happens and don't complain it wasn't worth it; that complaint shows you're upset by things outside your control.",
+     "use_today": "Before pitching an executive or chasing a busy client, assume they may cancel or ignore you. Go anyway if it's your job, then skip the resentful 'waste of time' story afterward.",
+     "words": 102
+    }
+   }
+  },
+  "cicero-on-duties:399": {
+   "work": "On Duties (De Officiis)",
+   "author": "Cicero",
+   "pool": "stoics",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Cicero says it would have been better for the commander to fight not only the enemy but also the storms at sea, as he did, than to abandon Greece while she was united against the barbarians. He then turns to a Roman example: Regulus, captured in Africa, was sent to Rome on parole, sworn to return to Carthage unless certain prisoners were released. In Rome he saw the tempting argument for staying home with family and rank, but judged that it only looked advantageous, as his return showed.",
+     "use_today": "When a promise you made conflicts with what would benefit you right now, the tempting excuse usually looks sensible but is not. Honoring your word, even at personal cost, keeps your reputation and self-respect intact in work and family life.",
+     "words": 128
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Cicero first says a leader does better to face danger than to abandon a shared cause. He then turns to a Roman case: Regulus, captured by Carthage, was freed on his oath to return unless prisoners were exchanged. In Rome he could see how tempting it was to stay with his family, keep his status, and call his defeat bad luck. Cicero says that apparent advantage was an illusion.",
+     "use_today": "When breaking a promise would be easy and profitable, ask what the gain really costs. Before backing out of a commitment, imagine the long-term price to your reputation and trust. Keeping your word when excuses abound is what makes people rely on you.",
+     "words": 112
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Cicero finishes his point about Ulysses: better to fight enemies and storms than abandon Greece's united war effort. He then turns from legend to Roman history: Regulus, captured in Africa, was sent home on his sworn promise to return to Carthage if prisoners weren't exchanged. Staying safely in Rome with family and status looked advantageous, and his defeat could be excused as war's bad luck, but he judged that advantage false.",
+     "use_today": "When breaking a promise looks convenient, say after a deal sours, ask whether the gain is real or only apparent. Keeping your word when it costs you builds trust that outlasts the loss.",
+     "words": 104
+    }
+   }
+  },
+  "marcus-aurelius-meditations:359": {
+   "work": "The Meditations (Thoughts) of Marcus Aurelius",
+   "author": "Marcus Aurelius",
+   "pool": "stoics",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Marcus argues that treating pleasure as good and pain as bad is a kind of disrespect toward the natural order. If you chase pleasure, you will end up resenting how the world seems to reward bad people with comfort and punish good people with suffering. Fearing pain can also make you fear things that happen in the world, which is another failure of respect. And pursuing pleasure tempts you toward injustice. Since nature gives both pleasant and painful things, we should accept both with the same equanimity that nature itself shows.",
+     "use_today": "When a bad boss gets promoted or a hard week hits, notice the urge to resent the outcome, and instead ask what you can control. Aim to meet both comfort and discomfort with the same steadiness, so one doesn't tempt you into dishonesty or bitterness.",
+     "words": 136
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Marcus argues that treating pleasure as good and pain as bad puts you at odds with nature. Bad people often enjoy pleasure while good people suffer, so you'd end up complaining the world is unfair. Fear of pain also makes you dread life's events, and chasing pleasure tempts you toward injustice. Nature treats pleasure and pain evenhandedly, so we should too.",
+     "use_today": "When life hands out an unfair setback, like a bad person getting the promotion, ask whether you're judging events by comfort instead of by your own conduct. Treat discomfort as neutral and keep doing the right thing.",
+     "words": 98
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Treating pleasure as good and pain as evil is a kind of irreverence toward nature. Such a person will keep complaining that the world is unfair, since bad people often enjoy pleasure while good people suffer. Fearing pain also means fearing parts of how the world works, and chasing pleasure will eventually tempt you into wrongdoing. Nature made both pleasure and pain without favoring either, so whoever wants to live by nature should treat them with the same indifference.",
+     "use_today": "When a colleague with worse ethics gets the bonus, resist judging your life by comfort or reward. Ask instead whether you acted well, and refuse shortcuts that buy pleasure at the cost of fairness.",
+     "words": 113
+    }
+   }
+  },
+  "cicero-on-duties:395": {
+   "work": "On Duties (De Officiis)",
+   "author": "Cicero",
+   "pool": "stoics",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Cicero says some promises should not be kept if keeping them would harm the very person they were made to. He gives three myths: Phaëthon, granted his wish to drive the sun's chariot, died by lightning; Theseus, given a wish by Neptune, wished for his son Hippolytus's death and was left grieving; Agamemnon, who vowed to sacrifice the year's most beautiful newborn and so sacrificed Iphigenia. Each would have been better off with the promise broken.",
+     "use_today": "Before honoring a promise, ask whether keeping it actually serves the person you made it to. If a friend asks you to lend money you cannot spare, or a client insists on a deadline that would hurt them, it is better to renegotiate or admit the mistake than to follow through.",
+     "words": 127
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Cicero says a promise doesn't bind you if keeping it would harm the very person you made it to. He gives myths: the sun god let his son Phaethon drive the sun's chariot, and it killed him. Theseus used a wish from Neptune to doom his own son, then grieved. Agamemnon's rash vow led him to sacrifice his daughter. In each case, breaking the promise would have been better.",
+     "use_today": "Before honoring a promise, ask whether it still serves the person you made it to. If a child asks for something dangerous, or a friend wants help with a self-destructive plan, saying no and explaining why is the kinder, more honest choice.",
+     "words": 111
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Cicero argues a promise stops being binding when keeping it would harm the very person it was made to. The sun god kept his word to let Phaëthon drive his chariot, and the boy was killed. Theseus got his wish for his son's death and was crushed by grief. Agamemnon kept a vow that required sacrificing his daughter; he should have broken it instead.",
+     "use_today": "If someone holds you to a promise that would now hurt them, such as lending a car to a friend who has been drinking, breaking it can be the loyal choice. Explain why, and offer something better.",
+     "words": 101
+    }
+   }
+  },
+  "marcus-aurelius-meditations:440": {
+   "work": "The Meditations (Thoughts) of Marcus Aurelius",
+   "author": "Marcus Aurelius",
+   "pool": "stoics",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Marcus compares a person who grumbles or resents what happens to a pig being led to sacrifice, kicking and screaming against what it cannot avoid. Only reasoning beings can choose to accept events willingly; everything else is carried along by necessity whether it likes it or not.",
+     "use_today": "When a deadline slips or a plan falls apart, notice what you can and cannot change, then accept the rest with calm rather than fighting it. Choosing your attitude toward setbacks gives you control that complaining never does.",
+     "words": 85
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Marcus compares anyone upset or discontented with events to a pig kicking and screaming as it is sacrificed. Even someone quietly lamenting on their bed is doing the same thing. Everything that happens must be followed by all of us, but only humans can choose to accept it willingly.",
+     "use_today": "When a layoff, delay, or diagnosis can't be undone, ask what you can still control: your response. Resisting fixed facts only adds suffering, while calm acceptance frees your energy to plan your next step.",
+     "words": 83
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Marcus says that anyone who resents what happens is like a pig being sacrificed, kicking and squealing uselessly. Even someone lying silently in bed, privately bemoaning life's constraints, is the same pig. Everything must go along with events; only humans, through reason, can choose to go along willingly.",
+     "use_today": "When something unchangeable hits, like a layoff, a diagnosis, or a cancelled plan, notice whether you're kicking against it, even silently at night. Then ask what accepting it willingly would look like, and spend that energy on your next step.",
+     "words": 88
+    }
+   }
+  },
+  "epictetus-golden-sayings:200": {
+   "work": "The Golden Sayings of Epictetus",
+   "author": "Epictetus",
+   "pool": "stoics",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Epictetus advises not to call yourself a philosopher or lecture others about principles. Instead, simply live by them. At a dinner, don't debate how people should eat; just eat well. Socrates avoided showing off and was content to be overlooked. When others talk about deep ideas, it's usually wiser to stay quiet, since you may repeat half-understood thoughts. If someone calls you ignorant and it doesn't bother you, you've started real practice.",
+     "use_today": "At work or in a group chat, skip the lectures on how things should be done and just do your part well. When you feel the urge to correct someone or prove your wisdom, hold back, and notice whether an insult stings you; that reaction shows where your progress is.",
+     "words": 122
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Epictetus says don't label yourself a philosopher or lecture beginners about principles; just live by them. Don't discuss how to eat at dinner, eat properly. Socrates avoided showing off and even sent seekers to other teachers without minding being overlooked. If someone says you know nothing and you aren't stung, your learning has truly begun.",
+     "use_today": "Let your behavior carry your values. Instead of preaching about patience or fitness at work or online, quietly practice them. When criticized, notice whether you bristle; staying calm is a good sign of real progress.",
+     "words": 90
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Don't label yourself a philosopher or lecture ordinary people about principles; just live by them. At dinner, don't preach about proper eating, simply eat properly. Socrates avoided showing off so completely that he would lead people to other philosophers when they asked. Stay mostly quiet in such talk, or you may spit out ideas you haven't fully absorbed. If someone says you know nothing and it doesn't sting, you've truly started.",
+     "use_today": "Trying a new diet, budget, or management style? Skip announcing it to coworkers or family. Let results show, and treat criticism without defensiveness as your real progress marker.",
+     "words": 99
+    }
+   }
+  },
+  "tacitus-annals:229": {
+   "work": "The Annals",
+   "author": "Tacitus",
+   "pool": "history",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Celer urges Piso, who is under suspicion after Germanicus's death, to seize the army and his governor's authority rather than return to Rome to face accusers. He argues that rumours fade with time, that an innocent man struggles against early public anger, and that Piso's secret backing from the imperial household will protect him. He also notes that the loudest mourners are often the ones who are glad of the death.",
+     "use_today": "When a damaging rumour starts at work, don't rush to confront it head-on in the heat of the moment; gather facts, keep your position secure, and let the first wave of outrage pass before you respond.",
+     "words": 107
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Domitius Celer, a close friend of Piso, urges him to seize the moment. Piso holds the official command of Syria, with its legions, so he should keep it by force if needed. Rumours fade with time, and the innocent often can't survive the first wave of public anger. Rushing home to face Agrippina's grief and mob gossip would be ruin. Better to build strength and trust that events turn his way, since the emperor's household secretly favours him.",
+     "use_today": "Notice when advice sounds bold but is really reckless. Celer's plan trades a chance to answer accusations for a gamble on power. When you're blamed for something, facing it early with facts usually beats stalling and digging in.",
+     "words": 116
+    },
+    "claude-opus-5-5": {
+     "plain_english": "After Germanicus's death, Piso's friend Domitius Celer urges him not to go back to Rome. Piso, not Sentius, is Syria's legal governor, so he should take the army and hold power. Rumors fade with time, while the innocent often fall to the first wave of public anger. Rushing home now means facing Agrippina's grief and mob gossip undefended. Livia and Tiberius secretly favor him, and the loudest mourners are often the happiest.",
+     "use_today": "When a scandal breaks, notice advisers who say grab control and wait for it to blow over. Ask whether you'd be defending your position or just avoiding accountability. Delay can help, but seizing power under suspicion usually makes things worse.",
+     "words": 112
+    }
+   }
+  },
+  "thucydides-war:1338": {
+   "work": "History of the Peloponnesian War",
+   "author": "Thucydides",
+   "pool": "history",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "This passage closes out a winter and a year of the war. Tissaphernes, the Persian satrap, stalls on his promise to bring a Phoenician fleet to the Peloponnesians, appearing to prepare while doing little. The Boeotians seize Oropus from its Athenian garrison by treachery, helped by Eretrians and Oropians plotting to pull Euboea into revolt. Eretria then invites the Peloponnesians to Euboea, but they choose to relieve the distressed Chians first. Facing an Athenian fleet they cannot fight without a battle, they retreat to Miletus, and the twentieth year of the war ends.",
+     "use_today": "Tissaphernes' pattern of pretending to keep promises while quietly delaying is a useful warning in negotiations: judge partners by what they actually deliver, not what they say they are preparing.",
+     "words": 123
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "This passage closes out the winter of the war's twentieth year. Tissaphernes, the Persian governor, pretends to prepare the Phoenician fleet he promised. Meanwhile the Boeotians seize Oropus from Athens through traitors, hoping to stir revolt in Euboea. The Peloponnesian fleet chooses to relieve Chios instead, meets the Athenian fleet, and both sides decline to fight.",
+     "use_today": "Notice the gap between a partner who actually delivers and one who only wants to look like they are preparing, as Tissaphernes did. Before staking your plans on someone's promise, look for concrete progress, not just reassuring activity.",
+     "words": 94
+    },
+    "claude-opus-5-5": {
+     "plain_english": "After the treaty, Tissaphernes began preparing the Phoenician fleet he had promised, or at least wanted to look as if he was. Late that winter the Boeotians took Athenian-held Oropus through betrayal, helped by Eretrians and Oropians plotting Euboea's revolt. The Eretrians asked the Spartan side to come to Euboea, but it preferred to try relieving Chios. The two fleets sighted each other, avoided battle, and withdrew to their bases, ending the war's twentieth year.",
+     "use_today": "Judge partners by what they deliver, not by visible preparations. When a supplier or ally promises big help, set checkpoints and keep a backup plan until the help actually arrives.",
+     "words": 105
+    }
+   }
+  },
+  "gibbon-decline-fall-1:559": {
+   "work": "The History of the Decline and Fall of the Roman Empire, Vol. 1",
+   "author": "Edward Gibbon",
+   "pool": "history",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Gibbon notes that the Goths lived in Prussia in the age of the Antonines, and by the reign of Alexander Severus they were already raiding the Roman province of Dacia. He places their second migration from the Baltic toward the Black Sea within this roughly seventy-year window. He admits the exact cause is hidden: a plague, famine, a battle won or lost, a prophecy, or a persuasive leader could each have pushed them south. Their warlike religion and large, bold population made such a risky move easy to undertake.",
+     "use_today": "When a group or team suddenly makes a dramatic move, look for the ordinary pressures behind it, such as shortages, losses, or a persuasive leader, before assuming a grand plan. Spotting those triggers helps you anticipate change in your own workplace or community.",
+     "words": 132
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Gibbon places the Goths' move from the Baltic coast to the Black Sea region in the roughly seventy years between the Antonines and Alexander Severus. He admits the cause is unknowable. Plague, famine, victory, defeat, a prophecy, or one charismatic leader could each have sent restless peoples south, and their warlike religion and numbers made them dangerous.",
+     "use_today": "When you can't identify why something happened, don't force a single neat cause. Several small triggers can tip a restless group into big change, so in a team, market, or family, watch the conditions (pressure, morale, a persuasive voice), not just one event.",
+     "words": 100
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Gibbon dates the Goths' move from the Baltic (Prussia) to the Black Sea region to a roughly seventy-year window, between the Antonine emperors and Alexander Severus, when they began raiding Dacia. He admits the cause is unknown: plague, famine, a battle won or lost, an oracle, or a persuasive leader could each have set them moving. Their warlike religion, large numbers, and boldness made them ready for risky ventures.",
+     "use_today": "When a competitor or rival group suddenly shifts direction, resist inventing one neat explanation. Like Gibbon, list several plausible causes, admit uncertainty, and watch the group's capacity and drive, which often matter more than the trigger.",
+     "words": 105
+    }
+   }
+  },
+  "herodotus-histories:1007": {
+   "work": "The History of Herodotus",
+   "author": "Herodotus",
+   "pool": "history",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "After conquering the Paeonians, the Persian general Megabazus sends them off to Asia. He then dispatches seven leading Persians to Macedonia to demand that King Amyntas submit to Darius by giving earth and water, the traditional sign of submission. The passage also notes a short route from Lake Prasias over a mountain into Macedonia, passing a silver mine.",
+     "use_today": "Historically this shows how empires secured loyalty through symbolic demands and quick envoys. Today it is a reminder to read the ceremonial gestures of negotiations, since a small formal request can signal a larger power grab.",
+     "words": 94
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "After Megabazus defeated the Paeonians and had them deported to Asia, he sent seven of the Persian army's most distinguished men to Macedonia. Their job was to demand that King Amyntas offer earth and water, the symbolic act of submitting to Darius. Herodotus adds geography: Macedonia was an easy short trip from Lake Prasias, past a rich silver mine, over Mount Dysorum.",
+     "use_today": "Notice how conquerors often start with a formal demand, not a battle: the threat is implied by the previous victory. In negotiations, someone who has just won something gains leverage, so when you're the one facing a demand, ask what pressure sits behind it before you respond.",
+     "words": 109
+    },
+    "claude-opus-5-5": {
+     "plain_english": "After conquering the Paeonians and deporting many of them to Asia, the Persian general Megabazus sent seven of his most distinguished officers to King Amyntas of Macedonia, demanding earth and water, the token of submission to Darius. Herodotus adds that the route is short: near Lake Prasias lies a silver mine that later earned Alexander a talent a day, and just over Mount Dysorum is Macedonia.",
+     "use_today": "This is narrative, but it shows how empires expanded: conquer one neighbor, then demand surrender from the next. It also sets up a famous episode and hints at the silver wealth behind Macedonia's later rise.",
+     "words": 101
+    }
+   }
+  },
+  "plutarch-lives:1430": {
+   "work": "Plutarch's Lives",
+   "author": "Plutarch",
+   "pool": "history",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Plutarch says that Marcellus, one of the leading Romans of his day, fought in every stage of life. As a young man he fought Carthage in Sicily, in middle age he defended Italy against the Gauls, and in old age he faced Hannibal again. Most men at that age would have been allowed to rest, but his rank and abilities kept calling him back to command.",
+     "use_today": "Being reliable and capable often means you keep getting handed the hard jobs, so it helps to decide deliberately which burdens are worth carrying and to pace yourself, rather than saying yes to everything out of habit.",
+     "words": 103
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Plutarch, quoting a line of verse, says Rome's leading men of that era fought in wars their whole lives. They fought Carthage in Sicily when young, the Gauls defending Italy in middle age, and Hannibal again in old age. Unlike most people, they never got to retire, because their ability and standing kept making Rome call on them to lead.",
+     "use_today": "Being the person everyone relies on can mean never being allowed to rest. If you're that colleague or family anchor, plan your exit early: train a successor, delegate, and set limits, so competence doesn't become a life sentence.",
+     "words": 98
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Plutarch, quoting a verse about men destined to fight wars from youth to old age, says this fits the leading Romans of Marcellus's day. They fought Carthage in Sicily when young, the Gauls in defense of Italy in middle age, and Hannibal when old. Unlike most men, they never got to retire from war, because their rank and abilities kept them being called back to command.",
+     "use_today": "Being highly capable often means being asked again and again, even when you'd like to step back. If you're the person everyone relies on, plan for it: pace yourself, and train others so your skills aren't the only ones available.",
+     "words": 106
+    }
+   }
+  },
+  "plutarch-lives:3358": {
+   "work": "Plutarch's Lives",
+   "author": "Plutarch",
+   "pool": "history",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "After Catiline's plot collapsed, critics blamed Cicero for letting Caesar off the hook. Caesar was suspected of quietly backing the accomplices Lentulus and Cethegus, though this is uncertain. When the senators voted, all who spoke before Caesar demanded death. Caesar argued that executing men of high rank without a proper trial was unprecedented and unjust, unless absolutely necessary. He proposed holding them in Italian towns chosen by Cicero until Catiline was beaten, so the senate could decide calmly later.",
+     "use_today": "When a group is pushing for a fast, harsh verdict in the heat of a crisis, you can slow things down by insisting on fair process and a cooling-off period, and by proposing a reversible step first. It works in a workplace dispute or a family argument: defer the irreversible decision until you have the facts.",
+     "words": 135
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Plutarch recounts how some blamed Cicero for sparing Caesar during the Catiline conspiracy. Catiline fled Rome, leaving Lentulus and Cethegus behind. They were convicted before the senate, and every senator who spoke before Caesar demanded death. Caesar argued instead that executing high-born men without a full trial was unprecedented and unjust unless truly necessary, and proposed jailing them until Catiline was beaten.",
+     "use_today": "When anger demands a harsh, irreversible act, push for a reversible one. Before firing someone, ending a friendship, or sending a furious email, ask whether holding steady for a few days costs anything. Time lets you decide calmly and with better facts.",
+     "words": 104
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Piso and Catulus blamed Cicero for letting Caesar off when the Catiline conspiracy gave him a chance to ruin Caesar. Catiline fled Rome before his full plans were exposed, leaving Lentulus and Cethegus in charge. Whether Caesar secretly helped them is unknown. They were convicted, and every senator before Caesar voted for death. Caesar argued that executing men of high rank without a proper trial was unprecedented and unjust unless truly necessary. He proposed holding them in Italian towns until Catiline was beaten, then deciding calmly.",
+     "use_today": "When a group rushes toward a harsh, irreversible decision, propose a safe holding step instead, such as suspending rather than firing someone, so the choice can be made once tempers cool.",
+     "words": 117
+    }
+   }
+  },
+  "suetonius-caesars:78": {
+   "work": "The Lives of the Twelve Caesars",
+   "author": "Suetonius",
+   "pool": "history",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Suetonius lists Caesar's literary output: two books on Analogy (grammar), two books called Anti-Cato, and a poem called The Itinerary, written during his travels. He notes Caesar's letters to the senate were laid out in numbered pages like a notebook, unlike the continuous scrolls used before. Private letters to Cicero and friends were sometimes written in code, shifting the alphabet so no word could be read.",
+     "use_today": "Caesar's habit of writing in clear, organized formats, and in code when privacy mattered, still applies: structure reports for quick scanning, and protect sensitive messages with simple encryption rather than trusting ordinary email.",
+     "words": 99
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Suetonius lists what Caesar wrote besides his war commentaries: two books on grammar (Analogy), two attacking Cato, and a poem, The Itinerary. He wrote them while travelling, even on the road to Spain. His letters to the senate were also innovative: he divided them into pages like a notebook, where earlier commanders ran lines straight across a sheet. For private matters he used a cipher that made words unreadable to outsiders.",
+     "use_today": "Caesar treated travel time as working time, and you can too: use commutes, flights, or waiting rooms for small creative or learning tasks. His folded pages also show that format matters; breaking reports into short sections makes them easier to read. And encrypt sensitive messages.",
+     "words": 116
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Suetonius lists more of Caesar's writings: two books on grammar (Analogy), two attacking Cato, and a travel poem, each written while on the move, crossing the Alps, near a battle, or on a 24-day journey to Spain. He also notes that Caesar's letters to the Senate were laid out in pages like a notebook, a new format, and that he wrote private letters in code so outsiders couldn't read them.",
+     "use_today": "Use travel and waiting time for focused work, like drafting on a commute. And think about format: clear page-style layouts help busy readers, while sensitive messages deserve protection, such as encryption.",
+     "words": 101
+    }
+   }
+  },
+  "tacitus-annals:125": {
+   "work": "The Annals",
+   "author": "Tacitus",
+   "pool": "history",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Tacitus says he can hardly describe the consular elections under Tiberius, since accounts conflict. Sometimes Tiberius named the candidates and their careers; sometimes he named no one, told people not to campaign, and promised his own support. He also claimed that only his nominees were real candidates, though anyone could run on their own. Tacitus calls this a fine-sounding pretense that was really empty, and says the appearance of freedom made the later slavery under the regime even worse.",
+     "use_today": "When a boss, board, or institution says anyone may apply but the outcome is already settled, treat the stated openness with skepticism. Ask who really decides and what the process actually allows, rather than trusting the appearance of fairness.",
+     "words": 118
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Tacitus says he can't state clearly how consular elections worked under Tiberius, since historians and the emperor's own speeches contradict each other. Tiberius varied his methods: sometimes hinting at his preferred candidates, sometimes stating no names, sometimes saying others were free to run. All of it sounded like free choice, but Tacitus argues it was an empty show, and the more freedom it pretended, the harsher the servitude it covered.",
+     "use_today": "Watch for decisions that look open but are quietly steered, like a boss who says 'any ideas welcome' while already favoring one. Judge a process by who truly holds the power. And if you lead, give people real choices or be honest that the call is yours.",
+     "words": 117
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Tacitus admits he can't say for sure how consuls were chosen under Tiberius, because the sources, even Tiberius' own speeches, contradict each other. Tiberius would hint at favored candidates without naming them, or urge no campaigning while promising his help, or say others could run if confident. Tacitus calls this an empty show of free choice, and says the more convincing the disguise of freedom, the harsher the servitude that followed.",
+     "use_today": "When a boss or committee says \"anyone can apply\" but has already signaled a favorite, look at how decisions actually get made, not the stated openness. Ask who really controls the outcome before investing effort.",
+     "words": 106
+    }
+   }
+  },
+  "federalist-papers:1093": {
+   "work": "The Federalist Papers",
+   "author": "Alexander Hamilton, James Madison, John Jay",
+   "pool": "history",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Hamilton admits he doesn't think the New York governor's claim to a right to nominate officials is well founded. Still, he argues that a government's existing practice is a fair guide until someone constitutionally challenges it. Looking at the other factors and their consequences, he reaches roughly the same conclusion anyway.",
+     "use_today": "When a long-standing habit at work or in a group is questionable, you can still treat it as the working norm until someone formally challenges it, while separately weighing whether it actually makes sense on its merits.",
+     "words": 88
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "This is a pair of footnotes. The first cites Blackstone's Commentaries as a source on English law. The second is Hamilton's admission that he doesn't think the New York governor's claimed right to nominate officials is well founded. Still, he argues, it is fair to reason from a government's actual practice until someone challenges it constitutionally, and the other considerations lead to much the same conclusion anyway.",
+     "use_today": "Be upfront about weak spots in your own case. When you concede a shaky point and show your conclusion holds without it, as in a budget pitch or a hard conversation, you earn credibility and make your argument harder to knock down.",
+     "words": 109
+    },
+    "claude-opus-5-5": {
+     "plain_english": "These are footnotes. One cites Blackstone's Commentaries. The other is Hamilton's candid aside: he doubts the New York governor truly has a right to nominate officials, but says it's fair to argue from how a government actually operates until that practice is officially challenged. Even setting the claim aside, he says, the other evidence leads to the same conclusion.",
+     "use_today": "When making a case at work, flag the weak points in your own evidence, then show your conclusion holds without them. Admitting a shaky premise up front builds trust and makes your argument harder to knock down.",
+     "words": 96
+    }
+   }
+  },
+  "gibbon-decline-fall-1:243": {
+   "work": "The History of the Decline and Fall of the Roman Empire, Vol. 1",
+   "author": "Edward Gibbon",
+   "pool": "history",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "After the Praetorian Guard put the empire up for sale, the news angered and shamed Rome. Didius Julianus, a rich old senator too absorbed in his feasting to care about public disaster, was urged by his family and hangers-on to bid for the throne. He rushed to the Praetorian camp and outbid Sulpicianus, who had already offered each soldier a large bonus, by raising the price higher, as the two rivals traded offers through go-betweens.",
+     "use_today": "Gibbon shows where a bidding war leads: people chasing a prize at any price, egged on by flattering voices, while ignoring the consequences. Before competing for a job, deal, or purchase, set your maximum in advance and walk away if others push past it.",
+     "words": 119
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "After the emperor Pertinax was murdered, the Praetorian Guard put the throne up for auction, to the horror of Rome. Didius Julianus, a rich senator busy feasting, was talked into bidding by flattering family and hangers-on. He outbid his rival Sulpicianus, raising the payout per soldier from 5,000 to 6,250 drachms.",
+     "use_today": "Be wary of advisers who profit from your ambition. Before chasing a prize, ask what winning will cost and who benefits from your bidding. Julianus won the empire, then lost his life within months.",
+     "words": 85
+    },
+    "claude-opus-5-5": {
+     "plain_english": "After the Praetorian Guard offered the empire for sale, Rome reacted with grief and outrage. Didius Julianus, a rich senator, was feasting when he heard. His family and flatterers persuaded him he deserved the throne, so he rushed to the guards' camp and bid against Sulpicianus from outside the wall. Messengers carried each man's offer to the other. Sulpicianus promised each soldier 5,000 drachms; Julianus jumped straight to 6,250.",
+     "use_today": "When flatterers urge you toward a prize, ask whether you'd still want it if you had to win it by overpaying in a bidding war. Before any auction, job offer, or deal, set your walk-away price in advance.",
+     "words": 107
+    }
+   }
+  },
+  "livy-rome-1-8:248": {
+   "work": "The History of Rome, Books 1–8",
+   "author": "Livy",
+   "pool": "history",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Porsena, an Etruscan king, is told by the Romans that they will not accept a king again and would rather let enemies in than submit to kingship. They ask him to let them stay free. Porsena yields: he will not keep pressing the Romans, and he will not give false hope to the exiled Tarquins. The Tarquins must find another place of exile so that peace holds between Rome and him.",
+     "use_today": "When a negotiation hits a firm, principled refusal, pushing harder usually costs trust. Accepting a clear line and redirecting the pressure elsewhere can keep a relationship stable, as when a partner or client states a non-negotiable and you adjust rather than argue.",
+     "words": 113
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Roman envoys tell the Etruscan king Porsenna that Rome is now a free republic, not a monarchy, and would sooner let enemies in than a king. They want the city to last only as long as its freedom, and ask him to let it stay free. Moved, Porsenna drops the demand to restore the Tarquins and sends them elsewhere.",
+     "use_today": "Know what you will not trade away, and say it plainly and respectfully. When you negotiate a job, a contract, or a family dispute, a calm statement of your fixed principle often ends the haggling and earns the other side's respect.",
+     "words": 100
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Roman envoys tell King Porsenna that Rome is now free and would sooner admit enemies than kings; they want the city to last only as long as its freedom, so if he wants Rome safe, he must let it stay free. Moved, Porsenna agrees to stop pressing the issue and tells the exiled Tarquins to seek help elsewhere, so nothing spoils his peace with Rome.",
+     "use_today": "When someone keeps pushing you on a settled matter, state your position once, plainly and firmly. And when you can't deliver what someone hopes for, tell them honestly rather than stringing them along.",
+     "words": 98
+    }
+   }
+  },
+  "suetonius-caesars:209": {
+   "work": "The Lives of the Twelve Caesars",
+   "author": "Suetonius",
+   "pool": "history",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Augustus rose to public office before he was legally old enough, and some offices were new ones he held for life. At twenty he forced his way into the consulship: he parked his legions near Rome and sent envoys to demand it in the army's name. When the senate hesitated, a centurion threw back his cloak, showed his sword hilt, and told the senators the sword would make him consul if they refused. He later held the consulship again, then a third time after just one year, and kept holding it each year until his eleventh term.",
+     "use_today": "It shows how power can be taken by pressure rather than earned through the proper process, a useful warning to check when an institution's rules are bent under threat. Watching who holds real leverage in a meeting or workplace decision helps you see when a formal vote is being overridden.",
+     "words": 147
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Suetonius describes how Augustus rose to power by force rather than right. He got high offices before the legal age, some of them lifelong. At twenty he took the consulship by parking his army outside Rome and sending envoys to demand it. When the senate hesitated, a centurion flashed his sword hilt and said it would make Octavian consul if they wouldn't. He then held the post again nine years later, and yearly from his third term through his eleventh.",
+     "use_today": "Power taken by pressure can look legitimate once paperwork is done. When someone gains authority through intimidation, a threatened walkout, or a 'we have the numbers' ultimatum, ask what is really backing the decision. Likewise, if you ever push a request, notice whether you're persuading people or just cornering them.",
+     "words": 130
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Augustus took public offices before the legal age, and some were new kinds of office held for life. At nineteen he grabbed the consulship by camping his legions near Rome and having soldiers demand it. When the senate hesitated, a centurion named Cornelius showed his sword hilt and said this would make him consul if they would not. Augustus was consul again nine years later, then after one year's gap, and every year through his eleventh term.",
+     "use_today": "When someone gains a title through pressure rather than merit or rules, notice the implied threat behind it. Know which rules protect your team or organization, and defend them before force becomes the norm.",
+     "words": 111
+    }
+   }
+  },
+  "augustine-confessions:457": {
+   "work": "The Confessions",
+   "author": "Saint Augustine",
+   "pool": "harvard",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Augustine turns inward to his memory, which he pictures as a vast storehouse holding images from everything his senses have taken in, plus his own altered or combined thoughts. Some memories come at once when he calls for them, others must be dug out from deeper storage, and some crowd forward unbidden when he searches for something else.",
+     "use_today": "Next time you can't recall a name or fact, stop straining and let your mind wander to nearby associations; the answer often surfaces on its own. It also shows that memory is a place you can explore patiently rather than force.",
+     "words": 99
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Augustine, searching for God, moves beyond mere sensation into memory, which he pictures as vast palaces holding countless images from the senses, plus our reworked versions of them. Entering, he calls for something: some things come instantly, some need digging, and others crowd forward uninvited, as if asking, 'Is it me you want?'",
+     "use_today": "Memory is slow, indirect retrieval. When you can't recall a name or idea, stop forcing it, do something else, and let it surface. Better still, write down what matters, since what forgetfulness swallows won't return on demand.",
+     "words": 90
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Augustine, climbing step by step toward God, moves past bodily sensation to memory, which he pictures as vast fields and palaces. It stores countless images taken in by the senses, plus everything we have reshaped from them, unless forgotten. When he calls for a memory, some arrive at once, some must be dug out slowly, and some crowd forward uninvited, as if asking, \"Is it me you want?\"",
+     "use_today": "When you can't recall a name or idea, stop forcing it. Jot down nearby details, take a walk, and let the unwanted memories pass; the one you need often surfaces once the crowd clears.",
+     "words": 102
+    }
+   }
+  },
+  "augustine-confessions:170": {
+   "work": "The Confessions",
+   "author": "Saint Augustine",
+   "pool": "harvard",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Augustine says that some thinkers learn many true things about the created world but do not seek God humbly, so they fail to find Him or, even when they know He exists, do not honor or thank Him. Full of their own cleverness, they credit themselves with what is God's and twist the truth about God, trading the eternal God for images of mortal creatures and animals, and worshipping created things rather than their Creator.",
+     "use_today": "The passage warns that knowledge without humility can make us vain and self-serving. In daily life, it means checking whether our expertise at work or in arguments leads us to take credit for others' contributions, or to distort facts to suit our pride, and to stay open to what we might be getting wrong.",
+     "words": 129
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Augustine says learned people can speak accurately about the natural world yet never humbly seek the Maker behind it. Those who do find God fail to thank Him, grow proud, and credit themselves with gifts that are His. They end up distorting the truth about God and worshipping created things instead of their Creator.",
+     "use_today": "When you succeed, pause to name the luck, teachers, and help behind it. Expertise breeds pride quickly, and gratitude keeps you honest and teachable. Make it routine: thank someone specific before taking a bow.",
+     "words": 88
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Augustine says the philosophers and astronomers describe the created world accurately, but they don't seek its Maker with humility, so they miss Him. Even those who recognize God fail to thank or honor Him. Instead they credit themselves with what is God's, blame God for their own faults, invent false ideas of Him, and end up worshipping created things rather than the Creator. He echoes Paul's Letter to the Romans.",
+     "use_today": "When you succeed through skill, notice what you were given: talent, teachers, luck, health. Saying thanks for those keeps expertise from turning into arrogance and owning your mistakes keeps you honest.",
+     "words": 101
+    }
+   }
+  },
+  "plato-apology:55": {
+   "work": "Apology",
+   "author": "Plato",
+   "pool": "harvard",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Socrates answers the charge that young people enjoy following him. He says they like hearing him question self-proclaimed wise men, which is entertaining to them. He claims God assigned him this job of questioning others, conveyed through oracles, visions, and other signs. He dares his accusers to prove he corrupted youth: any former students who now see his advice as harmful, or their relatives, should step forward and testify.",
+     "use_today": "When someone criticizes you, invite specifics and evidence instead of reacting to vague accusations. Asking a critic to name the concrete harm they experienced keeps a dispute grounded in facts rather than mood or reputation.",
+     "words": 104
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Socrates explains why young people follow him around: they enjoy watching self-proclaimed experts get questioned and exposed. He says this questioning is a duty given to him by God through oracles and visions. He then challenges the jury: if he truly corrupted the young, those he harmed, now grown, or their families, should step forward and accuse him. His point is that no such accusers exist.",
+     "use_today": "When criticized, point to actual evidence instead of arguing in the abstract. Ask who was really harmed and what the record shows. Likewise, in meetings, politely questioning confident claims (\"How do we know that?\") improves decisions, if you stay curious rather than combative.",
+     "words": 109
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Socrates explains why young people follow him around: they enjoy watching him question people who claim wisdom they lack. He says this questioning is a duty given him by God through oracles and dreams. Then he challenges the jury: if he really corrupted the young, those now grown, or their relatives, should step forward and say what harm he did. Nobody has.",
+     "use_today": "When someone accuses you vaguely, ask for specifics: who was harmed, and how? At work, answer 'you're a bad influence' by inviting the people supposedly affected to speak. Real evidence settles things faster than defending yourself in general terms.",
+     "words": 101
+    }
+   }
+  },
+  "bacon-essays:164": {
+   "work": "Essays, Civil and Moral",
+   "author": "Francis Bacon",
+   "pool": "harvard",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Bacon says a crowd of people is not real company, and mere faces or chatter without affection are empty. The Latin saying 'a great city is a great loneliness' fits, because in big cities friends are scattered and lack the closeness of smaller communities. He goes further: lacking true friends is a miserable kind of solitude, leaving the world like a wilderness. Anyone whose nature makes him unable to form friendship, he adds, has something of the beast rather than of full humanity.",
+     "use_today": "Notice whether your busy social life, with lots of acquaintances, group chats, and office small talk, actually leaves you feeling known. Then deliberately invest in one or two real friendships, through regular one-on-one time, and that loneliness in a crowded city can ease.",
+     "words": 126
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Bacon says being surrounded by people isn't the same as having company. Without real affection, faces are just pictures on a wall and conversation is empty noise. Big cities scatter friends, so they feel lonelier. But the deeper loneliness is having no true friends at all, which makes the world a wilderness.",
+     "use_today": "Don't mistake a busy contact list or social feed for friendship. Each month, pick one or two people and invest real time: a call, a meal, an honest conversation. A few close bonds beat hundreds of shallow ones.",
+     "words": 90
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Being surrounded by people isn't the same as having company; without love, faces are like pictures and talk is empty noise. A Latin saying notes that a big city is a big loneliness, since friends are scattered. Bacon goes further: lacking true friends is real, miserable solitude, making the world a wilderness. Anyone whose nature is unfit for friendship is more beast than human.",
+     "use_today": "Busy schedules and big networks can hide loneliness. This week, pick one friend and make an unhurried plan, a call, walk, or meal, rather than counting contacts or meetings as connection.",
+     "words": 95
+    }
+   }
+  },
+  "plato-phaedo:47": {
+   "work": "Phaedo",
+   "author": "Plato",
+   "pool": "harvard",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Socrates argues that opposites generate each other, as waking gives way to sleep and back again. He notes that many processes work this way, like joining and separating or cooling and heating, each passing into its opposite. Then he asks whether life has an opposite, just as sleep is opposite to waking. He is setting up the argument that death must be the opposite of life.",
+     "use_today": "Seeing that change moves between opposites helps you read hard phases as part of a cycle. A rough stretch at work or in health often precedes recovery, so you can plan for the turn rather than despair in the low point.",
+     "words": 107
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Socrates continues his argument that opposites come from each other. Beyond obvious pairs like hot and cold, joining and splitting, every pair of opposites passes back and forth into one another, even where language has no word for the process. He then asks his partner whether life has an opposite, the way sleep is the opposite of waking, setting up the claim that life and death cycle too.",
+     "use_today": "When you're stuck at one extreme, such as exhaustion or overwork, remember that opposites feed each other. Rest produces energy, and effort produces the need for rest. Plan for the swing: schedule recovery before you crash, and expect a slump after a peak.",
+     "words": 111
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Socrates is building his argument from opposites. He notes that many changes, like separating and combining or cooling and heating, involve moving from one opposite to the other, and claims this holds for all opposites even when we lack words for the process. He then sets up the next step: just as sleep is the opposite of waking, life has an opposite too, implying life and death also pass into each other.",
+     "use_today": "When stuck in a bad stretch at work or health, remember that states shift into their opposites. Ask what process leads out of your current state, not just how to escape it.",
+     "words": 104
+    }
+   }
+  },
+  "bacon-essays:159": {
+   "work": "Essays, Civil and Moral",
+   "author": "Francis Bacon",
+   "pool": "harvard",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Bacon says getting business done quickly depends on organizing the work and breaking it into clear parts, but not so finely that the splitting becomes its own burden. Someone who never divides a task never really gets started well, and someone who divides too much never finishes clearly. Picking the right moment saves time, since pushing at the wrong moment achieves nothing. Business has three stages: preparation, debate, and final settling. For speed, let many people take part in the debate while only a few handle preparation and conclusion. Working from a written proposal also speeds things up, because even a rejected written plan gives more direction than a vague idea, just as ashes are more useful for growth than dust.",
+     "use_today": "At work, when a project stalls, split it into three phases: a small group drafts the plan, a wider group reviews and debates it, and one or two people finalize and sign off. Circulate a written draft before the meeting so people react to something concrete, and time the decision for when stakeholders are actually available.",
+     "words": 177
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Bacon says getting things done fast depends on order: break work into parts, but not into too many. Choose the right moment, since badly timed action is wasted effort. Every project has preparation, discussion, and completion; let many people join the discussion, but keep the first and last stages in few hands. A written draft helps even if rejected, because knowing what's wrong guides you better than starting blank.",
+     "use_today": "Before a meeting, circulate a one-page draft proposal rather than asking for open ideas. Let a wide group critique it, then have one or two people own the final version and delivery. Splitting a project into five clear phases beats fifty tiny tasks.",
+     "words": 112
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Speed in getting things done comes from organizing work and breaking it into parts, but not into too many pieces. Picking the right moment saves time; acting at the wrong one is wasted effort. Work has three stages: preparation, discussion, and completion. Let many people join the discussion, but leave preparing and finishing to a few. Starting from a written draft helps, because even a rejected draft gives clearer direction than vague talk.",
+     "use_today": "Before a team meeting, have one person circulate a short written proposal. Let everyone debate it, then assign one or two people to finalize and deliver the result.",
+     "words": 101
+    }
+   }
+  },
+  "hc10-the-wealth-of-nations:1337": {
+   "work": "The Wealth of Nations",
+   "author": "Adam Smith",
+   "pool": "harvard_ocr",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Smith argues that a monarchy's income from crown lands looks free to ordinary people, but it actually costs society more than other sources of royal revenue. He suggests the society would be better off replacing that income with an equal amount raised another way, and selling the land to private owners at public auction, which he thinks would be the best way to distribute it.",
+     "use_today": "When a public asset looks costless but is poorly managed, weigh its hidden cost against alternatives. A city council could compare the real value of an underused public parcel, or a government-owned business, against what a transparent tax or private sale would deliver.",
+     "words": 108
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Smith argues that income from land owned by the government looks free, since no citizen is directly taxed for it, but it actually costs society more than almost any other kind of public revenue. Land held by the state is usually poorly used. He concludes that it would benefit everyone to replace that income some other way and sell the land to the public.",
+     "use_today": "Check for assets you hold that cost more than they earn once you count the lost opportunity. A neglected rental property, an unused business line, or idle savings may be worth more in capable hands. Selling and reinvesting is often smarter than keeping something just because it feels free.",
+     "words": 113
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Smith argues that income a monarch draws from royal lands seems free to ordinary people, but actually costs society more than almost any other equal source of royal income, because such lands are poorly used. It would be better to sell the lands publicly to private owners and replace that income with some other revenue of the same size.",
+     "use_today": "Look for assets your business or household holds that seem costless but sit underused, like an idle property or unused equipment. Selling them to someone who will use them well and redeploying the money often yields more.",
+     "words": 96
+    }
+   }
+  },
+  "hc44-psalms:186": {
+   "work": "Psalms",
+   "author": "The Bible",
+   "pool": "harvard_ocr",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "The writer cries out to God for rescue from a desperate situation, likened to sinking in mud and deep waters, surrounded by enemies. They ask God to answer quickly, not to turn away, and to draw near and redeem their soul, trusting in God's steadfast love and mercy.",
+     "use_today": "When overwhelmed by a crisis, name the problem plainly and ask for help without pretending you are fine. Reaching out to a trusted friend, mentor, or counselor early, before you are fully underwater, is a practical way to act on this.",
+     "words": 89
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "The speaker, in deep trouble, begs God for help. He pictures himself sinking in mud and deep water, afraid of being swallowed by a flood or a pit, and asks to be rescued from people who hate him. He appeals to God's kindness and mercy, asks not to be ignored, and pleads for a quick answer because he is in distress.",
+     "use_today": "When overwhelmed, say plainly that you are struggling and ask for help early, from a friend, mentor, doctor, or faith community, rather than waiting until you are in too deep. Naming the trouble honestly is a first step toward getting rescued.",
+     "words": 102
+    },
+    "claude-opus-5-5": {
+     "plain_english": "This is part of Psalm 69, a desperate prayer. The speaker feels like he's sinking in mud and drowning in floodwaters, surrounded by enemies. He appeals to God's great love and mercy, begging not to be swallowed by the pit, asking God not to look away, and pleading for a quick answer and rescue.",
+     "use_today": "When you feel overwhelmed, name it honestly, the way this psalm does. Write down exactly what feels like it's pulling you under, then ask one specific person for help today instead of waiting silently.",
+     "words": 88
+    }
+   }
+  },
+  "hc23-two-years-before-the-mast:373": {
+   "work": "Two Years Before the Mast",
+   "author": "Richard Henry Dana Jr.",
+   "pool": "harvard_ocr",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Dana describes sperm whales off the California coast. A whaling sailor thought of attacking one from two boats, but the crew had only two harpoons and no proper lines, so they gave up. He notes that the whales crowd the coastal ports from March to May, then leave by midsummer for deeper offshore waters, and that sperm whales can be spotted from afar by their spout.",
+     "use_today": "The passage is mostly description, but it shows a useful lesson: a plan that sounds bold can fail if you lack the right tools, so check your equipment before committing. It is also a reminder to know the seasons and patterns of whatever you depend on, whether that is a business cycle or a local resource, so you can act at the right time.",
+     "words": 130
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Dana describes whales along the California coast. A sailor named Nye, who had whaling experience, considered attacking one with two boat crews, but the ship had only two harpoons and no proper lines, so the idea was dropped. Dana adds that whales gather near coastal ports from March to May, then leave by midsummer for deeper waters. Sperm whales, spotted by their distinctive spout, were seen on the way to San Juan.",
+     "use_today": "Don't launch a project without the right tools. Nye's crew wisely stood down rather than risk a dangerous, botched attempt. Before starting something ambitious, check your gear, budget and timing, since opportunities, like the seasonal whales, come in windows.",
+     "words": 111
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Nye, a sailor from the ship Loriotte who had worked on a whaler, considered hunting one of the whales near the harbor with two boat crews. The idea was dropped because they had only two harpoons and no proper lines. Dana adds that these whales crowd the open California ports in spring, slip into a few sheltered harbors, and leave for deeper ocean waters before midsummer. On the way to San Juan the crew also spotted schools of sperm whales, recognizable by their spouts.",
+     "use_today": "This is mostly description, but it is a useful record of how plentiful whales were along 1830s California, before heavy hunting. Nye's choice also makes a small practical point: an experienced person knew to pass on a risky job without the right gear.",
+     "words": 127
+    }
+   }
+  },
+  "hc14-don-quixote:713": {
+   "work": "Don Quixote",
+   "author": "Miguel de Cervantes",
+   "pool": "harvard_ocr",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "This is a fragment from Dorotea's own account, told inside the novel. Abandoned by Don Fernando, she secretly leaves home at night, taking a woman's clothing, money, and jewels for the road. She travels on foot but feels driven by her desperate feelings. Her goal is to confront Fernando and demand an explanation for what he did to her, reaching the city in about two and a half days.",
+     "use_today": "When someone wrongs you, she shows the value of asking for a direct explanation face to face rather than stewing in suspicion, and of preparing practically for a hard trip before acting on strong emotion.",
+     "words": 104
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "A young woman tells her story. After her servant scolded her for rashness but saw she wouldn't be talked out of it, he offered to go with her anywhere. She packed women's clothes, money and jewels, slipped out at night without telling her treacherous maid, and walked to the city, driven by longing. She hoped to confront Don Fernando over what he had done to her. She arrived in two and a half days.",
+     "use_today": "When you're wronged, decide whether you want answers or just revenge, then plan for it. Pack what you'll need, tell only people you trust, and accept loyal help from those who object but still stand by you.",
+     "words": 111
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Dorothea, telling her story, says her servant scolded her daring plan but, seeing she wouldn't budge, promised to follow her anywhere. She packed a woman's dress, money and jewels in a pillowcase, slipped out at night without telling her disloyal maid, and walked to the city. Driven by longing, she hoped to stop what had happened, or at least ask Don Fernando how his conscience let him betray her. She arrived in two and a half days.",
+     "use_today": "When someone wrongs you, she shows a sound instinct: if you can't undo it, still seek a direct answer. Plan sensibly, bringing resources and a trusted ally, and confront the person face to face rather than stewing at home.",
+     "words": 116
+    }
+   }
+  },
+  "hc17-folk-lore-and-fable-aesop-grimm-andersen:598": {
+   "work": "Folk-Lore and Fable: Aesop, Grimm, Andersen",
+   "author": "Aesop; the Brothers Grimm; Hans Christian Andersen",
+   "pool": "harvard_ocr",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Two-eyes, a mistreated girl, has lost the goat that magically provided her food. A wise woman appears and tells her to ask her sisters for the goat's entrails and bury them in front of the house, promising her fortune will change. She asks her sisters for just the entrails, not the good meat. This is a fairy-tale setup: the advice and the humble request are what open the way to her later success.",
+     "use_today": "When you lose something you relied on, look for the small, overlooked resource left behind and ask for it plainly, without demanding the best part. Asking modestly for what others don't value often opens doors that pride would keep shut.",
+     "words": 113
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "In this part of the Grimm tale, Two-eyes sits crying in the field because her mother and sisters have killed the magic goat that fed her. A wise woman appears and advises her to ask for the goat's entrails and bury them in front of the house, promising this will make her fortune. Two-eyes humbly asks her sisters for just that worthless part.",
+     "use_today": "When a setback takes away something you relied on, don't stay stuck in grief. Look for what remains, even if others think it worthless, and ask someone wise for advice. Small leftovers, like a failed project's lessons or contacts, can be planted and grown.",
+     "words": 107
+    },
+    "claude-opus-5-5": {
+     "plain_english": "In this part of the Grimm tale \"One-eye, Two-eyes, and Three-eyes,\" Two-eyes weeps because her mother has killed the magic goat that fed her. The wise woman returns and tells her to ask for the goat's entrails and bury them in front of the house, promising this will make her fortune. Two-eyes humbly asks her sisters for just that worthless part.",
+     "use_today": "After a loss, such as a job or a project, look at what is left that others see as worthless. Skills, contacts or lessons learned can be planted and grown into something new.",
+     "words": 94
+    }
+   }
+  },
+  "hc24-on-the-revolution-in-france:35": {
+   "work": "On the Revolution in France",
+   "author": "Edmund Burke",
+   "pool": "harvard_ocr",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Burke is quoting Richard Price's 1789 sermon, which says that people who reject the state-prescribed form of worship should, if they find no acceptable alternative within the established church, create their own worship. Price argues that educated, influential people can serve society by modeling a rational, dignified religion. Burke cites this to show the sermon's radical ideas.",
+     "use_today": "The passage shows how a respected person can shift a community by modeling an alternative openly rather than just criticizing the existing system. Anyone leading a team or group can change norms through example, not only through complaint.",
+     "words": 95
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "This is a set of footnotes from Burke's book on the French Revolution. They cite Dr. Richard Price's 1789 sermon. The quoted line argues that people who dislike the officially prescribed form of worship, and can't find one they like elsewhere, should start their own. Price says educated, high-ranking people who model a 'rational and manly' worship would serve society greatly.",
+     "use_today": "Notice how a critic's words get quoted precisely so they can be examined. Before reacting to a claim online or at work, find the original source and read it in full. Also, if a group or institution doesn't fit you, building something better can beat merely complaining.",
+     "words": 108
+    },
+    "claude-opus-5-5": {
+     "plain_english": "This is a footnote, not Burke's own argument. It cites Richard Price's 1789 sermon and quotes him: people who dislike the state church's official worship, and find nothing acceptable elsewhere, should start their own congregations. Price adds that prominent, educated people who set an example of 'rational' worship would greatly benefit society. Burke quotes this so he can attack it in the main text.",
+     "use_today": "When critiquing someone's view, quote them accurately first, as Burke does here. Whether you're answering a colleague's proposal or a news column, showing their actual words keeps your disagreement fair and harder to dismiss.",
+     "words": 98
+    }
+   }
+  },
+  "hc48-thoughts-and-minor-works:173": {
+   "work": "Thoughts and Minor Works",
+   "author": "Blaise Pascal",
+   "pool": "harvard_ocr",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Pascal admits he doesn't know who placed him in the world, what the world is, or even what he himself is, body, senses, or soul. He feels small and lost, one brief moment on a tiny patch of an endless universe, with no reason for his particular place or time. The only certainties he has are that he will die and that death is the thing he understands least.",
+     "use_today": "When a worry about the unknown spirals, name what you actually know and what you don't, then act on the known part. Accepting uncertainty about big questions can free you to focus on what you can control, like how you treat people and spend your time.",
+     "words": 115
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Pascal says he has no idea who placed him in the world, what the world is, or even what he himself is, body, senses, or the mind that does the thinking. He feels tiny, stuck in one corner of an enormous universe, living a brief moment between two eternities. The one thing he knows for certain is that he will die, yet death is what he understands least.",
+     "use_today": "When life feels overwhelming or uncertain, admit what you can't know and stop demanding total answers before acting. Use the awareness that time is short to decide what deserves your hours: call the relative, start the project, drop the petty grudge.",
+     "words": 109
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Pascal voices the bewilderment of someone who stops to think: he doesn't know who placed him here, what the world is, or even what his own mind is. He feels lost in vast space and endless time, a brief speck with no reason for being here and now. The one certainty is death, and death is what he understands least. In context, he is describing this unsettling ignorance to shake readers out of indifference.",
+     "use_today": "Once in a while, skip the distraction and sit with the big questions for ten minutes. Admitting what you don't know can sharpen your sense of what truly matters.",
+     "words": 103
+    }
+   }
+  },
+  "hc16-stories-from-the-thousand-and-one-nights:1035": {
+   "work": "Stories from the Thousand and One Nights",
+   "author": "Anonymous",
+   "pool": "harvard_ocr",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "A reassuring speech is made: if the brother had known any harm would come to the little boy, he would not have done what he did, and God willing, he will soon bring the king's son back safely. Shortly after, the sea churns, and the boy's uncle rises out of it carrying the prince, who is silent but looks as bright as the full moon. The uncle asks the king if he feared for his son while he was underwater, and the king admits he did, not believing the boy would ever come out alive.",
+     "use_today": "This is a story about trust under strain: the king's fear gives way to relief once the person he depended on proves faithful. Today it could mean letting a trusted colleague or family member handle a risky task while you wait anxiously, then acknowledging your worry honestly when the outcome is good.",
+     "words": 147
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "A king's baby son was carried into the sea by his sea-dwelling uncle. The uncle's brother had told the worried father that no harm would come to the child. Soon the uncle rose from the waves with the boy, calm and unharmed. He asked whether the king had been afraid. The king admitted he had, and never expected to see his son return safe.",
+     "use_today": "When you hand something precious to someone else, such as a project to a colleague or a child to a sitter, your fear is natural, but trust can be earned. Give clear expectations, then let them deliver, and admit your worry afterward as the king does.",
+     "words": 110
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Someone reassures the King that the child's uncle would never have taken the boy into the sea if it could harm him, and that he will soon bring the boy back safely, God willing. Shortly after, the sea churns, and the uncle rises from it and flies to them carrying the calm, moon-faced prince unharmed. He asks the King whether he feared for his son, and the King admits he did not expect to see him return alive.",
+     "use_today": "When someone you trust takes charge of something you love, a child or a project, it's normal to feel afraid. Admit the fear honestly, as the King does, while giving their track record a chance.",
+     "words": 113
+    }
+   }
+  },
+  "hc38-the-germ-theory:19": {
+   "work": "The Germ Theory",
+   "author": "Louis Pasteur",
+   "pool": "harvard_ocr",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "This fragment comes from Pasteur's speech on germ theory and describes an experiment. Oxygen is spread through body tissues, and a pus-producing microbe, which also needs oxygen, can use up enough of it to starve the anthrax bacteridium of the oxygen it requires. The exact mechanism matters less than the result: under some conditions this microbe completely stops the anthrax bacterium from growing. The passage also contains a printer's note that the original text seems to contain an error.",
+     "use_today": "It shows that microbes compete for resources, a principle used today in fields like probiotics and infection control, where one organism is used to crowd out or suppress a harmful one.",
+     "words": 110
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Pasteur is explaining how one microbe can stop another from growing. Oxygen is unevenly spread through body tissues, and many conditions can reduce it in spots. Since the pus-producing microbe also needs oxygen, it can use up slightly more than the anthrax bacterium (the bacteridium) and starve it. He says the exact explanation matters less than the fact: under some conditions, one microbe fully blocks the other.",
+     "use_today": "When a cause is unclear, don't let it stall you. Pasteur trusted the observed result and acted on it. Likewise, if a habit or process reliably works, use it while you keep investigating why. Also, competition for scarce resources, like time or attention, can crowd out rivals.",
+     "words": 114
+    },
+    "claude-opus-5-5": {
+     "plain_english": "After two editor's notes (one cutting part of the speech, one correcting an error so only one microbe is called oxygen-free), Pasteur explains a finding: oxygen is spread unevenly in body tissue, and the pus-making microbe also needs it. Using slightly more, it may starve the anthrax bacterium. Whatever the reason, under some conditions it fully blocks anthrax from growing.",
+     "use_today": "Pasteur trusted a repeatable result before he could explain it. At work or with your health, act on what reliably works while you keep investigating why, rather than waiting for a perfect theory.",
+     "words": 93
+    }
+   }
+  },
+  "hc06-poems-and-songs:525": {
+   "work": "Poems and Songs",
+   "author": "Robert Burns",
+   "pool": "harvard_ocr",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "This is Burns's elegy for William Dugald Stewart's friend, the Edinburgh lawyer and lively intellect William Dunbar? The poem mourns a man called Willie, a witty and learned 'birkie worth gold' who has died. The speaker predicts that lesser, foolish people will spring up after his death, that the learned circle of Edinburgh will grieve, and that the poet himself is left stunned and grief-stricken, like a chick scared from its mother.",
+     "use_today": "Notice how one person's wit and generosity held a whole community together; when you find such a mentor or friend, tell them what they mean to you while they can still hear it.",
+     "words": 105
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Burns mourns the departure of his friend Willie, a man he calls worth his weight in gold. Without him, he says, fools and half-educated show-offs will spring up like toadstools, and no one will be left to cut them down. Willie was also the go-to authority among the Edinburgh businessmen, who will now stumble over their words. Gone too are the gatherings where thinkers, poets and critics once crowded in. Burns himself is so grieved that even drink can't cheer him; he is like a frightened chick.",
+     "use_today": "Notice and say thank you to the person who quietly keeps standards high at your workplace or in your circle, the one who answers questions and corrects nonsense. Tell them before they leave, and plan how to share their know-how.",
+     "words": 127
+    },
+    "claude-opus-5-5": {
+     "plain_english": "This is part of Burns's playful lament \"Willie's Awa,\" about Edinburgh publisher William Creech leaving town. Burns mock-mourns a man worth his weight in gold: without him, silly pretentious graduates will spring up like summer toadstools, the Chamber of Commerce will stumble without its walking dictionary, and his famous gatherings of philosophers, poets and sharp critics will scatter. Even whisky can't cheer Burns, who chirps like a frightened chick.",
+     "use_today": "When a colleague who quietly held a group together leaves, notice what goes missing: the convener, the fact-checker, the host. Before they go, ask them to hand off those informal roles, or deliberately pick someone to take them on.\"",
+     "words": 108
+    }
+   }
+  },
+  "hc49-beowulf:78": {
+   "work": "Beowulf",
+   "author": "Anonymous",
+   "pool": "harvard_ocr",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "The song ends and the feast gets livelier as wine is carried around. Queen Wealhtheow enters, gold crown on her head, and greets the king and his nephew, who are close allies. Unferth, a court speaker, sits near the king, respected for his spirit though some doubt his courage in battle. The queen asks the king to drink, be generous to his Geat guests, and enjoy his cleansed hall while he can, leaving a good name and wealth for his kin when he dies.",
+     "use_today": "A host or leader can make guests feel welcome and treat them generously, and remember that how you use your gifts and status now shapes what you leave to family and community afterward.",
+     "words": 117
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "After the poet's song ends, the feast grows merry and servers pour wine. Queen Wealhtheow, wearing her gold crown, goes to King Hrothgar and his nephew, who sit together in loyal friendship. Unferth sits at the king's feet, trusted for his courage though kin found him shaky in battle. She offers Hrothgar the cup, urges him to speak kindly to the Geats and remember his gifts, and reminds him to enjoy his glorious hall while he can, then leave his realm to his own family.",
+     "use_today": "Wealhtheow shows tactful leadership from the sidelines: she uses a warm, public moment to nudge a powerful person toward generosity, gratitude, and planning for succession. Today, you might do the same in a family business or team, raising delicate matters like handing over responsibilities or thanking newcomers in a friendly setting, not a confrontation.",
+     "words": 139
+    },
+    "claude-opus-5-5": {
+     "plain_english": "After the minstrel's song, the feast grows merry and wine is poured. Queen Wealhtheow, wearing her gold crown, approaches King Hrothgar and his nephew Hrothulf, then still loyal to each other; nearby sits Unferth, admired for spirit though he once failed his own kin in a fight. She offers the king the cup and urges him to be generous and kind to the Geats. She has heard he wants to adopt Beowulf as a son, and gently reminds him that his kingdom should pass to his own family.",
+     "use_today": "When gratitude tempts a leader into big promises to an outsider, a trusted voice can affirm the thanks while protecting long-term commitments. Reward the star hire generously, but keep succession plans and family obligations clear.",
+     "words": 123
+    }
+   }
+  },
+  "hc39-preface-to-lyrical-ballads-l8oo:20": {
+   "work": "Preface: TO LYRICAL BALLADS (l8oo)",
+   "author": "William Wordsworth",
+   "pool": "harvard_ocr",
+   "summaries": {
+    "claude-haiku-5-5": {
+     "plain_english": "Wordsworth is answering the objection that rhyme and meter alone make verse fundamentally different from prose, which would undo his claim that poetic language is close to ordinary speech. He notes that he uses 'Poetry' loosely to mean metrical writing. He argues that the usual split between poetry and prose is confused, and that a better contrast is between poetry and plain fact or science. Meter is the only real opposite of prose, and even that is not a clean divide, since metrical lines appear naturally in prose.",
+     "use_today": "When judging writing, such as an email or report, don't sort it by surface form alone. Ask whether it communicates real feeling or fact clearly, since polished style and fancy structure can hide a thin message.",
+     "words": 124
+    },
+    "claude-sonnet-5-5": {
+     "plain_english": "Wordsworth anticipates an objection: that rhyme and meter make poetry fundamentally different from prose. In his footnote he says the usual contrast of 'poetry versus prose' is muddled. The better contrast is poetry versus science or plain fact. Meter is the only real opposite of prose, and even that is loose, since prose naturally falls into metrical lines.",
+     "use_today": "Before arguing over labels, check whether the categories hold up. In a meeting, 'creative versus analytical' often hides the real split. Naming the true contrast, such as story versus data, clears up the debate and sharpens your own writing.",
+     "words": 97
+    },
+    "claude-opus-5-5": {
+     "plain_english": "Wordsworth begins answering an objection: some say rhyme and meter alone make poetry fundamentally different from prose, against his claim that they share the same language. In a footnote he admits he's using 'poetry' loosely to mean verse. The real opposite of poetry, he argues, is plain fact or science, not prose. Meter is prose's only true opposite, and even that isn't strict, since metrical lines slip naturally into ordinary prose.",
+     "use_today": "When writing anything, from a report to a toast, don't assume the form makes it moving. Focus on vivid, truthful feeling rather than polish or rhyme; a plain paragraph can carry poetry.",
+     "words": 103
+    }
+   }
+  }
+ },
+ "usage": {
+  "claude-haiku-5-5": {
+   "label": "Haiku 5.5",
+   "cards": 50,
+   "in_tokens": 46613,
+   "out_tokens": 11440,
+   "sample_cost_usd": 0.0104,
+   "full_library_standard_usd": 16.02,
+   "full_library_batch_usd": 8.01
+  },
+  "claude-sonnet-5-5": {
+   "label": "Sonnet 5.5",
+   "cards": 50,
+   "in_tokens": 46613,
+   "out_tokens": 10782,
+   "sample_cost_usd": 0.201,
+   "full_library_standard_usd": 310.3,
+   "full_library_batch_usd": 155.15
+  },
+  "claude-opus-5-5": {
+   "label": "Opus 5.5",
+   "cards": 50,
+   "in_tokens": 46663,
+   "out_tokens": 10657,
+   "sample_cost_usd": 0.3998,
+   "full_library_standard_usd": 617.05,
+   "full_library_batch_usd": 308.52
+  }
+ },
+ "models": {
+  "claude-haiku-5-5": "Haiku 5.5",
+  "claude-sonnet-5-5": "Sonnet 5.5",
+  "claude-opus-5-5": "Opus 5.5"
+ }
+}
