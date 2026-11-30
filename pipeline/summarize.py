@@ -4,12 +4,16 @@
 The original passage is never changed or replaced: summaries live in app/data/summaries/ and the
 app shows them in a fold-out section under the passage, labelled as AI-written with the model name.
 
-    export ANTHROPIC_API_KEY=...            # or set it on the cloud environment
+    COMMONPLACE_API_KEY=sk-ant-...          # your Anthropic API key (set it on the cloud environment)
     python pipeline/summarize.py --sample   # 50 cards x Haiku, Sonnet, Opus -> app/data/summaries/sample.json
                                             # also prints the measured cost and the projected full-library cost
+
+Why COMMONPLACE_API_KEY and not ANTHROPIC_API_KEY: Claude Code cloud sessions keep that name for
+their own login and don't pass a user-set ANTHROPIC_API_KEY through to commands. The key is read
+explicitly from COMMONPLACE_API_KEY so the script never picks up some other credential by mistake.
 """
 from __future__ import annotations
-import json, random, sys, time, glob, re
+import json, os, random, sys, time, glob, re
 from pathlib import Path
 from pydantic import BaseModel, Field
 import anthropic
@@ -101,8 +105,22 @@ def summarize(client, model: str, c: dict):
     return {"plain_english": r.plain_english.strip(), "use_today": r.use_today.strip(), "words": words}, resp.usage, None
 
 
+def make_client() -> anthropic.Anthropic:
+    key = os.environ.get("COMMONPLACE_API_KEY", "").strip()
+    if not key.startswith("sk-ant-"):
+        sys.exit("No API key found. Add an environment variable COMMONPLACE_API_KEY (your key, starting sk-ant-) "
+                 "to the 'commonplace' cloud environment, then start a NEW session. Nothing was sent or written.")
+    client = anthropic.Anthropic(api_key=key)
+    try:   # one cheap check before 150 calls: is the key accepted?
+        client.models.retrieve("claude-haiku-5-5")
+    except anthropic.AuthenticationError:
+        sys.exit("The key was rejected (401). Check it was copied in full, and that the Anthropic account has "
+                 "credits. Nothing was sent or written.")
+    return client
+
+
 def sample():
-    client = anthropic.Anthropic()
+    client = make_client()
     cards = pick_sample()
     OUT.mkdir(parents=True, exist_ok=True)
     out_f = OUT / "sample.json"
