@@ -2,7 +2,8 @@
  *
  * How it works (no server, no database):
  *  - data/catalog.json lists every work, its source, translator and rights.
- *  - data/cards/<work>.json holds that work's cards; data/texts/<work>.json the full text.
+ *  - data/cards/<work>.json holds that work's cards, in order: together they ARE the full text
+ *    ("read in context" rebuilds the book from them, so nothing is stored twice).
  *  - Everything you do (saves, notes, history, feeds, settings) lives in localStorage
  *    under one key, and can be exported/imported as a JSON file.
  *  - sw.js (service worker) caches the app and any data it has fetched, so it works offline.
@@ -40,7 +41,7 @@ function save() {
 
 /* ------------------------------------------------------------------ data */
 let catalog = null;
-const cardCache = new Map(), textCache = new Map();
+const cardCache = new Map();
 let librivox = null, federal = null, prebuiltFeeds = null;
 
 async function getJSON(url) {
@@ -59,10 +60,6 @@ async function cardsOf(workId) {
     .then(d => Array.isArray(d) ? d : d.cards.map(c => ({ ...d.meta, ...c })))   // each card gets author, work, translator, source, rights
     .catch(e => { cardCache.delete(workId); throw e; }));
   return cardCache.get(workId);
-}
-async function textOf(workId) {
-  if (!textCache.has(workId)) textCache.set(workId, getJSON(`${DATA}texts/${workId}.json`));
-  return textCache.get(workId);
 }
 async function cardById(id) {
   const i = id.lastIndexOf(":");
@@ -152,7 +149,7 @@ function cardHTML(card, opts = {}) {
     ${clamp ? `<button class="more-btn" data-act="expand">Read more</button>` : ""}
     ${note ? `<div class="note">${esc(note)}</div>` : ""}
     ${card.tags?.length ? `<div class="tags">${card.tags.map(t => `<a class="tag" href="#/search?theme=${enc(t)}">${esc(t)}</a>`).join("")}</div>` : ""}
-    <div class="provenance">${rightsBadge(card.rights)}${tr}${tr ? " · " : ""}<a href="${esc(card.source_url)}" target="_blank" rel="noopener">source</a></div>
+    <div class="provenance">${rightsBadge(card.rights)}${tr}${tr ? " · " : ""}${card.rights?.ocr ? `<span title="Text from the OCR of the 1909–10 printed volume; may contain scanning errors">scan text</span> · ` : ""}<a href="${esc(card.source_url)}" target="_blank" rel="noopener">source</a></div>
     <div class="actions">
       <button class="act${saved ? " on" : ""}" data-act="save" aria-label="Save">${ICON.save}<span>${saved ? "Saved" : "Save"}</span></button>
       <button class="act${note ? " on" : ""}" data-act="note" aria-label="Note">${ICON.note}<span>Note</span></button>
@@ -186,7 +183,7 @@ view.addEventListener("click", async e => {
   if (act === "save") return openSaveSheet(card);
   if (act === "note") return openNoteSheet(card);
   if (act === "share") return shareCard(card);
-  if (act === "context") { markRead(id); location.hash = `#/read/${enc(card.work_id)}?s=${card.sec}&a=${card.p[0]}&b=${card.p[1]}`; return; }
+  if (act === "context") { markRead(id); location.hash = `#/read/${enc(card.work_id)}?c=${Number(id.slice(id.lastIndexOf(":") + 1)) - 1}`; return; }
   if (act === "speak") return tts.toggle(card);
   if (act === "listen") { const m = lvMatch(card); if (m) playAudio(m.s.url, m.s.title, `${m.rec.title} · LibriVox (public domain) · read by ${m.s.reader || m.rec.readers || "volunteer"}`); }
 });
@@ -481,7 +478,7 @@ async function workView({ params: [id] }) {
       Source: <a href="${esc(w.source.url)}" target="_blank" rel="noopener">${esc(w.source.url.replace(/^https:\/\//, ""))}</a>
     </div>
     <div class="btn-row">
-      <a class="btn primary" href="#/read/${enc(id)}?s=${pos ?? 0}">${pos ? "Continue reading" : "Read full text"}</a>
+      <a class="btn primary" href="#/read/${enc(id)}?c=${pos ?? 0}">${pos ? "Continue reading" : "Read full text"}</a>
       ${rec ? `<a class="btn" href="#/lv/${enc(id)}">${ICON.listen} Audiobook</a>` : ""}
     </div>
     <h3>${cards.length} cards</h3>
@@ -492,57 +489,54 @@ async function workView({ params: [id] }) {
 }
 async function harvardView() {
   const hc = catalog.harvard_classics;
-  const have = new Set(catalog.works.map(w => w.id));
-  view.innerHTML = `<p class="muted small">${esc(hc.note || "")}</p>` + hc.volumes.map(v => {
-    const items = v.contents || [];
-    const inLib = items.filter(i => i.work_id && have.has(i.work_id)).length;
-    const status = items.length && inLib === items.length ? ["in", "In library"] : inLib ? ["partial", `${inLib} of ${items.length} in library`] : v.status === "missing" ? ["missing", "Source not found"] : ["missing", "Not yet added"];
+  view.innerHTML = `<p class="muted small">Every volume of the 1909–10 printing, with what's in this library. Works marked “scan text” come from the OCR of the printed volume and may contain scanning errors.</p>` + hc.volumes.map(v => {
+    const ws = catalog.works.filter(w => w.harvard_volume === v.volume);
+    const status = ws.length ? ["in", `${ws.length} work${ws.length > 1 ? "s" : ""}`] : v.volume === 50 ? ["missing", "Reference volume"] : ["missing", "Not yet added"];
     return `<details class="ep"><summary><span class="t">Vol. ${v.volume}. ${esc(v.title)}</span> <span class="vol-status ${status[0]}">${status[1]}</span></summary>
-      <ul class="list">${items.map(i => `<li class="row"><div class="grow"><div class="t">${i.work_id && have.has(i.work_id) ? `<a href="#/work/${enc(i.work_id)}">${esc(i.title)}</a>` : esc(i.title)}</div>
-        <div class="s">${esc(i.author || "")}${i.translator ? ` · tr. ${esc(i.translator)}${i.translation_year ? ` (${i.translation_year})` : ""}` : ""}</div>
-        <div class="s">${i.source ? `<a href="${esc(i.source)}" target="_blank" rel="noopener">${esc(i.source_label || "source")}</a>` : "<i>no separate source found</i>"}${i.flag ? ` · ⚠ ${esc(i.flag)}` : ""}</div></div></li>`).join("")}</ul>
-      ${v.scan ? `<p class="small">1909–10 printed volume (scan): <a href="https://archive.org/details/${esc(v.scan)}" target="_blank" rel="noopener">archive.org/details/${esc(v.scan)}</a> ${rightsBadge({ status: "public_domain", label: "Public domain", basis: "Published 1909–1910" })}</p>` : ""}
+      <ul class="list">${ws.map(w => `<li><a class="row" href="#/work/${enc(w.id)}"><div class="grow"><div class="t">${esc(w.title)}</div>
+        <div class="s">${esc(w.author)}${w.translator && !/^(none|as printed)/i.test(w.translator) ? ` · tr. ${esc(w.translator)}` : ""}</div>
+        <div class="s">${w.rights.ocr ? "Scan text" : "Proofread text"} · ${w.cards} cards</div></div>${ICON.chev}</a></li>`).join("")}</ul>
+      ${v.scan ? `<p class="small">Printed volume: <a href="https://archive.org/details/${esc(v.scan)}" target="_blank" rel="noopener">archive.org/details/${esc(v.scan)}</a> ${rightsBadge({ status: "public_domain", label: "Public domain", basis: "Published 1909–1910" })}</p>` : ""}
     </details>`;
   }).join("");
 }
 
-/* ---------- reader: the full text, opened at the card's passage */
+/* ---------- reader: the full text, rebuilt from the work's cards in order, opened at one card */
 async function readerView({ params: [id], q, token }) {
   const w = workById(id);
   setTitle(w.title);
-  const text = await textOf(id);
+  const cards = await cardsOf(id);
   if (token !== navToken) return;
-  const s = Math.min(Number(q.s || 0), text.sections.length - 1);
-  const a = q.a != null ? Number(q.a) : null, b = q.b != null ? Number(q.b) : a;
-  let lo = Math.max(0, s - 15), hi = Math.min(text.sections.length, s + 40);
-  const secHTML = (i) => {
-    const sec = text.sections[i], prev = text.sections[i - 1];
-    const head = sec.part && sec.part !== prev?.part ? `<div class="part-head">${esc(sec.part)}</div>` : "";
-    const sub = sec.heading || sec.label ? `<div class="sec-head">${esc(sec.heading || "")}${sec.heading && sec.label ? " · " : ""}${sec.label ? "§" + esc(sec.label) : ""}</div>` : "";
-    return `<section data-sec="${i}">${head}${sub}${sec.paras.map((p, j) => {
-      const hl = i === s && a != null && j >= a && j <= b;
-      const t = esc(p).replace(/\n/g, "<br>");
-      return `<p${hl ? ' class="hl"' : ""}>${hl ? `<mark>${t}</mark>` : t}</p>`;
-    }).join("")}</section>`;
+  let c = q.c != null ? Number(q.c) : null;                       // target card (0-based)
+  if (c == null && q.s != null) c = Math.max(0, cards.findIndex(k => k.sec >= Number(q.s)));
+  const start = c ?? 0;
+  let lo = Math.max(0, start - 20), hi = Math.min(cards.length, start + 60);
+  const cardHTMLr = (i) => {
+    const k = cards[i], prev = cards[i - 1];
+    const head = k.part && k.part !== prev?.part ? `<div class="part-head">${esc(k.part)}</div>` : "";
+    const sub = k.section && (k.section !== prev?.section || k.part !== prev?.part) ? `<div class="sec-head">§${esc(k.section)}</div>` : "";
+    const body = k.text.split(/\n\n+/).map(p => `<p>${esc(p).replace(/\n/g, "<br>")}</p>`).join("");
+    return `<section data-c="${i}">${head}${sub}${i === c ? `<div class="hl"><mark>${body}</mark></div>` : body}</section>`;
   };
-  const range = (x, y) => Array.from({ length: y - x }, (_, k) => secHTML(x + k)).join("");
+  const range = (x, y) => Array.from({ length: y - x }, (_, k) => cardHTMLr(x + k)).join("");
   view.innerHTML = `<div class="reader">
-    <div class="small muted">${esc(w.author)}${w.translator ? ` · tr. ${esc(w.translator)}` : ""} · ${rightsBadge(w.rights)}</div>
+    <div class="small muted">${esc(w.author)}${w.translator && !/^(none|as printed)/i.test(w.translator) ? ` · tr. ${esc(w.translator)}` : ""} · ${rightsBadge(w.rights)}</div>
     ${lo > 0 ? `<button class="btn block" id="earlier">Show earlier</button>` : ""}
     <div class="passage" id="txt">${range(lo, hi)}</div>
-    ${hi < text.sections.length ? `<button class="btn block" id="later">Show more</button>` : `<p class="muted small">— End —  <a href="${esc(w.source.url)}" target="_blank" rel="noopener">Source</a></p>`}
+    ${hi < cards.length ? `<button class="btn block" id="later">Show more</button>` : `<p class="muted small">— End —  <a href="${esc(w.source.url)}" target="_blank" rel="noopener">Source</a></p>`}
   </div>`;
   const txt = $("#txt");
   const later = $("#later"), earlier = $("#earlier");
-  if (later) later.onclick = () => { const nhi = Math.min(text.sections.length, hi + 60); txt.insertAdjacentHTML("beforeend", range(hi, nhi)); hi = nhi; if (hi >= text.sections.length) later.remove(); };
-  if (earlier) earlier.onclick = () => { const nlo = Math.max(0, lo - 30); const y = document.documentElement.scrollHeight; txt.insertAdjacentHTML("afterbegin", range(nlo, lo)); window.scrollBy(0, document.documentElement.scrollHeight - y); lo = nlo; if (!lo) earlier.remove(); };
-  const target = $(`section[data-sec="${s}"] .hl`) || $(`section[data-sec="${s}"]`);
-  requestAnimationFrame(() => target?.scrollIntoView({ block: a != null ? "center" : "start" }));
-  // remember where you were (the top-most visible section)
+  if (later) later.onclick = () => { const nhi = Math.min(cards.length, hi + 80); txt.insertAdjacentHTML("beforeend", range(hi, nhi)); watch(hi, nhi); hi = nhi; if (hi >= cards.length) later.remove(); };
+  if (earlier) earlier.onclick = () => { const nlo = Math.max(0, lo - 40); const y = document.documentElement.scrollHeight; txt.insertAdjacentHTML("afterbegin", range(nlo, lo)); window.scrollBy(0, document.documentElement.scrollHeight - y); watch(nlo, lo); lo = nlo; if (!lo) earlier.remove(); };
+  const target = $(`section[data-c="${start}"]`);
+  requestAnimationFrame(() => target?.scrollIntoView({ block: c != null ? "center" : "start" }));
+  // remember where you were (the top-most visible card)
   const io = new IntersectionObserver(es => {
-    for (const e of es) if (e.isIntersecting) { state.positions[id] = Number(e.target.dataset.sec); save(); }
+    for (const e of es) if (e.isIntersecting) { state.positions[id] = Number(e.target.dataset.c); save(); }
   }, { rootMargin: "0px 0px -70% 0px" });
-  setTimeout(() => txt.querySelectorAll("section").forEach(el => io.observe(el)), 600);
+  const watch = (x, y) => { for (let i = x; i < y; i++) { const el = $(`section[data-c="${i}"]`); if (el) io.observe(el); } };
+  setTimeout(() => watch(lo, hi), 600);
 }
 
 async function singleCardView({ params: [id] }) {
@@ -715,7 +709,7 @@ async function librivoxView({ params: [id] }) {
   view.innerHTML = `<div class="banner small">${rightsBadge({ status: "public_domain", label: "Public domain" })} ${esc(r.rights || "LibriVox recordings are dedicated to the public domain.")}<br>
     ${r.translator ? `Translation read: ${esc(r.translator)}<br>` : ""}<a href="${esc(r.url)}" target="_blank" rel="noopener">LibriVox page</a>${r.note ? `<br>⚠ ${esc(r.note)}` : ""}</div>
     ${r.sections.map((s, i) => `<div class="ep"><div class="t">${esc(s.title)}</div><div class="small muted">${esc(s.duration || "")}${s.reader ? ` · read by ${esc(s.reader)}` : ""}${s.approx ? " · chapter matching is approximate" : ""}${s.note ? ` · ${esc(s.note)}` : ""}</div>
-      <div class="btn-row"><button class="btn" data-i="${i}">${ICON.play} Play</button>${s.read != null ? `<a class="btn" href="#/read/${enc(id)}?s=${s.read}${s.read_p != null ? `&a=${s.read_p}&b=${s.read_p}` : ""}">Read along</a>` : ""}</div></div>`).join("")}`;
+      <div class="btn-row"><button class="btn" data-i="${i}">${ICON.play} Play</button>${s.read_card != null ? `<a class="btn" href="#/read/${enc(id)}?c=${s.read_card}">Read along</a>` : ""}</div></div>`).join("")}`;
   view.querySelectorAll("[data-i]").forEach(b => b.onclick = () => { const s = r.sections[b.dataset.i]; playAudio(s.url, s.title, `${r.title} · LibriVox · public domain`); });
 }
 
@@ -809,7 +803,7 @@ async function settingsView() {
   $("#exp").onclick = exportBackup;
   $("#imp").onchange = e => importBackup(e.target.files[0]);
   $("#dl").onclick = async () => {
-    const urls = ["catalog.json", "audio/librivox.json", "audio/federal.json", ...catalog.works.flatMap(w => [`cards/${w.id}.json`, `texts/${w.id}.json`])].map(u => DATA + u);
+    const urls = ["catalog.json", "audio/librivox.json", "audio/federal.json", ...catalog.works.map(w => `cards/${w.id}.json`)].map(u => DATA + u);
     let done = 0;
     for (const u of urls) { try { await fetch(u); } catch {} $("#dlst").textContent = `${++done} / ${urls.length} files`; }
     $("#dlst").textContent = "Done — the whole library is on this phone.";

@@ -47,17 +47,6 @@ works:
   end: {regex: '^HYDRIOTAPHIA\.$'}                                  # HC vol. 3 prints Religio Medici only
   part_regex: '^(RELIGIO MEDICI|PART THE SECOND)\.$'
 
-- id: emerson-essays-1
-  <<: *caps
-  title: Essays, First Series
-  author: Ralph Waldo Emerson
-  translator: "none (written in English)"
-  translation_year: 1841
-  rights: {status: public_domain, basis: "Published 1841"}
-  collections: [harvard]
-  harvard_volume: 5
-  source: {type: gutenberg, id: 2944}
-  end: {regex: '^Next Volume'}
 
 - id: augustine-confessions
   <<: *caps

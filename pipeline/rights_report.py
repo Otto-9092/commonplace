@@ -41,7 +41,7 @@ def main():
           "## Audio, Tier C (copyrighted podcasts)", "",
           "Stream-only from the publisher's server, shown with the show's own title, description and link. "
           "Never downloaded, transcribed or turned into cards.", ""]
-    L += ["## Harvard Classics — works without a verified separate source", ""]
+    L += ["## Harvard Classics — notes on Gutenberg editions (these works now come from the scan text instead)", ""]
     for v in cat.get("harvard_classics", {}).get("volumes", []):
         for it in v.get("contents", []):
             if it.get("flag"):

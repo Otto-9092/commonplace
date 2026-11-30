@@ -20,6 +20,8 @@ reader/
     works/history.yaml     History collection
     harvard_classics.yaml  all 51 volumes, with the best source found for each work
     hc_scans.json          Internet Archive scan of each printed 1909–10 volume
+    hc_ocr.yaml            how each volume's OCR text is split into works (edit, then regenerate)
+    works/harvard_ocr.yaml GENERATED list of the 254 scan-text works
     collections.yaml       collection names, descriptions, feed weights
     themes.yaml            theme keywords (edit freely)
     audio_federal.yaml     Tier A government recordings (Library of Congress)
@@ -32,6 +34,8 @@ reader/
     librivox.py            matches LibriVox recordings to works & chapters (Tier A)
     federal_audio.py       checks Library of Congress rights statements (Tier A)
     feeds.py               podcast feed metadata for feeds that block browsers (Tier B/C)
+    hc_ocr.py              splits the OCR of each Harvard Classics volume into works (by running heads)
+    fetch_hc_ocr.py        downloads that OCR once
     probe_gutenberg.py     reads a Gutenberg book's header (title/translator) before you use it
     find_gutenberg.py      finds candidate Gutenberg numbers by title
   cache/                   raw downloads (kept so nothing is downloaded twice)
@@ -39,7 +43,6 @@ reader/
     index.html, styles.css, app.js, sw.js, manifest.webmanifest, icons/
     data/catalog.json      every work + rights + Harvard Classics list
     data/cards/<work>.json the cards
-    data/texts/<work>.json full text (for "read in context")
     data/audio/*.json      LibriVox matches, government recordings
   RIGHTS_REPORT.md         what was checked, and what couldn't be verified
 ```
@@ -147,6 +150,16 @@ pick up the new version. Data files refresh on their own.
 Otherwise paragraphs are packed into 80–200-word cards, and a paragraph over 200 words is cut
 at sentence ends. Short leftovers are folded into the neighbouring card. Each card's title is its
 heading if it has one, otherwise its first line.
+
+**Harvard Classics from the scans:** every printed page has a running head: the work's title on
+odd pages, the author on even pages. `pipeline/hc_ocr.py` uses those heads to find where each work
+starts and ends inside a volume, removes heads and page numbers, rejoins words and paragraphs split
+across pages, and rebuilds verse stanzas. `python pipeline/hc_ocr.py --plan 36` shows what it finds
+in vol. 36. To change titles, authors or translators, or to merge or drop works, edit
+`library/hc_ocr.yaml`, then run `python pipeline/hc_ocr.py --write` and `python pipeline/build.py`.
+
+**Read in context** rebuilds the book from its cards in order, since the cards together are the
+whole text, so nothing is stored twice.
 
 **Themes:** edit `library/themes.yaml` (e.g. add `grief: [grie*, mourn*, sorrow*]`) and run
 `python pipeline/build.py`. A trailing `*` matches any ending.

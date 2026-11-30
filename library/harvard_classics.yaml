@@ -5,8 +5,8 @@
 # checked against the ebook's own header. `work_id` = it is built into the app as cards.
 # `flag` = something you should know (translation differs from the 1909 one, not verified, not found).
 note: >-
-  Each volume links to a scan of the 1909–10 printing. Works marked "In library" are built as cards
-  from a Project Gutenberg text whose translator was checked. Others list the best source found so far.
+  Every volume is in the library. Works with a checked Project Gutenberg / Wikisource text use that
+  (proofread); everything else comes from the OCR of the 1909–10 printed volume ("scan text").
 volumes:
 - volume: 1
   title: "Franklin, Woolman, Penn"
@@ -115,7 +115,7 @@ volumes:
 - volume: 20
   title: "The Divine Comedy"
   contents:
-  - {title: "The Divine Comedy", author: Dante Alighieri, translator: Henry Wadsworth Longfellow, translation_year: 1867, pg: 1001, note: "Inferno #1001, Purgatorio #1002, Paradiso #1003", flag: "Verse — not yet split into cards"}
+  - {title: "The Divine Comedy", author: Dante Alighieri, translator: Henry F. Cary, note: "HC prints Cary's translation (confirmed from the scan), not Longfellow's"}
 - volume: 21
   title: "I Promessi Sposi"
   contents:

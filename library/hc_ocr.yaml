@@ -1,0 +1,121 @@
+# How each Harvard Classics volume's OCR text is split into works (see pipeline/hc_ocr.py).
+# Keys are the running head in capitals with punctuation removed (run `--plan N` to see them).
+#   single: {title, author, translator}   whole volume = one work (long single books)
+#   by_author: true                       group pages by the even-page head (author / book name)
+#   exclude: [KEY]                        already built from a proofread Gutenberg text, or not wanted
+#   titles / authors / translators: {KEY: value}   fixes for OCR'd names
+#   title_fmt: "Poems"                    title for every work in the volume (author comes from the head)
+#   title_prefix: "Preface: "
+#   min_pages: 2                          ignore smaller runs (OCR noise)
+volumes:
+  1:
+    exclude: [HIS AUTOBIOGRAPHY, VOLUME]        # Franklin is built from Gutenberg #148 (the HC text itself)
+    titles: {SOME FRUITS OF SOLITUDE: Some Fruits of Solitude, MORE FRUITS OF SOLITUDE: More Fruits of Solitude}
+    authors: {THE JOURNAL OF JOHN WOOLMAN: John Woolman, SOME FRUITS OF SOLITUDE: William Penn, MORE FRUITS OF SOLITUDE: William Penn}
+  2: {skip: true}                               # built from Gutenberg (Jowett, Crossley, Long)
+  3:
+    exclude: [AREOPAGITICA, RELIGIO MEDICI]     # built from Gutenberg; Bacon's Essays too (grouped below)
+    by_author: true
+    exclude_authors: [THE ESSAYS OF FRANCIS BACON, A SPEECH OF JOHN MILTON, THOMAS BROWNE]
+    titles: {A FABLE OF FRANCIS BACON: The New Atlantis, TRACTATE OF JOHN MILTON: Of Education}
+    authors: {A FABLE OF FRANCIS BACON: Francis Bacon, TRACTATE OF JOHN MILTON: John Milton}
+  4: {single: {title: The Complete Poems in English, author: John Milton}}
+  5:
+    by_author: true
+    titles: {RALPH WALDO EMERSON: Essays (Harvard Classics selection), ENGLISH TRAITS: English Traits}
+    authors: {RALPH WALDO EMERSON: Ralph Waldo Emerson, ENGLISH TRAITS: Ralph Waldo Emerson}
+  6: {single: {title: Poems and Songs, author: Robert Burns}}
+  7:
+    exclude: [THE CONFESSIONS OF ST AUGUSTINE]  # built from Gutenberg (Pusey, same translation)
+    authors: {THE IMITATION OF CHRIST: Thomas à Kempis}
+    translators: {THE IMITATION OF CHRIST: William Benham}
+  8:
+    authors: {AGAMEMNON: Aeschylus, THE LIBATIONBEARERS: Aeschylus, THE FURIES: Aeschylus, PROMETHEUS BOUND: Aeschylus, CEDIPUS THE KING: Sophocles}
+    titles: {CEDIPUS THE KING: Oedipus the King, THE BACCHE: The Bacchae}
+    translators: {AGAMEMNON: E. D. A. Morshead, THE LIBATIONBEARERS: E. D. A. Morshead, THE FURIES: E. D. A. Morshead, PROMETHEUS BOUND: E. D. A. Morshead,
+                  CEDIPUS THE KING: E. H. Plumptre, ANTIGONE: E. H. Plumptre, HIPPOLYTUS: Gilbert Murray, THE BACCHE: Gilbert Murray, THE FROGS: B. B. Rogers}
+  9:
+    exclude: [ON FRIENDSHIP, ON OLD AGE]        # built from Gutenberg (Shuckburgh, same translation)
+    titles: {LETTERS: Letters of Cicero and Pliny}
+    authors: {LETTERS: Cicero; Pliny the Younger}
+    translators: {LETTERS: "E. S. Shuckburgh (Cicero); William Melmoth, rev. F. C. T. Bosanquet (Pliny)"}
+  10: {single: {title: The Wealth of Nations, author: Adam Smith}}
+  11: {single: {title: The Origin of Species, author: Charles Darwin}}
+  12: {skip: true}                              # Plutarch: full Dryden/Clough Lives already built
+  13: {single: {title: The Aeneid, author: Virgil, translator: John Dryden}}
+  14: {single: {title: Don Quixote, Part I, author: Miguel de Cervantes, translator: Thomas Shelton}}
+  15:
+    by_author: true
+    titles: {PILGRIMS PROGRESS: The Pilgrim's Progress, THE AUTHORS APOLOGY: The Pilgrim's Progress, IZAAK WALTON: Lives of Donne and Herbert}
+    authors: {PILGRIMS PROGRESS: John Bunyan, THE AUTHORS APOLOGY: John Bunyan, IZAAK WALTON: Izaak Walton}
+  16: {single: {title: Stories from the Thousand and One Nights, author: Anonymous, translator: "Edward William Lane, rev. Stanley Lane-Poole"}}
+  17: {single: {title: "Folk-Lore and Fable: Aesop, Grimm, Andersen", author: Aesop; the Brothers Grimm; Hans Christian Andersen, translator: as printed in the Harvard Classics}}
+  18:
+    exclude: [DEDICATION, PREFACE]
+  19:
+    exclude: [DEDICATION, PROLOGUE]
+    translators: {FAUST: Anna Swanwick, EGMONT: Anna Swanwick, HERMANN AND DOROTHEA: Ellen Frothingham, DR FAUSTUS: ""}
+    titles: {DR FAUSTUS: Doctor Faustus}
+  20: {single: {title: The Divine Comedy, author: Dante Alighieri, translator: Henry F. Cary}}
+  21: {single: {title: I Promessi Sposi (The Betrothed), author: Alessandro Manzoni}}
+  22: {single: {title: The Odyssey, author: Homer, translator: S. H. Butcher and Andrew Lang}}
+  23: {single: {title: Two Years Before the Mast, author: Richard Henry Dana Jr.}}
+  24: {exclude: [PREFACE]}
+  25:
+    exclude: [CHAPTER I]
+    titles: {SIR WALTER SCOTT: Essay on Sir Walter Scott}
+  26:
+    titles: {LIFE IS A DREAM: Life Is a Dream}
+    translators: {LIFE IS A DREAM: Edward FitzGerald, POLYEUCTE: Thomas Constable, PHAEDRA: Robert Bruce Boswell, TARTUFFE: Curtis Hidden Page,
+                  MINNA VON BARNHELM: Ernest Bell, WILLIAM TELL: Sir Theodore Martin}
+  27: {min_pages: 2}
+  28: {min_pages: 2, exclude: [JONATHAN SWIFT]}
+  29: {single: {title: The Voyage of the Beagle, author: Charles Darwin}}
+  30: {translators: {ON THE CONSERVATION OF FORCE: Edmund Atkinson, ICE AND GLACIERS: Edmund Atkinson}}
+  31: {single: {title: The Autobiography of Benvenuto Cellini, author: Benvenuto Cellini, translator: John Addington Symonds}}
+  32:
+    by_author: true
+    titles: {MONTAIGNE: Essays (selection), SAINTEBEUVE: "Montaigne; What Is a Classic?", RENAN: The Poetry of the Celtic Races, LESSING: The Education of the Human Race,
+             SCHILLER: Letters upon the Aesthetic Education of Man, KANT: Fundamental Principles of the Metaphysic of Morals, MAZZINI: Byron and Goethe}
+    authors: {MONTAIGNE: Michel de Montaigne, SAINTEBEUVE: Charles Augustin Sainte-Beuve, RENAN: Ernest Renan, LESSING: Gotthold Ephraim Lessing,
+              SCHILLER: Friedrich Schiller, KANT: Immanuel Kant, MAZZINI: Giuseppe Mazzini}
+    translators: {MONTAIGNE: John Florio, SAINTEBEUVE: Elizabeth Lee, RENAN: William G. Hutchison, LESSING: F. W. Robertson, KANT: T. K. Abbott}
+  33:
+    titles: {EGYPT: An Account of Egypt, GERMANY: Germany (Germania), THIRD VOYAGE: The Third Voyage of Drake, ROUND THE WORLD: Drake's Famous Voyage Round the World,
+             TO NEWFOUNDLAND: Sir Humphrey Gilbert's Voyage to Newfoundland, DISCOVERY OF GUIANA: The Discovery of Guiana}
+    authors: {ROUND THE WORLD: Francis Pretty, TO NEWFOUNDLAND: Edward Haies, THIRD VOYAGE: Sir Francis Drake}
+    translators: {EGYPT: G. C. Macaulay, AN ACCOUNT OF EGYPT: G. C. Macaulay, GERMANY: Thomas Gordon}
+  34:
+    titles: {OF MAN: "Of Man (Leviathan, Part I)", A SAVOYARD VICAR: Profession of Faith of a Savoyard Vicar}
+  35: {single: {title: "Chronicle and Romance: Froissart, Malory, Holinshed", author: Froissart; Sir Thomas Malory; Raphael Holinshed, translator: "Lord Berners (Froissart)"}}
+  36: {translators: {THE PRINCE: N. H. Thomson}}
+  37:
+    by_author: true
+    titles: {JOHN LOCKE: Some Thoughts Concerning Education, GEORGE BERKELEY: Three Dialogues between Hylas and Philonous, DAVID HUME: An Enquiry Concerning Human Understanding}
+  38: {exclude: [THE LAW], translators: {JOURNEYS IN DIVERSE PLACES: Stephen Paget}}
+  39: {title_prefix: "Preface: ", min_pages: 2}
+  40: {by_author: true, title_fmt: Poems, titles: {TRADITIONAL BALLADS: Traditional Ballads}, authors: {TRADITIONAL BALLADS: Anonymous}}
+  41: {by_author: true, title_fmt: Poems, min_pages: 2}
+  42: {by_author: true, title_fmt: Poems, min_pages: 2}
+  43: {single: {title: "American Historical Documents, 1000–1904", author: Various}}
+  44:
+    translators: {THE SAYINGS OF CONFUCIUS: James Legge, JOB: King James Version, PSALMS: King James Version, ECCLESIASTES: King James Version, LUKE: King James Version, THE ACTS: King James Version}
+    authors: {THE SAYINGS OF CONFUCIUS: Confucius, JOB: The Bible, PSALMS: The Bible, ECCLESIASTES: The Bible, LUKE: The Bible, THE ACTS: The Bible}
+  45:
+    by_author: true
+    min_pages: 2
+    translators: {BUDDHISM: Henry Clarke Warren, I CORINTHIANS: King James Version, HINDUISM: Edwin Arnold (Bhagavad-Gita)}
+    authors: {I CORINTHIANS: The Bible, GREEK HYMNS: Various, LATIN HYMNS: Various, MODERN HYMNS: Various, BUDDHISM: Buddhist scriptures, HINDUISM: Hindu scriptures, THE KORAN: The Koran, THE CONVERSION OF ANIMALS: Buddhist scriptures}
+    titles: {BUDDHISM: Buddhist Writings, HINDUISM: Hindu Writings, THE KORAN: Selections from the Koran, THE CONVERSION OF ANIMALS: "Buddhist Writings: The Conversion of Animals"}
+  46: {}
+  47: {}
+  48: {single: {title: Thoughts and Minor Works, author: Blaise Pascal, translator: "W. F. Trotter (Thoughts); M. L. Booth (Letters); O. W. Wight (Minor Works)"}}
+  49:
+    by_author: true
+    titles: {BEOWULF: Beowulf, THE SONG OF ROLAND: The Song of Roland, THE DESTRUCTION OF: The Destruction of Dá Derga's Hostel,
+             THE STORY OF THE: The Story of the Volsungs and Niblungs, SONGS FROM THE EDDA: Songs from the Elder Edda}
+    authors: {BEOWULF: Anonymous, THE SONG OF ROLAND: Anonymous, THE DESTRUCTION OF: Anonymous, THE STORY OF THE: Anonymous, SONGS FROM THE EDDA: Anonymous}
+    translators: {BEOWULF: Francis B. Gummere, THE SONG OF ROLAND: John O'Hagan, THE DESTRUCTION OF: Whitley Stokes,
+                  THE STORY OF THE: Eiríkr Magnússon and William Morris, SONGS FROM THE EDDA: Eiríkr Magnússon and William Morris}
+  50: {skip: true}                              # reader's guide & indexes: reference, link only
+  51: {title_prefix: "Lecture: ", force_author: "Harvard faculty (Lectures on the Harvard Classics, 1914)"}

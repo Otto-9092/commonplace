@@ -19,8 +19,7 @@
        20
       ]
      },
-     "read": 0,
-     "read_p": 0,
+     "read_card": 0,
      "approx": true
     },
     {
@@ -34,8 +33,7 @@
        43
       ]
      },
-     "read": 0,
-     "read_p": 10,
+     "read_card": 21,
      "approx": true
     },
     {
@@ -49,8 +47,7 @@
        59
       ]
      },
-     "read": 0,
-     "read_p": 55,
+     "read_card": 44,
      "approx": true
     },
     {
@@ -64,8 +61,7 @@
        79
       ]
      },
-     "read": 0,
-     "read_p": 63,
+     "read_card": 60,
      "approx": true
     }
    ],
@@ -104,8 +100,7 @@
        20
       ]
      },
-     "read": 0,
-     "read_p": 0,
+     "read_card": 0,
      "approx": true
     },
     {
@@ -119,8 +114,7 @@
        43
       ]
      },
-     "read": 0,
-     "read_p": 54,
+     "read_card": 21,
      "approx": true
     },
     {
@@ -134,8 +128,7 @@
        73
       ]
      },
-     "read": 0,
-     "read_p": 131,
+     "read_card": 44,
      "approx": true
     },
     {
@@ -149,8 +142,7 @@
        99
       ]
      },
-     "read": 0,
-     "read_p": 271,
+     "read_card": 74,
      "approx": true
     },
     {
@@ -164,8 +156,7 @@
        139
       ]
      },
-     "read": 0,
-     "read_p": 362,
+     "read_card": 100,
      "approx": true
     },
     {
@@ -179,8 +170,7 @@
        160
       ]
      },
-     "read": 0,
-     "read_p": 464,
+     "read_card": 140,
      "approx": true
     },
     {
@@ -194,8 +184,7 @@
        186
       ]
      },
-     "read": 0,
-     "read_p": 493,
+     "read_card": 161,
      "approx": true
     },
     {
@@ -209,8 +198,7 @@
        220
       ]
      },
-     "read": 0,
-     "read_p": 601,
+     "read_card": 187,
      "approx": true
     }
    ],
@@ -249,8 +237,7 @@
        21
       ]
      },
-     "read": 0,
-     "read_p": 0
+     "read_card": 0
     },
     {
      "title": "Aphorisms 22 - 40",
@@ -263,8 +250,7 @@
        41
       ]
      },
-     "read": 21,
-     "read_p": 0
+     "read_card": 22
     },
     {
      "title": "Aphorisms 41 - 65",
@@ -277,8 +263,7 @@
        71
       ]
      },
-     "read": 40,
-     "read_p": 0
+     "read_card": 42
     },
     {
      "title": "Aphorisms 66 - 90",
@@ -291,8 +276,7 @@
        104
       ]
      },
-     "read": 65,
-     "read_p": 0
+     "read_card": 72
     },
     {
      "title": "Aphorisms 91 - 115",
@@ -305,8 +289,7 @@
        135
       ]
      },
-     "read": 90,
-     "read_p": 0
+     "read_card": 105
     },
     {
      "title": "Aphorisms 116 - 140",
@@ -319,8 +302,7 @@
        162
       ]
      },
-     "read": 115,
-     "read_p": 0
+     "read_card": 136
     },
     {
      "title": "Aphorisms 141 - 175",
@@ -333,8 +315,7 @@
        199
       ]
      },
-     "read": 140,
-     "read_p": 0
+     "read_card": 163
     },
     {
      "title": "Aphorisms 176 - 181 Appendix A & B ( Appendix B is The Hymn of Cleanthes )",
@@ -347,8 +328,7 @@
        205
       ]
      },
-     "read": 175,
-     "read_p": 0
+     "read_card": 200
     }
    ],
    "rights": "LibriVox recordings are in the public domain in the USA. archive.org rights: Public Domain Mark / CC0 on archive.org",
@@ -393,8 +373,7 @@
        24
       ]
      },
-     "read": 0,
-     "read_p": 0
+     "read_card": 0
     },
     {
      "title": "Chapter 2",
@@ -407,8 +386,7 @@
        43
       ]
      },
-     "read": 17,
-     "read_p": 0
+     "read_card": 25
     },
     {
      "title": "Chapter 3",
@@ -421,8 +399,7 @@
        68
       ]
      },
-     "read": 34,
-     "read_p": 0
+     "read_card": 44
     },
     {
      "title": "Chapter 4",
@@ -435,8 +412,7 @@
        122
       ]
      },
-     "read": 50,
-     "read_p": 0
+     "read_card": 69
     },
     {
      "title": "Chapter 5",
@@ -449,8 +425,7 @@
        163
       ]
      },
-     "read": 101,
-     "read_p": 0
+     "read_card": 123
     },
     {
      "title": "Chapter 6",
@@ -463,8 +438,7 @@
        224
       ]
      },
-     "read": 137,
-     "read_p": 0
+     "read_card": 164
     },
     {
      "title": "Chapter 7",
@@ -477,8 +451,7 @@
        295
       ]
      },
-     "read": 196,
-     "read_p": 0
+     "read_card": 225
     },
     {
      "title": "Chapter 8",
@@ -491,8 +464,7 @@
        356
       ]
      },
-     "read": 271,
-     "read_p": 0
+     "read_card": 296
     },
     {
      "title": "Chapter 9",
@@ -505,8 +477,7 @@
        406
       ]
      },
-     "read": 332,
-     "read_p": 0
+     "read_card": 357
     },
     {
      "title": "Chapter 10",
@@ -519,8 +490,7 @@
        452
       ]
      },
-     "read": 374,
-     "read_p": 0
+     "read_card": 407
     },
     {
      "title": "Chapter 11",
@@ -533,8 +503,7 @@
        496
       ]
      },
-     "read": 412,
-     "read_p": 0
+     "read_card": 453
     },
     {
      "title": "Chapter 12",
@@ -547,8 +516,7 @@
        534
       ]
      },
-     "read": 451,
-     "read_p": 0
+     "read_card": 497
     },
     {
      "title": "M. Aurelius Antoninus",
@@ -600,8 +568,7 @@
        30
       ]
      },
-     "read": 0,
-     "read_p": 0,
+     "read_card": 0,
      "approx": true
     },
     {
@@ -615,8 +582,7 @@
        58
       ]
      },
-     "read": 17,
-     "read_p": 0,
+     "read_card": 31,
      "approx": true
     },
     {
@@ -630,8 +596,7 @@
        95
       ]
      },
-     "read": 38,
-     "read_p": 0,
+     "read_card": 59,
      "approx": true
     },
     {
@@ -645,8 +610,7 @@
        124
       ]
      },
-     "read": 62,
-     "read_p": 0,
+     "read_card": 96,
      "approx": true
     },
     {
@@ -660,8 +624,7 @@
        142
       ]
      },
-     "read": 81,
-     "read_p": 0,
+     "read_card": 125,
      "approx": true
     },
     {
@@ -675,8 +638,7 @@
        176
       ]
      },
-     "read": 96,
-     "read_p": 0,
+     "read_card": 143,
      "approx": true
     },
     {
@@ -690,8 +652,7 @@
        208
       ]
      },
-     "read": 120,
-     "read_p": 0,
+     "read_card": 177,
      "approx": true
     },
     {
@@ -705,8 +666,7 @@
        242
       ]
      },
-     "read": 141,
-     "read_p": 0,
+     "read_card": 209,
      "approx": true
     },
     {
@@ -720,8 +680,7 @@
        265
       ]
      },
-     "read": 169,
-     "read_p": 0,
+     "read_card": 243,
      "approx": true
     },
     {
@@ -735,8 +694,7 @@
        288
       ]
      },
-     "read": 185,
-     "read_p": 0,
+     "read_card": 266,
      "approx": true
     },
     {
@@ -750,8 +708,7 @@
        314
       ]
      },
-     "read": 202,
-     "read_p": 0,
+     "read_card": 289,
      "approx": true
     },
     {
@@ -765,8 +722,7 @@
        340
       ]
      },
-     "read": 223,
-     "read_p": 0,
+     "read_card": 315,
      "approx": true
     },
     {
@@ -780,8 +736,7 @@
        366
       ]
      },
-     "read": 245,
-     "read_p": 0,
+     "read_card": 341,
      "approx": true
     },
     {
@@ -795,8 +750,7 @@
        399
       ]
      },
-     "read": 261,
-     "read_p": 0,
+     "read_card": 367,
      "approx": true
     },
     {
@@ -810,8 +764,7 @@
        426
       ]
      },
-     "read": 285,
-     "read_p": 0,
+     "read_card": 400,
      "approx": true
     },
     {
@@ -825,8 +778,7 @@
        448
       ]
      },
-     "read": 305,
-     "read_p": 0,
+     "read_card": 427,
      "approx": true
     },
     {
@@ -840,8 +792,7 @@
        461
       ]
      },
-     "read": 320,
-     "read_p": 0,
+     "read_card": 449,
      "approx": true
     },
     {
@@ -855,8 +806,7 @@
        487
       ]
      },
-     "read": 331,
-     "read_p": 0,
+     "read_card": 462,
      "approx": true
     },
     {
@@ -870,8 +820,7 @@
        504
       ]
      },
-     "read": 349,
-     "read_p": 0,
+     "read_card": 488,
      "approx": true
     },
     {
@@ -885,8 +834,7 @@
        539
       ]
      },
-     "read": 361,
-     "read_p": 0,
+     "read_card": 505,
      "approx": true
     },
     {
@@ -900,8 +848,7 @@
        564
       ]
      },
-     "read": 382,
-     "read_p": 0,
+     "read_card": 540,
      "approx": true
     },
     {
@@ -915,8 +862,7 @@
        589
       ]
      },
-     "read": 403,
-     "read_p": 0,
+     "read_card": 565,
      "approx": true
     },
     {
@@ -930,8 +876,7 @@
        615
       ]
      },
-     "read": 420,
-     "read_p": 0,
+     "read_card": 590,
      "approx": true
     },
     {
@@ -945,8 +890,7 @@
        639
       ]
      },
-     "read": 444,
-     "read_p": 0,
+     "read_card": 616,
      "approx": true
     },
     {
@@ -960,8 +904,7 @@
        672
       ]
      },
-     "read": 464,
-     "read_p": 0,
+     "read_card": 640,
      "approx": true
     },
     {
@@ -975,8 +918,7 @@
        696
       ]
      },
-     "read": 489,
-     "read_p": 0,
+     "read_card": 673,
      "approx": true
     },
     {
@@ -990,8 +932,7 @@
        718
       ]
      },
-     "read": 505,
-     "read_p": 0,
+     "read_card": 697,
      "approx": true
     },
     {
@@ -1005,8 +946,7 @@
        738
       ]
      },
-     "read": 521,
-     "read_p": 0,
+     "read_card": 719,
      "approx": true
     },
     {
@@ -1020,8 +960,7 @@
        761
       ]
      },
-     "read": 532,
-     "read_p": 0,
+     "read_card": 739,
      "approx": true
     },
     {
@@ -1035,8 +974,7 @@
        793
       ]
      },
-     "read": 547,
-     "read_p": 0,
+     "read_card": 762,
      "approx": true
     },
     {
@@ -1050,8 +988,7 @@
        811
       ]
      },
-     "read": 567,
-     "read_p": 0,
+     "read_card": 794,
      "approx": true
     },
     {
@@ -1065,8 +1002,7 @@
        855
       ]
      },
-     "read": 581,
-     "read_p": 0,
+     "read_card": 812,
      "approx": true
     },
     {
@@ -1080,8 +1016,7 @@
        884
       ]
      },
-     "read": 612,
-     "read_p": 0,
+     "read_card": 856,
      "approx": true
     },
     {
@@ -1095,8 +1030,7 @@
        901
       ]
      },
-     "read": 634,
-     "read_p": 0,
+     "read_card": 885,
      "approx": true
     },
     {
@@ -1110,8 +1044,7 @@
        916
       ]
      },
-     "read": 648,
-     "read_p": 0,
+     "read_card": 902,
      "approx": true
     },
     {
@@ -1125,8 +1058,7 @@
        936
       ]
      },
-     "read": 657,
-     "read_p": 0,
+     "read_card": 917,
      "approx": true
     },
     {
@@ -1140,8 +1072,7 @@
        958
       ]
      },
-     "read": 670,
-     "read_p": 0,
+     "read_card": 937,
      "approx": true
     },
     {
@@ -1155,8 +1086,7 @@
        982
       ]
      },
-     "read": 686,
-     "read_p": 0,
+     "read_card": 959,
      "approx": true
     },
     {
@@ -1170,8 +1100,7 @@
        1000
       ]
      },
-     "read": 707,
-     "read_p": 0,
+     "read_card": 983,
      "approx": true
     }
    ],
@@ -1229,8 +1158,7 @@
        13
       ]
      },
-     "read": 0,
-     "read_p": 0,
+     "read_card": 0,
      "approx": true
     },
     {
@@ -1244,8 +1172,7 @@
        33
       ]
      },
-     "read": 1,
-     "read_p": 1,
+     "read_card": 14,
      "approx": true
     },
     {
@@ -1259,8 +1186,7 @@
        63
       ]
      },
-     "read": 2,
-     "read_p": 0,
+     "read_card": 34,
      "approx": true
     },
     {
@@ -1274,8 +1200,7 @@
        75
       ]
      },
-     "read": 3,
-     "read_p": 0,
+     "read_card": 64,
      "approx": true
     },
     {
@@ -1289,8 +1214,7 @@
        93
       ]
      },
-     "read": 4,
-     "read_p": 0,
+     "read_card": 76,
      "approx": true
     },
     {
@@ -1304,8 +1228,7 @@
        109
       ]
      },
-     "read": 5,
-     "read_p": 0,
+     "read_card": 94,
      "approx": true
     },
     {
@@ -1319,8 +1242,7 @@
        127
       ]
      },
-     "read": 5,
-     "read_p": 8,
+     "read_card": 110,
      "approx": true
     },
     {
@@ -1334,8 +1256,7 @@
        155
       ]
      },
-     "read": 6,
-     "read_p": 0,
+     "read_card": 128,
      "approx": true
     },
     {
@@ -1349,8 +1270,7 @@
        186
       ]
      },
-     "read": 7,
-     "read_p": 0,
+     "read_card": 156,
      "approx": true
     },
     {
@@ -1364,8 +1284,7 @@
        207
       ]
      },
-     "read": 8,
-     "read_p": 0,
+     "read_card": 187,
      "approx": true
     },
     {
@@ -1379,8 +1298,7 @@
        233
       ]
      },
-     "read": 9,
-     "read_p": 0,
+     "read_card": 208,
      "approx": true
     },
     {
@@ -1394,8 +1312,7 @@
        258
       ]
      },
-     "read": 10,
-     "read_p": 0,
+     "read_card": 234,
      "approx": true
     },
     {
@@ -1409,8 +1326,7 @@
        287
       ]
      },
-     "read": 11,
-     "read_p": 0,
+     "read_card": 259,
      "approx": true
     },
     {
@@ -1424,8 +1340,7 @@
        306
       ]
      },
-     "read": 12,
-     "read_p": 0,
+     "read_card": 288,
      "approx": true
     },
     {
@@ -1439,8 +1354,7 @@
        332
       ]
      },
-     "read": 13,
-     "read_p": 0,
+     "read_card": 307,
      "approx": true
     },
     {
@@ -1454,8 +1368,7 @@
        356
       ]
      },
-     "read": 13,
-     "read_p": 13,
+     "read_card": 333,
      "approx": true
     },
     {
@@ -1469,8 +1382,7 @@
        383
       ]
      },
-     "read": 14,
-     "read_p": 13,
+     "read_card": 357,
      "approx": true
     },
     {
@@ -1484,8 +1396,7 @@
        415
       ]
      },
-     "read": 16,
-     "read_p": 0,
+     "read_card": 384,
      "approx": true
     },
     {
@@ -1499,8 +1410,7 @@
        442
       ]
      },
-     "read": 17,
-     "read_p": 0,
+     "read_card": 416,
      "approx": true
     },
     {
@@ -1514,8 +1424,7 @@
        447
       ]
      },
-     "read": 17,
-     "read_p": 14,
+     "read_card": 443,
      "approx": true
     },
     {
@@ -1529,8 +1438,7 @@
        457
       ]
      },
-     "read": 19,
-     "read_p": 0,
+     "read_card": 448,
      "approx": true
     },
     {
@@ -1544,8 +1452,7 @@
        486
       ]
      },
-     "read": 20,
-     "read_p": 0,
+     "read_card": 458,
      "approx": true
     },
     {
@@ -1559,8 +1466,7 @@
        516
       ]
      },
-     "read": 21,
-     "read_p": 0,
+     "read_card": 487,
      "approx": true
     },
     {
@@ -1574,8 +1480,7 @@
        544
       ]
      },
-     "read": 23,
-     "read_p": 0,
+     "read_card": 517,
      "approx": true
     },
     {
@@ -1589,8 +1494,7 @@
        560
       ]
      },
-     "read": 24,
-     "read_p": 0,
+     "read_card": 545,
      "approx": true
     },
     {
@@ -1604,8 +1508,7 @@
        583
       ]
      },
-     "read": 24,
-     "read_p": 10,
+     "read_card": 561,
      "approx": true
     },
     {
@@ -1619,8 +1522,7 @@
        615
       ]
      },
-     "read": 25,
-     "read_p": 11,
+     "read_card": 584,
      "approx": true
     },
     {
@@ -1634,8 +1536,7 @@
        651
       ]
      },
-     "read": 27,
-     "read_p": 0,
+     "read_card": 616,
      "approx": true
     },
     {
@@ -1649,8 +1550,7 @@
        679
       ]
      },
-     "read": 28,
-     "read_p": 0,
+     "read_card": 652,
      "approx": true
     },
     {
@@ -1664,8 +1564,7 @@
        702
       ]
      },
-     "read": 29,
-     "read_p": 1,
+     "read_card": 680,
      "approx": true
     },
     {
@@ -1679,8 +1578,7 @@
        732
       ]
      },
-     "read": 30,
-     "read_p": 2,
+     "read_card": 703,
      "approx": true
     },
     {
@@ -1694,8 +1592,7 @@
        760
       ]
      },
-     "read": 31,
-     "read_p": 0,
+     "read_card": 733,
      "approx": true
     },
     {
@@ -1709,8 +1606,7 @@
        793
       ]
      },
-     "read": 31,
-     "read_p": 18,
+     "read_card": 761,
      "approx": true
     },
     {
@@ -1724,8 +1620,7 @@
        815
       ]
      },
-     "read": 32,
-     "read_p": 16,
+     "read_card": 794,
      "approx": true
     },
     {
@@ -1739,8 +1634,7 @@
        835
       ]
      },
-     "read": 34,
-     "read_p": 0,
+     "read_card": 816,
      "approx": true
     },
     {
@@ -1754,8 +1648,7 @@
        859
       ]
      },
-     "read": 34,
-     "read_p": 10,
+     "read_card": 836,
      "approx": true
     },
     {
@@ -1769,8 +1662,7 @@
        886
       ]
      },
-     "read": 35,
-     "read_p": 11,
+     "read_card": 860,
      "approx": true
     },
     {
@@ -1784,8 +1676,7 @@
        914
       ]
      },
-     "read": 37,
-     "read_p": 0,
+     "read_card": 887,
      "approx": true
     },
     {
@@ -1799,8 +1690,7 @@
        940
       ]
      },
-     "read": 38,
-     "read_p": 0,
+     "read_card": 915,
      "approx": true
     },
     {
@@ -1814,8 +1704,7 @@
        967
       ]
      },
-     "read": 39,
-     "read_p": 2,
+     "read_card": 941,
      "approx": true
     },
     {
@@ -1829,8 +1718,7 @@
        1001
       ]
      },
-     "read": 40,
-     "read_p": 0,
+     "read_card": 968,
      "approx": true
     },
     {
@@ -1844,8 +1732,7 @@
        1026
       ]
      },
-     "read": 41,
-     "read_p": 0,
+     "read_card": 1002,
      "approx": true
     },
     {
@@ -1859,8 +1746,7 @@
        1040
       ]
      },
-     "read": 42,
-     "read_p": 0,
+     "read_card": 1027,
      "approx": true
     },
     {
@@ -1874,8 +1760,7 @@
        1059
       ]
      },
-     "read": 42,
-     "read_p": 16,
+     "read_card": 1041,
      "approx": true
     },
     {
@@ -1889,8 +1774,7 @@
        1078
       ]
      },
-     "read": 43,
-     "read_p": 3,
+     "read_card": 1060,
      "approx": true
     },
     {
@@ -1904,8 +1788,7 @@
        1101
       ]
      },
-     "read": 44,
-     "read_p": 3,
+     "read_card": 1079,
      "approx": true
     },
     {
@@ -1919,8 +1802,7 @@
        1120
       ]
      },
-     "read": 45,
-     "read_p": 7,
+     "read_card": 1102,
      "approx": true
     },
     {
@@ -1934,8 +1816,7 @@
        1140
       ]
      },
-     "read": 46,
-     "read_p": 7,
+     "read_card": 1121,
      "approx": true
     },
     {
@@ -1949,8 +1830,7 @@
        1165
       ]
      },
-     "read": 47,
-     "read_p": 5,
+     "read_card": 1141,
      "approx": true
     },
     {
@@ -1964,8 +1844,7 @@
        1181
       ]
      },
-     "read": 47,
-     "read_p": 14,
+     "read_card": 1166,
      "approx": true
     },
     {
@@ -1979,8 +1858,7 @@
        1195
       ]
      },
-     "read": 49,
-     "read_p": 0,
+     "read_card": 1182,
      "approx": true
     }
    ],
@@ -2026,8 +1904,7 @@
        30
       ]
      },
-     "read": 0,
-     "read_p": 0,
+     "read_card": 0,
      "approx": true
     },
     {
@@ -2041,8 +1918,7 @@
        53
       ]
      },
-     "read": 0,
-     "read_p": 29,
+     "read_card": 31,
      "approx": true
     },
     {
@@ -2056,8 +1932,7 @@
        70
       ]
      },
-     "read": 0,
-     "read_p": 56,
+     "read_card": 54,
      "approx": true
     },
     {
@@ -2071,8 +1946,7 @@
        90
       ]
      },
-     "read": 0,
-     "read_p": 68,
+     "read_card": 71,
      "approx": true
     },
     {
@@ -2086,8 +1960,7 @@
        101
       ]
      },
-     "read": 0,
-     "read_p": 84,
+     "read_card": 91,
      "approx": true
     },
     {
@@ -2101,8 +1974,7 @@
        133
       ]
      },
-     "read": 0,
-     "read_p": 93,
+     "read_card": 102,
      "approx": true
     },
     {
@@ -2116,8 +1988,7 @@
        172
       ]
      },
-     "read": 0,
-     "read_p": 120,
+     "read_card": 134,
      "approx": true
     },
     {
@@ -2131,8 +2002,7 @@
        201
       ]
      },
-     "read": 0,
-     "read_p": 158,
+     "read_card": 173,
      "approx": true
     },
     {
@@ -2146,8 +2016,7 @@
        238
       ]
      },
-     "read": 0,
-     "read_p": 181,
+     "read_card": 202,
      "approx": true
     },
     {
@@ -2161,8 +2030,7 @@
        259
       ]
      },
-     "read": 0,
-     "read_p": 222,
+     "read_card": 239,
      "approx": true
     },
     {
@@ -2176,8 +2044,7 @@
        279
       ]
      },
-     "read": 0,
-     "read_p": 260,
+     "read_card": 260,
      "approx": true
     },
     {
@@ -2191,8 +2058,7 @@
        302
       ]
      },
-     "read": 0,
-     "read_p": 276,
+     "read_card": 280,
      "approx": true
     },
     {
@@ -2206,8 +2072,7 @@
        340
       ]
      },
-     "read": 0,
-     "read_p": 296,
+     "read_card": 303,
      "approx": true
     },
     {
@@ -2221,8 +2086,7 @@
        346
       ]
      },
-     "read": 0,
-     "read_p": 327,
+     "read_card": 341,
      "approx": true
     },
     {
@@ -2236,8 +2100,7 @@
        356
       ]
      },
-     "read": 0,
-     "read_p": 333,
+     "read_card": 347,
      "approx": true
     },
     {
@@ -2251,8 +2114,7 @@
        386
       ]
      },
-     "read": 0,
-     "read_p": 343,
+     "read_card": 357,
      "approx": true
     },
     {
@@ -2266,8 +2128,7 @@
        410
       ]
      },
-     "read": 0,
-     "read_p": 380,
+     "read_card": 387,
      "approx": true
     },
     {
@@ -2281,8 +2142,7 @@
        421
       ]
      },
-     "read": 0,
-     "read_p": 400,
+     "read_card": 411,
      "approx": true
     },
     {
@@ -2296,8 +2156,7 @@
        468
       ]
      },
-     "read": 0,
-     "read_p": 410,
+     "read_card": 422,
      "approx": true
     },
     {
@@ -2343,8 +2202,7 @@
        10
       ]
      },
-     "read": 0,
-     "read_p": 0
+     "read_card": 0
     },
     {
      "title": "Federalist No. 02 by John Jay",
@@ -2357,8 +2215,7 @@
        22
       ]
      },
-     "read": 1,
-     "read_p": 0
+     "read_card": 11
     },
     {
      "title": "Federalist No. 03 by John Jay",
@@ -2371,8 +2228,7 @@
        35
       ]
      },
-     "read": 2,
-     "read_p": 0
+     "read_card": 23
     },
     {
      "title": "Federalist No. 04 by John Jay",
@@ -2385,8 +2241,7 @@
        48
       ]
      },
-     "read": 3,
-     "read_p": 0
+     "read_card": 36
     },
     {
      "title": "Federalist No. 05 by John Jay",
@@ -2399,8 +2254,7 @@
        58
       ]
      },
-     "read": 4,
-     "read_p": 0
+     "read_card": 49
     },
     {
      "title": "Federalist No. 06 by Alexander Hamilton",
@@ -2413,8 +2267,7 @@
        75
       ]
      },
-     "read": 5,
-     "read_p": 0
+     "read_card": 59
     },
     {
      "title": "Federalist No. 07 by Alexander Hamilton",
@@ -2427,8 +2280,7 @@
        91
       ]
      },
-     "read": 6,
-     "read_p": 0
+     "read_card": 76
     },
     {
      "title": "Federalist No. 08 by Alexander Hamilton",
@@ -2441,8 +2293,7 @@
        108
       ]
      },
-     "read": 7,
-     "read_p": 0
+     "read_card": 92
     },
     {
      "title": "Federalist No. 09 by Alexander Hamilton",
@@ -2455,8 +2306,7 @@
        122
       ]
      },
-     "read": 8,
-     "read_p": 0
+     "read_card": 109
     },
     {
      "title": "Federalist No. 10 by James Madison",
@@ -2469,8 +2319,7 @@
        143
       ]
      },
-     "read": 9,
-     "read_p": 0
+     "read_card": 123
     },
     {
      "title": "Federalist No. 11 by Alexander Hamilton",
@@ -2483,8 +2332,7 @@
        161
       ]
      },
-     "read": 10,
-     "read_p": 0
+     "read_card": 144
     },
     {
      "title": "Federalist No. 12 by Alexander Hamilton",
@@ -2497,8 +2345,7 @@
        178
       ]
      },
-     "read": 11,
-     "read_p": 0
+     "read_card": 162
     },
     {
      "title": "Federalist No. 13 by Alexander Hamilton",
@@ -2511,8 +2358,7 @@
        184
       ]
      },
-     "read": 12,
-     "read_p": 0
+     "read_card": 179
     },
     {
      "title": "Federalist No. 14 by James Madison",
@@ -2525,8 +2371,7 @@
        199
       ]
      },
-     "read": 13,
-     "read_p": 0
+     "read_card": 185
     },
     {
      "title": "Federalist No. 15 by Alexander Hamilton",
@@ -2539,8 +2384,7 @@
        224
       ]
      },
-     "read": 14,
-     "read_p": 0
+     "read_card": 200
     },
     {
      "title": "Federalist No. 16 by Alexander Hamilton",
@@ -2553,8 +2397,7 @@
        240
       ]
      },
-     "read": 15,
-     "read_p": 0
+     "read_card": 225
     },
     {
      "title": "Federalist No. 17 by Alexander Hamilton",
@@ -2567,8 +2410,7 @@
        252
       ]
      },
-     "read": 16,
-     "read_p": 0
+     "read_card": 241
     },
     {
      "title": "Federalist No. 18 by James Madison",
@@ -2581,8 +2423,7 @@
        269
       ]
      },
-     "read": 17,
-     "read_p": 0
+     "read_card": 253
     },
     {
      "title": "Federalist No. 19 by James Madison",
@@ -2595,8 +2436,7 @@
        286
       ]
      },
-     "read": 18,
-     "read_p": 0
+     "read_card": 270
     },
     {
      "title": "Federalist No. 20 by James Madison",
@@ -2609,8 +2449,7 @@
        298
       ]
      },
-     "read": 19,
-     "read_p": 0
+     "read_card": 287
     },
     {
      "title": "Federalist No. 21 by Alexander Hamilton",
@@ -2623,8 +2462,7 @@
        313
       ]
      },
-     "read": 20,
-     "read_p": 0
+     "read_card": 299
     },
     {
      "title": "Federalist No. 22 by Alexander Hamilton",
@@ -2637,8 +2475,7 @@
        340
       ]
      },
-     "read": 21,
-     "read_p": 0
+     "read_card": 314
     },
     {
      "title": "Federalist No. 23 by Alexander Hamilton",
@@ -2651,8 +2488,7 @@
        354
       ]
      },
-     "read": 22,
-     "read_p": 0
+     "read_card": 341
     },
     {
      "title": "Federalist No. 24 by Alexander Hamilton",
@@ -2665,8 +2501,7 @@
        370
       ]
      },
-     "read": 23,
-     "read_p": 0
+     "read_card": 355
     },
     {
      "title": "Federalist No. 25 by Alexander Hamilton",
@@ -2679,8 +2514,7 @@
        384
       ]
      },
-     "read": 24,
-     "read_p": 0
+     "read_card": 371
     },
     {
      "title": "Federalist No. 26 by Alexander Hamilton",
@@ -2693,8 +2527,7 @@
        401
       ]
      },
-     "read": 25,
-     "read_p": 0
+     "read_card": 385
     },
     {
      "title": "Federalist No. 27 by Alexander Hamilton",
@@ -2707,8 +2540,7 @@
        411
       ]
      },
-     "read": 26,
-     "read_p": 0
+     "read_card": 402
     },
     {
      "title": "Federalist No. 28 by Alexander Hamilton",
@@ -2721,8 +2553,7 @@
        424
       ]
      },
-     "read": 27,
-     "read_p": 0
+     "read_card": 412
     },
     {
      "title": "Federalist No. 29 by Alexander Hamilton",
@@ -2735,8 +2566,7 @@
        439
       ]
      },
-     "read": 28,
-     "read_p": 0
+     "read_card": 425
     },
     {
      "title": "Federalist No. 30 by Alexander Hamilton",
@@ -2749,8 +2579,7 @@
        453
       ]
      },
-     "read": 29,
-     "read_p": 0
+     "read_card": 440
     },
     {
      "title": "Federalist No. 31 by Alexander Hamilton",
@@ -2763,8 +2592,7 @@
        466
       ]
      },
-     "read": 30,
-     "read_p": 0
+     "read_card": 454
     },
     {
      "title": "Federalist No. 32 by Alexander Hamilton",
@@ -2777,8 +2605,7 @@
        475
       ]
      },
-     "read": 31,
-     "read_p": 0
+     "read_card": 467
     },
     {
      "title": "Federalist No. 33 by Alexander Hamilton",
@@ -2791,8 +2618,7 @@
        487
       ]
      },
-     "read": 32,
-     "read_p": 0
+     "read_card": 476
     },
     {
      "title": "Federalist No. 34 by Alexander Hamilton",
@@ -2805,8 +2631,7 @@
        501
       ]
      },
-     "read": 33,
-     "read_p": 0
+     "read_card": 488
     },
     {
      "title": "Federalist No. 35 by Alexander Hamilton",
@@ -2819,8 +2644,7 @@
        517
       ]
      },
-     "read": 34,
-     "read_p": 0
+     "read_card": 502
     },
     {
      "title": "Federalist No. 36 by Alexander Hamilton",
@@ -2833,8 +2657,7 @@
        537
       ]
      },
-     "read": 35,
-     "read_p": 0
+     "read_card": 518
     },
     {
      "title": "Federalist No. 37 by James Madison",
@@ -2847,8 +2670,7 @@
        555
       ]
      },
-     "read": 36,
-     "read_p": 0
+     "read_card": 538
     },
     {
      "title": "Federalist No. 38 by James Madison",
@@ -2861,8 +2683,7 @@
        579
       ]
      },
-     "read": 37,
-     "read_p": 0
+     "read_card": 556
     },
     {
      "title": "Federalist No. 39 by James Madison",
@@ -2875,8 +2696,7 @@
        597
       ]
      },
-     "read": 38,
-     "read_p": 0
+     "read_card": 580
     },
     {
      "title": "Federalist No. 40 by James Madison",
@@ -2889,8 +2709,7 @@
        619
       ]
      },
-     "read": 39,
-     "read_p": 0
+     "read_card": 598
     },
     {
      "title": "Federalist No. 41 by James Madison",
@@ -2903,8 +2722,7 @@
        646
       ]
      },
-     "read": 40,
-     "read_p": 0
+     "read_card": 620
     },
     {
      "title": "Federalist No. 42 by James Madison",
@@ -2917,8 +2735,7 @@
        667
       ]
      },
-     "read": 41,
-     "read_p": 0
+     "read_card": 647
     },
     {
      "title": "Federalist No. 43 by James Madison",
@@ -2931,8 +2748,7 @@
        694
       ]
      },
-     "read": 42,
-     "read_p": 0
+     "read_card": 668
     },
     {
      "title": "Federalist No. 44 by James Madison",
@@ -2945,8 +2761,7 @@
        717
       ]
      },
-     "read": 43,
-     "read_p": 0
+     "read_card": 695
     },
     {
      "title": "Federalist No. 45 by James Madison",
@@ -2959,8 +2774,7 @@
        735
       ]
      },
-     "read": 44,
-     "read_p": 0
+     "read_card": 718
     },
     {
      "title": "Federalist No. 46 by James Madison",
@@ -2973,8 +2787,7 @@
        753
       ]
      },
-     "read": 45,
-     "read_p": 0
+     "read_card": 736
     },
     {
      "title": "Federalist No. 47 by James Madison",
@@ -2987,8 +2800,7 @@
        772
       ]
      },
-     "read": 46,
-     "read_p": 0
+     "read_card": 754
     },
     {
      "title": "Federalist No. 48 by James Madison",
@@ -3001,8 +2813,7 @@
        787
       ]
      },
-     "read": 47,
-     "read_p": 0
+     "read_card": 773
     },
     {
      "title": "Federalist No. 49 by James Madison",
@@ -3015,8 +2826,7 @@
        799
       ]
      },
-     "read": 48,
-     "read_p": 0
+     "read_card": 788
     },
     {
      "title": "Federalist No. 50 by James Madison",
@@ -3029,8 +2839,7 @@
        808
       ]
      },
-     "read": 49,
-     "read_p": 0
+     "read_card": 800
     },
     {
      "title": "Federalist No. 51 by James Madison",
@@ -3043,8 +2852,7 @@
        822
       ]
      },
-     "read": 50,
-     "read_p": 0
+     "read_card": 809
     },
     {
      "title": "Federalist No. 52 by James Madison",
@@ -3057,8 +2865,7 @@
        836
       ]
      },
-     "read": 51,
-     "read_p": 0
+     "read_card": 823
     },
     {
      "title": "Federalist No. 53 by James Madison",
@@ -3071,8 +2878,7 @@
        849
       ]
      },
-     "read": 52,
-     "read_p": 0
+     "read_card": 837
     },
     {
      "title": "Federalist No. 54 by James Madison",
@@ -3085,8 +2891,7 @@
        863
       ]
      },
-     "read": 53,
-     "read_p": 0
+     "read_card": 850
     },
     {
      "title": "Federalist No. 55 by James Madison",
@@ -3099,8 +2904,7 @@
        877
       ]
      },
-     "read": 54,
-     "read_p": 0
+     "read_card": 864
     },
     {
      "title": "Federalist No. 56 by James Madison",
@@ -3113,8 +2917,7 @@
        889
       ]
      },
-     "read": 55,
-     "read_p": 0
+     "read_card": 878
     },
     {
      "title": "Federalist No. 57 by James Madison",
@@ -3127,8 +2930,7 @@
        906
       ]
      },
-     "read": 56,
-     "read_p": 0
+     "read_card": 890
     },
     {
      "title": "Federalist No. 58 by James Madison",
@@ -3141,8 +2943,7 @@
        923
       ]
      },
-     "read": 57,
-     "read_p": 0
+     "read_card": 907
     },
     {
      "title": "Federalist No. 59 by Alexander Hamilton",
@@ -3155,8 +2956,7 @@
        935
       ]
      },
-     "read": 58,
-     "read_p": 0
+     "read_card": 924
     },
     {
      "title": "Federalist No. 60 by Alexander Hamilton",
@@ -3169,8 +2969,7 @@
        951
       ]
      },
-     "read": 59,
-     "read_p": 0
+     "read_card": 936
     },
     {
      "title": "Federalist No. 61 by Alexander Hamilton",
@@ -3183,8 +2982,7 @@
        960
       ]
      },
-     "read": 60,
-     "read_p": 0
+     "read_card": 952
     },
     {
      "title": "Federalist No. 62 by James Madison",
@@ -3197,8 +2995,7 @@
        978
       ]
      },
-     "read": 61,
-     "read_p": 0
+     "read_card": 961
     },
     {
      "title": "Federalist No. 63 by James Madison",
@@ -3211,8 +3008,7 @@
        1000
       ]
      },
-     "read": 62,
-     "read_p": 0
+     "read_card": 979
     },
     {
      "title": "Federalist No. 64 by John Jay",
@@ -3225,8 +3021,7 @@
        1016
       ]
      },
-     "read": 63,
-     "read_p": 0
+     "read_card": 1001
     },
     {
      "title": "Federalist No. 65 by Alexander Hamilton",
@@ -3239,8 +3034,7 @@
        1032
       ]
      },
-     "read": 64,
-     "read_p": 0
+     "read_card": 1017
     },
     {
      "title": "Federalist No. 66 by Alexander Hamilton",
@@ -3253,8 +3047,7 @@
        1049
       ]
      },
-     "read": 65,
-     "read_p": 0
+     "read_card": 1033
     },
     {
      "title": "Federalist No. 67 by Alexander Hamilton",
@@ -3267,8 +3060,7 @@
        1061
       ]
      },
-     "read": 66,
-     "read_p": 0
+     "read_card": 1050
     },
     {
      "title": "Federalist No. 68 by Alexander Hamilton",
@@ -3281,8 +3073,7 @@
        1072
       ]
      },
-     "read": 67,
-     "read_p": 0
+     "read_card": 1062
     },
     {
      "title": "Federalist No. 69 by Alexander Hamilton",
@@ -3295,8 +3086,7 @@
        1092
       ]
      },
-     "read": 68,
-     "read_p": 0
+     "read_card": 1073
     },
     {
      "title": "Federalist No. 70 by Alexander Hamilton",
@@ -3309,8 +3099,7 @@
        1117
       ]
      },
-     "read": 69,
-     "read_p": 0
+     "read_card": 1093
     },
     {
      "title": "Federalist No. 71 by Alexander Hamilton",
@@ -3323,8 +3112,7 @@
        1129
       ]
      },
-     "read": 70,
-     "read_p": 0
+     "read_card": 1118
     },
     {
      "title": "Federalist No. 72 by Alexander Hamilton",
@@ -3337,8 +3125,7 @@
        1145
       ]
      },
-     "read": 71,
-     "read_p": 0
+     "read_card": 1130
     },
     {
      "title": "Federalist No. 73 by Alexander Hamilton",
@@ -3351,8 +3138,7 @@
        1162
       ]
      },
-     "read": 72,
-     "read_p": 0
+     "read_card": 1146
     },
     {
      "title": "Federalist No. 74 by Alexander Hamilton",
@@ -3365,8 +3151,7 @@
        1169
       ]
      },
-     "read": 73,
-     "read_p": 0
+     "read_card": 1163
     },
     {
      "title": "Federalist No. 75 by Alexander Hamilton",
@@ -3379,8 +3164,7 @@
        1182
       ]
      },
-     "read": 74,
-     "read_p": 0
+     "read_card": 1170
     },
     {
      "title": "Federalist No. 76 by Alexander Hamilton",
@@ -3393,8 +3177,7 @@
        1196
       ]
      },
-     "read": 75,
-     "read_p": 0
+     "read_card": 1183
     },
     {
      "title": "Federalist No. 77 by Alexander Hamilton",
@@ -3407,8 +3190,7 @@
        1210
       ]
      },
-     "read": 76,
-     "read_p": 0
+     "read_card": 1197
     },
     {
      "title": "Federalist No. 78 by Alexander Hamilton",
@@ -3421,8 +3203,7 @@
        1235
       ]
      },
-     "read": 77,
-     "read_p": 0
+     "read_card": 1211
     },
     {
      "title": "Federalist No. 79 by Alexander Hamilton",
@@ -3435,8 +3216,7 @@
        1243
       ]
      },
-     "read": 78,
-     "read_p": 0
+     "read_card": 1236
     },
     {
      "title": "Federalist No. 80 by Alexander Hamilton",
@@ -3449,8 +3229,7 @@
        1261
       ]
      },
-     "read": 79,
-     "read_p": 0
+     "read_card": 1244
     },
     {
      "title": "Federalist No. 81 by Alexander Hamilton",
@@ -3463,8 +3242,7 @@
        1289
       ]
      },
-     "read": 80,
-     "read_p": 0
+     "read_card": 1262
     },
     {
      "title": "Federalist No. 82 by Alexander Hamilton",
@@ -3477,8 +3255,7 @@
        1300
       ]
      },
-     "read": 81,
-     "read_p": 0
+     "read_card": 1290
     },
     {
      "title": "Federalist No. 83 by Alexander Hamilton",
@@ -3491,8 +3268,7 @@
        1346
       ]
      },
-     "read": 82,
-     "read_p": 0
+     "read_card": 1301
     },
     {
      "title": "Federalist No. 84 by Alexander Hamilton",
@@ -3505,8 +3281,7 @@
        1376
       ]
      },
-     "read": 83,
-     "read_p": 0
+     "read_card": 1347
     },
     {
      "title": "Federalist No. 85 by Alexander Hamilton",
@@ -3519,8 +3294,7 @@
        1396
       ]
      },
-     "read": 84,
-     "read_p": 0
+     "read_card": 1377
     }
    ],
    "rights": "LibriVox recordings are in the public domain in the USA. archive.org rights: Public Domain Mark / CC0 on archive.org",
@@ -3565,8 +3339,7 @@
        3
       ]
      },
-     "read": 1,
-     "read_p": 0
+     "read_card": 0
     },
     {
      "title": "On Discursiveness in Reading",
@@ -3579,8 +3352,7 @@
        7
       ]
      },
-     "read": 4,
-     "read_p": 0
+     "read_card": 4
     },
     {
      "title": "On True and False Friendship",
@@ -3593,8 +3365,7 @@
        11
       ]
      },
-     "read": 5,
-     "read_p": 0
+     "read_card": 8
     },
     {
      "title": "On the Terrors of Death",
@@ -3607,8 +3378,7 @@
        18
       ]
      },
-     "read": 7,
-     "read_p": 0
+     "read_card": 12
     },
     {
      "title": "On the Philosopher's Mean",
@@ -3621,8 +3391,7 @@
        23
       ]
      },
-     "read": 11,
-     "read_p": 0
+     "read_card": 19
     },
     {
      "title": "On Sharing Knowledge",
@@ -3635,8 +3404,7 @@
        27
       ]
      },
-     "read": 15,
-     "read_p": 0
+     "read_card": 24
     },
     {
      "title": "On Crowds",
@@ -3649,8 +3417,7 @@
        34
       ]
      },
-     "read": 19,
-     "read_p": 0
+     "read_card": 28
     },
     {
      "title": "On the Philosopher's Seclusion",
@@ -3663,8 +3430,7 @@
        41
       ]
      },
-     "read": 22,
-     "read_p": 0
+     "read_card": 35
     },
     {
      "title": "On Philosophy and Friendship",
@@ -3677,8 +3443,7 @@
        56
       ]
      },
-     "read": 29,
-     "read_p": 0
+     "read_card": 42
     },
     {
      "title": "On Living to Onself",
@@ -3691,8 +3456,7 @@
        60
       ]
      },
-     "read": 37,
-     "read_p": 0
+     "read_card": 57
     },
     {
      "title": "On the Blush of Modesty",
@@ -3705,8 +3469,7 @@
        66
       ]
      },
-     "read": 40,
-     "read_p": 0
+     "read_card": 61
     },
     {
      "title": "On Old Age",
@@ -3719,8 +3482,7 @@
        74
       ]
      },
-     "read": 43,
-     "read_p": 0
+     "read_card": 67
     },
     {
      "title": "On Groundless Fears",
@@ -3733,8 +3495,7 @@
        86
       ]
      },
-     "read": 46,
-     "read_p": 0
+     "read_card": 75
     },
     {
      "title": "On the Reasons for Withdrawing from the World",
@@ -3747,8 +3508,7 @@
        99
       ]
      },
-     "read": 54,
-     "read_p": 0
+     "read_card": 87
     },
     {
      "title": "On Brawn and Brains",
@@ -3761,8 +3521,7 @@
        106
       ]
      },
-     "read": 62,
-     "read_p": 0
+     "read_card": 100
     },
     {
      "title": "On Philosophy, the Guide of Life",
@@ -3775,8 +3534,7 @@
        112
       ]
      },
-     "read": 67,
-     "read_p": 0
+     "read_card": 107
     },
     {
      "title": "On Philosophy and Riches",
@@ -3789,8 +3547,7 @@
        119
       ]
      },
-     "read": 71,
-     "read_p": 0
+     "read_card": 113
     },
     {
      "title": "On Festivals and Fasting",
@@ -3803,8 +3560,7 @@
        130
       ]
      },
-     "read": 73,
-     "read_p": 0
+     "read_card": 120
     },
     {
      "title": "On Worldliness and Retirement",
@@ -3817,8 +3573,7 @@
        138
       ]
      },
-     "read": 82,
-     "read_p": 0
+     "read_card": 131
     },
     {
      "title": "On Practising What You Preach",
@@ -3831,8 +3586,7 @@
        147
       ]
      },
-     "read": 85,
-     "read_p": 0
+     "read_card": 139
     },
     {
      "title": "On the Renown which My Writings Will Bring You",
@@ -3845,8 +3599,7 @@
        157
       ]
      },
-     "read": 91,
-     "read_p": 0
+     "read_card": 148
     },
     {
      "title": "On the Futility of Half-way Measures",
@@ -3859,8 +3612,7 @@
        168
       ]
      },
-     "read": 96,
-     "read_p": 0
+     "read_card": 158
     },
     {
      "title": "On the True Joy which Comes from Philosophy",
@@ -3873,8 +3625,7 @@
        174
       ]
      },
-     "read": 100,
-     "read_p": 0
+     "read_card": 169
     },
     {
      "title": "On Despising Death",
@@ -3887,8 +3638,7 @@
        191
       ]
      },
-     "read": 103,
-     "read_p": 0
+     "read_card": 175
     },
     {
      "title": "On Reformation",
@@ -3901,8 +3651,7 @@
        196
       ]
      },
-     "read": 113,
-     "read_p": 0
+     "read_card": 192
     },
     {
      "title": "On Old Age and Death",
@@ -3915,8 +3664,7 @@
        203
       ]
      },
-     "read": 116,
-     "read_p": 0
+     "read_card": 197
     },
     {
      "title": "On the Good which Abides",
@@ -3929,8 +3677,7 @@
        209
       ]
      },
-     "read": 119,
-     "read_p": 0
+     "read_card": 204
     },
     {
      "title": "On Travel as a Cure for Discontent",
@@ -3943,8 +3690,7 @@
        216
       ]
      },
-     "read": 122,
-     "read_p": 0
+     "read_card": 210
     },
     {
      "title": "On the Critical Condition of Marcellinus",
@@ -3957,8 +3703,7 @@
        224
       ]
      },
-     "read": 125,
-     "read_p": 0
+     "read_card": 217
     },
     {
      "title": "On Conquering the Conqueror",
@@ -3971,8 +3716,7 @@
        237
       ]
      },
-     "read": 129,
-     "read_p": 0
+     "read_card": 225
     },
     {
      "title": "On Siren Songs",
@@ -3985,8 +3729,7 @@
        244
       ]
      },
-     "read": 138,
-     "read_p": 0
+     "read_card": 238
     },
     {
      "title": "On Progress",
@@ -3999,8 +3742,7 @@
        248
       ]
      },
-     "read": 143,
-     "read_p": 0
+     "read_card": 245
     },
     {
      "title": "On the Futility of Learning Maxims",
@@ -4013,8 +3755,7 @@
        255
       ]
      },
-     "read": 145,
-     "read_p": 0
+     "read_card": 249
     },
     {
      "title": "On a Promising Pupil",
@@ -4027,8 +3768,7 @@
        258
       ]
      },
-     "read": 150,
-     "read_p": 0
+     "read_card": 256
     },
     {
      "title": "On the Friendship of Kindred Minds",
@@ -4041,8 +3781,7 @@
        261
       ]
      },
-     "read": 153,
-     "read_p": 0
+     "read_card": 259
     },
     {
      "title": "On the Value of Retirement",
@@ -4055,8 +3794,7 @@
        269
       ]
      },
-     "read": 155,
-     "read_p": 0
+     "read_card": 262
     },
     {
      "title": "On Allegiance to Virtue",
@@ -4069,8 +3807,7 @@
        272
       ]
      },
-     "read": 160,
-     "read_p": 0
+     "read_card": 270
     },
     {
      "title": "On Quiet Conversation",
@@ -4083,8 +3820,7 @@
        274
       ]
      },
-     "read": 162,
-     "read_p": 0
+     "read_card": 273
     },
     {
      "title": "On Noble Aspirations",
@@ -4097,8 +3833,7 @@
        279
       ]
      },
-     "read": 164,
-     "read_p": 0
+     "read_card": 275
     },
     {
      "title": "On the Proper Style for a Philosopher's Discourse",
@@ -4111,8 +3846,7 @@
        287
       ]
      },
-     "read": 165,
-     "read_p": 0
+     "read_card": 280
     },
     {
      "title": "On the God within Us",
@@ -4125,8 +3859,7 @@
        294
       ]
      },
-     "read": 173,
-     "read_p": 0
+     "read_card": 288
     },
     {
      "title": "On Values",
@@ -4139,8 +3872,7 @@
        301
       ]
      },
-     "read": 177,
-     "read_p": 0
+     "read_card": 295
     },
     {
      "title": "On the Relativity of Fame",
@@ -4153,8 +3885,7 @@
        303
       ]
      },
-     "read": 183,
-     "read_p": 0
+     "read_card": 302
     },
     {
      "title": "Of Philosophy and Pedigrees",
@@ -4167,8 +3898,7 @@
        307
       ]
      },
-     "read": 185,
-     "read_p": 0
+     "read_card": 304
     },
     {
      "title": "On Sophistical Argumentation",
@@ -4181,8 +3911,7 @@
        316
       ]
      },
-     "read": 187,
-     "read_p": 0
+     "read_card": 308
     },
     {
      "title": "On a New Book by Lucilius",
@@ -4195,8 +3924,7 @@
        319
       ]
      },
-     "read": 193,
-     "read_p": 0
+     "read_card": 317
     },
     {
      "title": "On Master and Slave",
@@ -4209,8 +3937,7 @@
        333
       ]
      },
-     "read": 196,
-     "read_p": 0
+     "read_card": 320
     },
     {
      "title": "On Quibbling as Unworthy of the Philosopher",
@@ -4223,8 +3950,7 @@
        342
       ]
      },
-     "read": 205,
-     "read_p": 0
+     "read_card": 334
     },
     {
      "title": "On the Shortness of Life",
@@ -4237,8 +3963,7 @@
        352
       ]
      },
-     "read": 209,
-     "read_p": 0
+     "read_card": 343
     },
     {
      "title": "On Our Blindness and Its Cure",
@@ -4251,8 +3976,7 @@
        358
       ]
      },
-     "read": 211,
-     "read_p": 0
+     "read_card": 353
     },
     {
      "title": "On Baiae and Morals",
@@ -4265,8 +3989,7 @@
        367
       ]
      },
-     "read": 215,
-     "read_p": 0
+     "read_card": 359
     },
     {
      "title": "On Choosing Our Teachers",
@@ -4279,8 +4002,7 @@
        376
       ]
      },
-     "read": 220,
-     "read_p": 0
+     "read_card": 368
     },
     {
      "title": "On the Faults of the Spirit",
@@ -4293,8 +4015,7 @@
        384
       ]
      },
-     "read": 227,
-     "read_p": 0
+     "read_card": 377
     },
     {
      "title": "On Asthma and Death",
@@ -4307,8 +4028,7 @@
        387
       ]
      },
-     "read": 231,
-     "read_p": 0
+     "read_card": 385
     },
     {
      "title": "On Vatia's Villa",
@@ -4321,8 +4041,7 @@
        396
       ]
      },
-     "read": 234,
-     "read_p": 0
+     "read_card": 388
     },
     {
      "title": "On Quiet and Study",
@@ -4335,8 +4054,7 @@
        405
       ]
      },
-     "read": 238,
-     "read_p": 0
+     "read_card": 397
     },
     {
      "title": "On the Trials of Travel",
@@ -4349,8 +4067,7 @@
        410
       ]
      },
-     "read": 244,
-     "read_p": 0
+     "read_card": 406
     },
     {
      "title": "On Being",
@@ -4363,8 +4080,7 @@
        436
       ]
      },
-     "read": 247,
-     "read_p": 0
+     "read_card": 411
     },
     {
      "title": "On Pleasure and Joy",
@@ -4377,8 +4093,7 @@
        449
       ]
      },
-     "read": 261,
-     "read_p": 0
+     "read_card": 437
     },
     {
      "title": "On Harmful Prayers",
@@ -4391,8 +4106,7 @@
        452
       ]
      },
-     "read": 270,
-     "read_p": 0
+     "read_card": 450
     },
     {
      "title": "On Meeting Death Cheerfully",
@@ -4405,8 +4119,7 @@
        454
       ]
      },
-     "read": 272,
-     "read_p": 0
+     "read_card": 453
     },
     {
      "title": "On Good Company",
@@ -4419,8 +4132,7 @@
        456
       ]
      },
-     "read": 273,
-     "read_p": 0
+     "read_card": 455
     },
     {
      "title": "On Grief for Lost Friends",
@@ -4433,8 +4145,7 @@
        467
       ]
      },
-     "read": 274,
-     "read_p": 0
+     "read_card": 457
     },
     {
      "title": "On the Philosopher's Task",
@@ -4447,8 +4158,7 @@
        473
       ]
      },
-     "read": 280,
-     "read_p": 0
+     "read_card": 468
     },
     {
      "title": "On the First Cause",
@@ -4461,8 +4171,7 @@
        489
       ]
      },
-     "read": 283,
-     "read_p": 0
+     "read_card": 474
     },
     {
      "title": "On Various Aspects of Virtue",
@@ -4475,8 +4184,7 @@
        523
       ]
      },
-     "read": 290,
-     "read_p": 0
+     "read_card": 490
     },
     {
      "title": "On Ill-health and Endurance of Suffering",
@@ -4489,8 +4197,7 @@
        531
       ]
      },
-     "read": 303,
-     "read_p": 0
+     "read_card": 524
     },
     {
      "title": "On Wisdom and Retirement",
@@ -4503,8 +4210,7 @@
        539
       ]
      },
-     "read": 310,
-     "read_p": 0
+     "read_card": 532
     },
     {
      "title": "On Rest and Restlessness",
@@ -4517,8 +4223,7 @@
        542
       ]
      },
-     "read": 316,
-     "read_p": 0
+     "read_card": 540
     },
     {
      "title": "On the Proper Time to Slip the Cable",
@@ -4531,8 +4236,7 @@
        561
       ]
      },
-     "read": 317,
-     "read_p": 0
+     "read_card": 543
     },
     {
      "title": "On the Supreme Good",
@@ -4545,8 +4249,7 @@
        588
       ]
      },
-     "read": 325,
-     "read_p": 0
+     "read_card": 562
     },
     {
      "title": "On Business as the Enemy of Philosophy",
@@ -4559,8 +4262,7 @@
        597
       ]
      },
-     "read": 333,
-     "read_p": 0
+     "read_card": 589
     },
     {
      "title": "On Philosophers and Kings",
@@ -4573,8 +4275,7 @@
        608
       ]
      },
-     "read": 337,
-     "read_p": 0
+     "read_card": 598
     },
     {
      "title": "On Virtue as a Refuge from Worldly Distractions",
@@ -4587,8 +4288,7 @@
        632
       ]
      },
-     "read": 342,
-     "read_p": 0
+     "read_card": 609
     },
     {
      "title": "On the Diseases of the Soul",
@@ -4601,8 +4301,7 @@
        642
       ]
      },
-     "read": 352,
-     "read_p": 0
+     "read_card": 633
     },
     {
      "title": "On Learning Wisdom in Old Age",
@@ -4615,8 +4314,7 @@
        663
       ]
      },
-     "read": 358,
-     "read_p": 0
+     "read_card": 643
     },
     {
      "title": "On Taking One's Own Life",
@@ -4629,8 +4327,7 @@
        674
       ]
      },
-     "read": 370,
-     "read_p": 0
+     "read_card": 664
     },
     {
      "title": "On the Healing Power of the Mind",
@@ -4643,8 +4340,7 @@
        695
       ]
      },
-     "read": 377,
-     "read_p": 0
+     "read_card": 675
     },
     {
      "title": "On the Rewards of Scientific Discovery",
@@ -4657,8 +4353,7 @@
        708
       ]
      },
-     "read": 386,
-     "read_p": 0
+     "read_card": 696
     },
     {
      "title": "On Worldly Deceptions",
@@ -4671,8 +4366,7 @@
        716
       ]
      },
-     "read": 392,
-     "read_p": 0
+     "read_card": 709
     },
     {
      "title": "On Benefits",
@@ -4685,8 +4379,7 @@
        740
       ]
      },
-     "read": 395,
-     "read_p": 0
+     "read_card": 717
     },
     {
      "title": "On the Natural Fear of Death",
@@ -4699,8 +4392,7 @@
        759
       ]
      },
-     "read": 401,
-     "read_p": 0
+     "read_card": 741
     },
     {
      "title": "On Drunkenness",
@@ -4713,8 +4405,7 @@
        778
       ]
      },
-     "read": 409,
-     "read_p": 0
+     "read_card": 760
     },
     {
      "title": "On Gathering Ideas",
@@ -4727,8 +4418,7 @@
        786
       ]
      },
-     "read": 419,
-     "read_p": 0
+     "read_card": 779
     },
     {
      "title": "On Some Vain Syllogisms",
@@ -4741,8 +4431,7 @@
        814
       ]
      },
-     "read": 424,
-     "read_p": 0
+     "read_card": 787
     },
     {
      "title": "On Scipio's Villa",
@@ -4755,8 +4444,7 @@
        828
       ]
      },
-     "read": 435,
-     "read_p": 0
+     "read_card": 815
     },
     {
      "title": "Some Arguments in Favour of the Simple Life",
@@ -4769,8 +4457,7 @@
        855
       ]
      },
-     "read": 444,
-     "read_p": 0
+     "read_card": 829
     },
     {
      "title": "On Liberal and Vocational Studies",
@@ -4783,8 +4470,7 @@
        883
       ]
      },
-     "read": 460,
-     "read_p": 0
+     "read_card": 856
     },
     {
      "title": "On the Parts of Philosophy",
@@ -4797,8 +4483,7 @@
        900
       ]
      },
-     "read": 475,
-     "read_p": 0
+     "read_card": 884
     },
     {
      "title": "On the Part Played by Philosophy in the Progress of Man",
@@ -4811,8 +4496,7 @@
        937
       ]
      },
-     "read": 486,
-     "read_p": 0
+     "read_card": 901
     },
     {
      "title": "On the Lesson to be Drawn from the Burning of Lyons",
@@ -4825,8 +4509,7 @@
        956
       ]
      },
-     "read": 505,
-     "read_p": 0
+     "read_card": 938
     },
     {
      "title": "On the Happy Life",
@@ -4839,8 +4522,7 @@
        982
       ]
      },
-     "read": 512,
-     "read_p": 0
+     "read_card": 957
     },
     {
      "title": "On the Quality, as Contrasted with the Length, of Life",
@@ -4853,8 +4535,7 @@
        992
       ]
      },
-     "read": 522,
-     "read_p": 0
+     "read_card": 983
     },
     {
      "title": "On the Value of Advice",
@@ -4867,8 +4548,7 @@
        1040
       ]
      },
-     "read": 528,
-     "read_p": 0
+     "read_card": 993
     },
     {
      "title": "On the Usefulness of Basic Principles",
@@ -4881,8 +4561,7 @@
        1087
       ]
      },
-     "read": 549,
-     "read_p": 0
+     "read_card": 1041
     },
     {
      "title": "On Facing Hardships",
@@ -4895,8 +4574,7 @@
        1089
       ]
      },
-     "read": 569,
-     "read_p": 0
+     "read_card": 1088
     },
     {
      "title": "On the Degeneracy of the Age",
@@ -4909,8 +4587,7 @@
        1100
       ]
      },
-     "read": 571,
-     "read_p": 0
+     "read_card": 1090
     },
     {
      "title": "On the Fickleness of Fortune",
@@ -4923,8 +4600,7 @@
        1110
       ]
      },
-     "read": 576,
-     "read_p": 0
+     "read_card": 1101
     },
     {
      "title": "On Consolation of the Bereaved",
@@ -4937,8 +4613,7 @@
        1132
       ]
      },
-     "read": 582,
-     "read_p": 0
+     "read_card": 1111
     },
     {
      "title": "On the Writings of Fabianus",
@@ -4951,8 +4626,7 @@
        1143
       ]
      },
-     "read": 589,
-     "read_p": 0
+     "read_card": 1133
     },
     {
      "title": "On the Futility of Planning Ahead",
@@ -4965,8 +4639,7 @@
        1155
       ]
      },
-     "read": 595,
-     "read_p": 0
+     "read_card": 1144
     },
     {
      "title": "On the Intimations of Our Immortality",
@@ -4979,8 +4652,7 @@
        1175
       ]
      },
-     "read": 602,
-     "read_p": 0
+     "read_card": 1156
     },
     {
      "title": "On the Dangers of Association with Our Fellow-Men",
@@ -4993,8 +4665,7 @@
        1177
       ]
      },
-     "read": 612,
-     "read_p": 0
+     "read_card": 1176
     },
     {
      "title": "On Care of Health and Peace of Mind",
@@ -5007,8 +4678,7 @@
        1201
       ]
      },
-     "read": 614,
-     "read_p": 0
+     "read_card": 1178
     },
     {
      "title": "On Facing the World with Confidence",
@@ -5021,8 +4691,7 @@
        1205
       ]
      },
-     "read": 625,
-     "read_p": 0
+     "read_card": 1202
     },
     {
      "title": "On the Corporeality of Virtue",
@@ -5035,8 +4704,7 @@
        1210
       ]
      },
-     "read": 628,
-     "read_p": 0
+     "read_card": 1206
     },
     {
      "title": "On Obedience to the Universal Will",
@@ -5049,8 +4717,7 @@
        1218
       ]
      },
-     "read": 630,
-     "read_p": 0
+     "read_card": 1211
     },
     {
      "title": "On the Approaches to Philosophy",
@@ -5063,8 +4730,7 @@
        1242
       ]
      },
-     "read": 637,
-     "read_p": 0
+     "read_card": 1219
     },
     {
      "title": "On the Fellowship of Wise Men",
@@ -5077,8 +4743,7 @@
        1252
       ]
      },
-     "read": 650,
-     "read_p": 0
+     "read_card": 1243
     },
     {
      "title": "On True and False Riches",
@@ -5091,8 +4756,7 @@
        1265
       ]
      },
-     "read": 655,
-     "read_p": 0
+     "read_card": 1253
     },
     {
      "title": "On the Vanity of Mental Gymnastics",
@@ -5105,8 +4769,7 @@
        1268
       ]
      },
-     "read": 659,
-     "read_p": 0
+     "read_card": 1266
     },
     {
      "title": "On Reforming Hardened Sinners",
@@ -5119,8 +4782,7 @@
        1270
       ]
      },
-     "read": 661,
-     "read_p": 0
+     "read_card": 1269
     },
     {
      "title": "On the Vitality of the Soul and Its Attributes",
@@ -5133,8 +4795,7 @@
        1289
       ]
      },
-     "read": 663,
-     "read_p": 0
+     "read_card": 1271
     },
     {
      "title": "On Style as a Mirror of Character",
@@ -5147,8 +4808,7 @@
        1307
       ]
      },
-     "read": 672,
-     "read_p": 0
+     "read_card": 1290
     },
     {
      "title": "On the Superficial Blessings",
@@ -5161,8 +4821,7 @@
        1320
       ]
      },
-     "read": 681,
-     "read_p": 0
+     "read_card": 1308
     },
     {
      "title": "On Self-Control",
@@ -5175,8 +4834,7 @@
        1326
       ]
      },
-     "read": 690,
-     "read_p": 0
+     "read_card": 1321
     },
     {
      "title": "On Real Ethics as Superior to Syllogistic Subtleties",
@@ -5189,8 +4847,7 @@
        1351
       ]
      },
-     "read": 693,
-     "read_p": 0
+     "read_card": 1327
     },
     {
      "title": "On the Vanity of Place-Seeking",
@@ -5203,8 +4860,7 @@
        1362
       ]
      },
-     "read": 705,
-     "read_p": 0
+     "read_card": 1352
     },
     {
      "title": "On Nature as Our Best Provider",
@@ -5217,8 +4873,7 @@
        1372
       ]
      },
-     "read": 711,
-     "read_p": 0
+     "read_card": 1363
     },
     {
      "title": "More About Virtue",
@@ -5231,8 +4886,7 @@
        1389
       ]
      },
-     "read": 717,
-     "read_p": 0
+     "read_card": 1373
     },
     {
      "title": "On Instinct in Animals",
@@ -5245,8 +4899,7 @@
        1403
       ]
      },
-     "read": 724,
-     "read_p": 0
+     "read_card": 1390
     },
     {
      "title": "On Darkness as a Veil for Wickedness",
@@ -5259,8 +4912,7 @@
        1416
       ]
      },
-     "read": 732,
-     "read_p": 0
+     "read_card": 1404
     },
     {
      "title": "On the Conflict between Pleasure and Virtue",
@@ -5273,8 +4925,7 @@
        1429
       ]
      },
-     "read": 738,
-     "read_p": 0
+     "read_card": 1417
     },
     {
      "title": "On the True Good as Attained by Reason",
@@ -5287,8 +4938,7 @@
        1443
       ]
      },
-     "read": 745,
-     "read_p": 0
+     "read_card": 1430
     }
    ],
    "rights": "LibriVox recordings are in the public domain in the USA. archive.org rights: Public Domain Mark / CC0 on archive.org",
@@ -5326,8 +4976,7 @@
        646
       ]
      },
-     "read": 205,
-     "read_p": 0
+     "read_card": 645
     },
     {
      "title": "II",
@@ -5340,8 +4989,7 @@
        651
       ]
      },
-     "read": 206,
-     "read_p": 0
+     "read_card": 647
     },
     {
      "title": "III",
@@ -5354,8 +5002,7 @@
        655
       ]
      },
-     "read": 207,
-     "read_p": 0
+     "read_card": 652
     },
     {
      "title": "IV",
@@ -5368,8 +5015,7 @@
        658
       ]
      },
-     "read": 208,
-     "read_p": 0
+     "read_card": 656
     },
     {
      "title": "V",
@@ -5382,8 +5028,7 @@
        659
       ]
      },
-     "read": 209,
-     "read_p": 0
+     "read_card": 659
     },
     {
      "title": "VI",
@@ -5396,8 +5041,7 @@
        662
       ]
      },
-     "read": 210,
-     "read_p": 0
+     "read_card": 660
     },
     {
      "title": "VII",
@@ -5410,8 +5054,7 @@
        668
       ]
      },
-     "read": 211,
-     "read_p": 0
+     "read_card": 663
     },
     {
      "title": "VIII",
@@ -5424,8 +5067,7 @@
        671
       ]
      },
-     "read": 212,
-     "read_p": 0
+     "read_card": 669
     },
     {
      "title": "IX",
@@ -5438,8 +5080,7 @@
        674
       ]
      },
-     "read": 213,
-     "read_p": 0
+     "read_card": 672
     },
     {
      "title": "X",
@@ -5452,8 +5093,7 @@
        678
       ]
      },
-     "read": 214,
-     "read_p": 0
+     "read_card": 675
     },
     {
      "title": "XI",
@@ -5466,8 +5106,7 @@
        680
       ]
      },
-     "read": 215,
-     "read_p": 0
+     "read_card": 679
     },
     {
      "title": "XII",
@@ -5480,8 +5119,7 @@
        686
       ]
      },
-     "read": 216,
-     "read_p": 0
+     "read_card": 681
     },
     {
      "title": "XIII",
@@ -5494,8 +5132,7 @@
        692
       ]
      },
-     "read": 217,
-     "read_p": 0
+     "read_card": 687
     },
     {
      "title": "XIV",
@@ -5508,8 +5145,7 @@
        696
       ]
      },
-     "read": 218,
-     "read_p": 0
+     "read_card": 693
     },
     {
      "title": "XV",
@@ -5522,8 +5158,7 @@
        699
       ]
      },
-     "read": 219,
-     "read_p": 0
+     "read_card": 697
     },
     {
      "title": "XVI",
@@ -5536,8 +5171,7 @@
        702
       ]
      },
-     "read": 220,
-     "read_p": 0
+     "read_card": 700
     },
     {
      "title": "XVII",
@@ -5550,8 +5184,7 @@
        706
       ]
      },
-     "read": 221,
-     "read_p": 0
+     "read_card": 703
     },
     {
      "title": "XVIII",
@@ -5564,8 +5197,7 @@
        710
       ]
      },
-     "read": 222,
-     "read_p": 0
+     "read_card": 707
     },
     {
      "title": "XIX",
@@ -5578,8 +5210,7 @@
        712
       ]
      },
-     "read": 223,
-     "read_p": 0
+     "read_card": 711
     },
     {
      "title": "XX",
@@ -5592,8 +5223,7 @@
        717
       ]
      },
-     "read": 224,
-     "read_p": 0
+     "read_card": 713
     }
    ],
    "rights": "LibriVox recordings are in the public domain in the USA. archive.org rights: No license field on the archive.org item; it is in the official LibriVox collection, and LibriVox dedicates all its recordings to the public domain (librivox.org/pages/public-domain).",
@@ -5638,8 +5268,7 @@
        8
       ]
      },
-     "read": 0,
-     "read_p": 0
+     "read_card": 0
     },
     {
      "title": "II. How a Man on Every Occasion Can Maintain His Proper Character",
@@ -5652,8 +5281,7 @@
        17
       ]
      },
-     "read": 1,
-     "read_p": 0
+     "read_card": 9
     },
     {
      "title": "III. How a Man Should Proceed from the Principles of God Being the Father of All Men to the Rest",
@@ -5666,8 +5294,7 @@
        19
       ]
      },
-     "read": 2,
-     "read_p": 0
+     "read_card": 18
     },
     {
      "title": "IV. Of Progress or Improvement",
@@ -5680,8 +5307,7 @@
        27
       ]
      },
-     "read": 3,
-     "read_p": 0
+     "read_card": 20
     },
     {
      "title": "V. Against the Academics",
@@ -5694,8 +5320,7 @@
        29
       ]
      },
-     "read": 4,
-     "read_p": 0
+     "read_card": 28
     },
     {
      "title": "VI. Of Providence",
@@ -5708,8 +5333,7 @@
        39
       ]
      },
-     "read": 5,
-     "read_p": 0
+     "read_card": 30
     },
     {
      "title": "VII. Of the Use of Sophistical Arguments and Hypothetical and the Like",
@@ -5722,8 +5346,7 @@
        47
       ]
      },
-     "read": 6,
-     "read_p": 0
+     "read_card": 40
     },
     {
      "title": "VIII. That the Faculties Are Not Safe to the Uninstructed",
@@ -5736,8 +5359,7 @@
        50
       ]
      },
-     "read": 7,
-     "read_p": 0
+     "read_card": 48
     },
     {
      "title": "IX. How from the Fact That We Are Akin to God a Man May Proceed to the Consequences",
@@ -5750,8 +5372,7 @@
        59
       ]
      },
-     "read": 8,
-     "read_p": 0
+     "read_card": 51
     },
     {
      "title": "X. Against Those Who Eagerly Seek Preferment at Rome",
@@ -5764,8 +5385,7 @@
        63
       ]
      },
-     "read": 9,
-     "read_p": 0
+     "read_card": 60
     },
     {
      "title": "XI. Of Natural Affection",
@@ -5778,8 +5398,7 @@
        74
       ]
      },
-     "read": 10,
-     "read_p": 0
+     "read_card": 64
     },
     {
      "title": "XII. Of Contentment",
@@ -5792,8 +5411,7 @@
        84
       ]
      },
-     "read": 11,
-     "read_p": 0
+     "read_card": 75
     },
     {
      "title": "XIII. How Everything May Be Done Acceptably to the Gods",
@@ -5806,8 +5424,7 @@
        86
       ]
      },
-     "read": 12,
-     "read_p": 0
+     "read_card": 85
     },
     {
      "title": "XIV. That the Deity Oversees All Things",
@@ -5820,8 +5437,7 @@
        91
       ]
      },
-     "read": 13,
-     "read_p": 0
+     "read_card": 87
     },
     {
      "title": "XV. What Philosophy Promises",
@@ -5834,8 +5450,7 @@
        93
       ]
      },
-     "read": 14,
-     "read_p": 0
+     "read_card": 92
     },
     {
      "title": "XVI. Of Providence",
@@ -5848,8 +5463,7 @@
        98
       ]
      },
-     "read": 15,
-     "read_p": 0
+     "read_card": 94
     },
     {
      "title": "XVII. That the Logical Art is Necessary",
@@ -5862,8 +5476,7 @@
        105
       ]
      },
-     "read": 16,
-     "read_p": 0
+     "read_card": 99
     },
     {
      "title": "XVIII. That We Ought Not to Be Angry with the Errors (Faults) of Others",
@@ -5876,8 +5489,7 @@
        112
       ]
      },
-     "read": 17,
-     "read_p": 0
+     "read_card": 106
     },
     {
      "title": "XIX. How We Should Behave to Tyrants",
@@ -5890,8 +5502,7 @@
        120
       ]
      },
-     "read": 18,
-     "read_p": 0
+     "read_card": 113
     },
     {
      "title": "XX. About Reason, How I Contemplates Itself",
@@ -5904,8 +5515,7 @@
        124
       ]
      },
-     "read": 19,
-     "read_p": 0
+     "read_card": 121
     },
     {
      "title": "XXI. Against Those Who Wish to Be Admired",
@@ -5918,8 +5528,7 @@
        125
       ]
      },
-     "read": 20,
-     "read_p": 0
+     "read_card": 125
     },
     {
      "title": "XXII. On Precognition",
@@ -5932,8 +5541,7 @@
        131
       ]
      },
-     "read": 21,
-     "read_p": 0
+     "read_card": 126
     },
     {
      "title": "XXIII. Against Epicurus",
@@ -5946,8 +5554,7 @@
        133
       ]
      },
-     "read": 22,
-     "read_p": 0
+     "read_card": 132
     },
     {
      "title": "XXIV. How We Should Struggle with Circumstances",
@@ -5960,8 +5567,7 @@
        138
       ]
      },
-     "read": 23,
-     "read_p": 0
+     "read_card": 134
     },
     {
      "title": "XXV. On the Same",
@@ -5974,8 +5580,7 @@
        146
       ]
      },
-     "read": 24,
-     "read_p": 0
+     "read_card": 139
     },
     {
      "title": "XXVI. What is the Law of Life",
@@ -5988,8 +5593,7 @@
        151
       ]
      },
-     "read": 25,
-     "read_p": 0
+     "read_card": 147
     },
     {
      "title": "XXVII.  In How Many Ways Appearances Exist, and What Aids We Should Provide Against Them",
@@ -6002,8 +5606,7 @@
        157
       ]
      },
-     "read": 26,
-     "read_p": 0
+     "read_card": 152
     },
     {
      "title": "XXVIII. That We Ought Not to Be Angry with Men; and What are the Small and the Great Things Among Men",
@@ -6016,8 +5619,7 @@
        167
       ]
      },
-     "read": 27,
-     "read_p": 0
+     "read_card": 158
     },
     {
      "title": "XXIX. On Constancy (Or Firmness)",
@@ -6030,8 +5632,7 @@
        188
       ]
      },
-     "read": 28,
-     "read_p": 0
+     "read_card": 168
     },
     {
      "title": "XXX. What We Ought to Have Ready in Difficult Circumstances",
@@ -6044,8 +5645,7 @@
        190
       ]
      },
-     "read": 29,
-     "read_p": 0
+     "read_card": 189
     },
     {
      "title": "Book II I. That Confidence (Courage) is Not Inconsistent with Caution",
@@ -6058,8 +5658,7 @@
        202
       ]
      },
-     "read": 30,
-     "read_p": 0
+     "read_card": 191
     },
     {
      "title": "II. Of Tranquility (Freedom from Perturbation)",
@@ -6072,8 +5671,7 @@
        208
       ]
      },
-     "read": 31,
-     "read_p": 0
+     "read_card": 203
     },
     {
      "title": "III. To Those Who Recommend Persons to Philosophers",
@@ -6086,8 +5684,7 @@
        210
       ]
      },
-     "read": 32,
-     "read_p": 0
+     "read_card": 209
     },
     {
      "title": "IV. Against a Person Who Had Once Been Detected in Adultery",
@@ -6100,8 +5697,7 @@
        213
       ]
      },
-     "read": 33,
-     "read_p": 0
+     "read_card": 211
     },
     {
      "title": "V. How Magnanimity Is Consistent with Care",
@@ -6114,8 +5710,7 @@
        222
       ]
      },
-     "read": 34,
-     "read_p": 0
+     "read_card": 214
     },
     {
      "title": "VI. Of Indifference",
@@ -6128,8 +5723,7 @@
        228
       ]
      },
-     "read": 35,
-     "read_p": 0
+     "read_card": 223
     },
     {
      "title": "VII. How We Ought to Use Divination",
@@ -6142,8 +5736,7 @@
        232
       ]
      },
-     "read": 36,
-     "read_p": 0
+     "read_card": 229
     },
     {
      "title": "VIII. What Is the Nature ('H Ουσία) Of the Good",
@@ -6156,8 +5749,7 @@
        240
       ]
      },
-     "read": 37,
-     "read_p": 0
+     "read_card": 233
     },
     {
      "title": "IX. That When We Cannot Fulfil That Which the Character of a Man Promises, We Assume the Character of a Philosopher",
@@ -6170,8 +5762,7 @@
        246
       ]
      },
-     "read": 38,
-     "read_p": 0
+     "read_card": 241
     },
     {
      "title": "X. How We May Discover the Duties of Life from Names",
@@ -6184,8 +5775,7 @@
        254
       ]
      },
-     "read": 39,
-     "read_p": 0
+     "read_card": 247
     },
     {
      "title": "XI. What the Beginning of Philosophy Is",
@@ -6198,8 +5788,7 @@
        261
       ]
      },
-     "read": 40,
-     "read_p": 0
+     "read_card": 255
     },
     {
      "title": "XII. Of Disputation or Discussion",
@@ -6212,8 +5801,7 @@
        268
       ]
      },
-     "read": 41,
-     "read_p": 0
+     "read_card": 262
     },
     {
      "title": "XIII. On Anxiety (Solicitude)",
@@ -6226,8 +5814,7 @@
        276
       ]
      },
-     "read": 42,
-     "read_p": 0
+     "read_card": 269
     },
     {
      "title": "XIV. To Naso",
@@ -6240,8 +5827,7 @@
        284
       ]
      },
-     "read": 43,
-     "read_p": 0
+     "read_card": 277
     },
     {
      "title": "XV. To or Against Those Who Obstinately Persist in What They Have Determined",
@@ -6254,8 +5840,7 @@
        289
       ]
      },
-     "read": 44,
-     "read_p": 0
+     "read_card": 285
     },
     {
      "title": "XVI. That We Do Not Strive to Use Our Opinions About Good and Evil",
@@ -6268,8 +5853,7 @@
        303
       ]
      },
-     "read": 45,
-     "read_p": 0
+     "read_card": 290
     },
     {
      "title": "XVII. How We Must Adapt Preconceptions to Particular Cases",
@@ -6282,8 +5866,7 @@
        315
       ]
      },
-     "read": 46,
-     "read_p": 0
+     "read_card": 304
     },
     {
      "title": "XVIII. How We Should Struggle Against Appearances",
@@ -6296,8 +5879,7 @@
        323
       ]
      },
-     "read": 47,
-     "read_p": 0
+     "read_card": 316
     },
     {
      "title": "XIX. Against Those Who Embrace Philosophical Opinions Only in Words",
@@ -6310,8 +5892,7 @@
        335
       ]
      },
-     "read": 48,
-     "read_p": 0
+     "read_card": 324
     },
     {
      "title": "XX. Against the Epicureans and the Academics",
@@ -6324,8 +5905,7 @@
        348
       ]
      },
-     "read": 49,
-     "read_p": 0
+     "read_card": 336
     },
     {
      "title": "XXI.  Of Inconsistency",
@@ -6338,8 +5918,7 @@
        355
       ]
      },
-     "read": 50,
-     "read_p": 0
+     "read_card": 349
     },
     {
      "title": "XXII. On Friendship",
@@ -6352,8 +5931,7 @@
        367
       ]
      },
-     "read": 51,
-     "read_p": 0
+     "read_card": 356
     },
     {
      "title": "XXIII. On the Power of Speaking",
@@ -6366,8 +5944,7 @@
        384
       ]
      },
-     "read": 52,
-     "read_p": 0
+     "read_card": 368
     },
     {
      "title": "XXIV. To (Or Against) a Person Who Was One of Those Who Were Not Valued (Esteemed by Him)",
@@ -6380,8 +5957,7 @@
        393
       ]
      },
-     "read": 53,
-     "read_p": 0
+     "read_card": 385
     },
     {
      "title": "XXV. That Logic is Necessary",
@@ -6394,8 +5970,7 @@
        394
       ]
      },
-     "read": 54,
-     "read_p": 0
+     "read_card": 394
     },
     {
      "title": "XXVI. What Is the Property of Error",
@@ -6408,8 +5983,7 @@
        397
       ]
      },
-     "read": 55,
-     "read_p": 0
+     "read_card": 395
     },
     {
      "title": "Book III I. Of Finery in Dress",
@@ -6422,8 +5996,7 @@
        412
       ]
      },
-     "read": 56,
-     "read_p": 0
+     "read_card": 398
     },
     {
      "title": "II. In What a Man Ought to Be Exercised Who Has Made Proficiency and That We Neglect the Chief Things",
@@ -6436,8 +6009,7 @@
        419
       ]
      },
-     "read": 57,
-     "read_p": 0
+     "read_card": 413
     },
     {
      "title": "III. What Is the Matter on Which a Good Man Should be Employed, and in What We Ought Chiefly to Practice Ourselves",
@@ -6450,8 +6022,7 @@
        427
       ]
      },
-     "read": 58,
-     "read_p": 0
+     "read_card": 420
     },
     {
      "title": "IV. Against a Person Who Showed His Partisanship in an Unseemly Way in a Theatre",
@@ -6464,8 +6035,7 @@
        431
       ]
      },
-     "read": 59,
-     "read_p": 0
+     "read_card": 428
     },
     {
      "title": "V. Against Those Who on Account of Sickness Go Away Home",
@@ -6478,8 +6048,7 @@
        437
       ]
      },
-     "read": 60,
-     "read_p": 0
+     "read_card": 432
     },
     {
      "title": "VI. Miscellaneous",
@@ -6492,8 +6061,7 @@
        440
       ]
      },
-     "read": 61,
-     "read_p": 0
+     "read_card": 438
     },
     {
      "title": "VII. To the Administrator of the Free Cities Who Was an Epicurean",
@@ -6506,8 +6074,7 @@
        450
       ]
      },
-     "read": 62,
-     "read_p": 0
+     "read_card": 441
     },
     {
      "title": "VIII. How We Must Exercise Ourselves Against Appearances (Φαντασίασ)",
@@ -6520,8 +6087,7 @@
        453
       ]
      },
-     "read": 63,
-     "read_p": 0
+     "read_card": 451
     },
     {
      "title": "IX. To A Certain Rhetorician Who Was Going Up to Rome on a Suit",
@@ -6534,8 +6100,7 @@
        460
       ]
      },
-     "read": 64,
-     "read_p": 0
+     "read_card": 454
     },
     {
      "title": "X. In What Manner We Ought to Bear Sickness",
@@ -6548,8 +6113,7 @@
        467
       ]
      },
-     "read": 65,
-     "read_p": 0
+     "read_card": 461
     },
     {
      "title": "XI. Certain Misceallaneous Matters",
@@ -6562,8 +6126,7 @@
        469
       ]
      },
-     "read": 66,
-     "read_p": 0
+     "read_card": 468
     },
     {
      "title": "XII. About Exercise",
@@ -6576,8 +6139,7 @@
        474
       ]
      },
-     "read": 67,
-     "read_p": 0
+     "read_card": 470
     },
     {
      "title": "XIII. What Solitude Is, and What Kind of Person a Solitary Man Is",
@@ -6590,8 +6152,7 @@
        481
       ]
      },
-     "read": 68,
-     "read_p": 0
+     "read_card": 475
     },
     {
      "title": "XIV. Certain Miscellaneous Matters",
@@ -6604,8 +6165,7 @@
        484
       ]
      },
-     "read": 69,
-     "read_p": 0
+     "read_card": 482
     },
     {
      "title": "XV. That We Ought to Proceed with Circumspection to Everything",
@@ -6618,8 +6178,7 @@
        488
       ]
      },
-     "read": 70,
-     "read_p": 0
+     "read_card": 485
     },
     {
      "title": "XVI. That We Ought with Caution to Enter into Familiar Intercourse with Men",
@@ -6632,8 +6191,7 @@
        493
       ]
      },
-     "read": 71,
-     "read_p": 0
+     "read_card": 489
     },
     {
      "title": "XVII. On Providence",
@@ -6646,8 +6204,7 @@
        495
       ]
      },
-     "read": 72,
-     "read_p": 0
+     "read_card": 494
     },
     {
      "title": "XVIII. That We Ought Not to Be Disturbed by Any News",
@@ -6660,8 +6217,7 @@
        498
       ]
      },
-     "read": 73,
-     "read_p": 0
+     "read_card": 496
     },
     {
      "title": "XIX. What is the Condition of a Common Kind of Man and of a Philosopher",
@@ -6674,8 +6230,7 @@
        500
       ]
      },
-     "read": 74,
-     "read_p": 0
+     "read_card": 499
     },
     {
      "title": "XX. That We Can Derive Advantage from All External Things",
@@ -6688,8 +6243,7 @@
        505
       ]
      },
-     "read": 75,
-     "read_p": 0
+     "read_card": 501
     },
     {
      "title": "XXI. Against Those Who Readily Come to the Profession of Sophists",
@@ -6702,8 +6256,7 @@
        512
       ]
      },
-     "read": 76,
-     "read_p": 0
+     "read_card": 506
     },
     {
      "title": "XXII. About Cynism",
@@ -6716,8 +6269,7 @@
        548
       ]
      },
-     "read": 77,
-     "read_p": 0
+     "read_card": 513
     },
     {
      "title": "XXIII. To Those Who Read and Discuss for the Sake of Ostentation",
@@ -6730,8 +6282,7 @@
        561
       ]
      },
-     "read": 78,
-     "read_p": 0
+     "read_card": 549
     },
     {
      "title": "XXIV. That We Ought Not to Be Moved by a Desire of Those Things Which Are Not in Our Power",
@@ -6744,8 +6295,7 @@
        599
       ]
      },
-     "read": 79,
-     "read_p": 0
+     "read_card": 562
     },
     {
      "title": "XXV. To Those Who Fall Off (Desist) from Their Purpose",
@@ -6758,8 +6308,7 @@
        603
       ]
      },
-     "read": 80,
-     "read_p": 0
+     "read_card": 600
     },
     {
      "title": "XXVI. To Those Who Fear Want",
@@ -6772,8 +6321,7 @@
        616
       ]
      },
-     "read": 81,
-     "read_p": 0
+     "read_card": 604
     },
     {
      "title": "Book IV I. About Freedom",
@@ -6786,8 +6334,7 @@
        676
       ]
      },
-     "read": 82,
-     "read_p": 0
+     "read_card": 617
     },
     {
      "title": "II. On Familiar Intimacy",
@@ -6800,8 +6347,7 @@
        679
       ]
      },
-     "read": 83,
-     "read_p": 0
+     "read_card": 677
     },
     {
      "title": "III. What Things We Should Exchange for Other Things",
@@ -6814,8 +6360,7 @@
        682
       ]
      },
-     "read": 84,
-     "read_p": 0
+     "read_card": 680
     },
     {
      "title": "IV. To Those Who Are Desirous of Passing Life in Tranquility",
@@ -6828,8 +6373,7 @@
        702
       ]
      },
-     "read": 85,
-     "read_p": 0
+     "read_card": 683
     },
     {
      "title": "V. Against the Quarrelsome and Ferocious",
@@ -6842,8 +6386,7 @@
        715
       ]
      },
-     "read": 86,
-     "read_p": 0
+     "read_card": 703
     },
     {
      "title": "VI. Against Those Who Lament Over Being Pitied",
@@ -6856,8 +6399,7 @@
        729
       ]
      },
-     "read": 87,
-     "read_p": 0
+     "read_card": 716
     },
     {
      "title": "VII. On Freedom From Fear",
@@ -6870,8 +6412,7 @@
        744
       ]
      },
-     "read": 88,
-     "read_p": 0
+     "read_card": 730
     },
     {
      "title": "VIII. Against Those Who Hastily Rush Into the Use of the Philosophic Dress",
@@ -6884,8 +6425,7 @@
        760
       ]
      },
-     "read": 89,
-     "read_p": 0
+     "read_card": 745
     },
     {
      "title": "IX. To a Person Who Had Been Changed to a Character of Shamelessness",
@@ -6898,8 +6438,7 @@
        766
       ]
      },
-     "read": 90,
-     "read_p": 0
+     "read_card": 761
     },
     {
      "title": "X. What Things We Ought to Despise, and What Things We Ought to Value",
@@ -6912,8 +6451,7 @@
        777
       ]
      },
-     "read": 91,
-     "read_p": 0
+     "read_card": 767
     },
     {
      "title": "XI. About Purity (Cleanliness)",
@@ -6926,8 +6464,7 @@
        789
       ]
      },
-     "read": 92,
-     "read_p": 0
+     "read_card": 778
     },
     {
      "title": "XII. On Attention",
@@ -6940,8 +6477,7 @@
        795
       ]
      },
-     "read": 93,
-     "read_p": 0
+     "read_card": 790
     },
     {
      "title": "XIII. Against or to Those Who Readily Tell Their Own Affairs",
@@ -6954,8 +6490,7 @@
        803
       ]
      },
-     "read": 94,
-     "read_p": 0
+     "read_card": 796
     }
    ],
    "rights": "LibriVox recordings are in the public domain in the USA. archive.org rights: No license field on the archive.org item; it is in the official LibriVox collection, and LibriVox dedicates all its recordings to the public domain (librivox.org/pages/public-domain).",
@@ -6993,8 +6528,7 @@
        48
       ]
      },
-     "read": 0,
-     "read_p": 0,
+     "read_card": 0,
      "approx": true
     },
     {
@@ -7008,8 +6542,7 @@
        102
       ]
      },
-     "read": 43,
-     "read_p": 0,
+     "read_card": 49,
      "approx": true
     },
     {
@@ -7023,8 +6556,7 @@
        140
       ]
      },
-     "read": 91,
-     "read_p": 0,
+     "read_card": 103,
      "approx": true
     },
     {
@@ -7038,8 +6570,7 @@
        182
       ]
      },
-     "read": 125,
-     "read_p": 0,
+     "read_card": 141,
      "approx": true
     },
     {
@@ -7053,8 +6584,7 @@
        214
       ]
      },
-     "read": 163,
-     "read_p": 0,
+     "read_card": 183,
      "approx": true
     },
     {
@@ -7068,8 +6598,7 @@
        250
       ]
      },
-     "read": 188,
-     "read_p": 0,
+     "read_card": 215,
      "approx": true
     },
     {
@@ -7083,8 +6612,7 @@
        284
       ]
      },
-     "read": 212,
-     "read_p": 0,
+     "read_card": 251,
      "approx": true
     },
     {
@@ -7098,8 +6626,7 @@
        318
       ]
      },
-     "read": 238,
-     "read_p": 0,
+     "read_card": 285,
      "approx": true
     },
     {
@@ -7113,8 +6640,7 @@
        355
       ]
      },
-     "read": 268,
-     "read_p": 0,
+     "read_card": 319,
      "approx": true
     },
     {
@@ -7128,8 +6654,7 @@
        392
       ]
      },
-     "read": 294,
-     "read_p": 0,
+     "read_card": 356,
      "approx": true
     },
     {
@@ -7143,8 +6668,7 @@
        430
       ]
      },
-     "read": 321,
-     "read_p": 0,
+     "read_card": 393,
      "approx": true
     }
    ],

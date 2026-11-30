@@ -362,6 +362,7 @@ def short_title(text: str, heading: str = "") -> str:
     if heading:
         return heading[:80]
     text = re.sub(r"^[A-Z][A-Z .']{1,30}:\s+", "", text.strip())   # drop a dialogue speaker label
+    text = re.sub(r"^(?:[A-Z][A-Za-z]{0,12}\.|[A-Z][A-Z]+[.:])\s+(?=[A-Z])", "", text)   # play speaker "Oph. " / "HAMLET. "
     first = re.split(r"(?<=[.!?;:—])\s", text, maxsplit=1)[0]
     w = first.split()
     t = " ".join(w[:9])

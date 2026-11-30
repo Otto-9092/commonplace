@@ -169,7 +169,7 @@ def map_sections(cfg: dict, secs: list[dict], cards: list[dict], text: dict) -> 
         if a and a.get("range"):
             r = a["range"]
             item["match"] = {"cards": r}
-            item["read"] = cards[r[0]]["sec"]; item["read_p"] = cards[r[0]]["p"][0]
+            item["read_card"] = r[0]
             if a.get("approx"):
                 item["approx"] = True
         out.append(item)
@@ -192,7 +192,7 @@ def main():
             problems.append(f"{wid}: build cards first"); continue
         cards = json.loads(cards_f.read_text())
         cards = cards["cards"] if isinstance(cards, dict) else cards
-        text = json.loads((ROOT / "app" / "data" / "texts" / f"{wid}.json").read_text())
+        text = None
         entry = None
         for cfg in cfgs:
             b = book(cfg["id"])

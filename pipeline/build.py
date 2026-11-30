@@ -36,6 +36,10 @@ def source_url(src: dict) -> str:
         return f"https://www.gutenberg.org/ebooks/{src['id']}"
     if src["type"] == "wikisource":
         return fetch.ws_url(src["page"])
+    if src["type"] == "hc_ocr":
+        scans = json.loads((LIB / "hc_scans.json").read_text())
+        ident = scans.get(f"{src['volume']}_ocr") or scans[str(src["volume"])]
+        return f"https://archive.org/details/{ident}"
     return src.get("url", "")
 
 
@@ -52,6 +56,11 @@ def raw_sections(w: dict) -> list[tp.Section]:
         return secs
     if src["type"] == "wikisource":
         return ws.sections(w)
+    if src["type"] == "hc_ocr":
+        import hc_ocr
+        t = hc_ocr.work_text(src["volume"], src["key"])
+        t = tp.remove_footnotes(t, w.get("footnotes", {}))
+        return tp.structure(t, w)
     raise ValueError(f"unknown source type {src['type']}")
 
 
@@ -91,13 +100,13 @@ def build_work(w: dict, themes) -> dict:
         })
     text = {"id": w["id"], "title": w["title"], "author": w["author"],
             "sections": [{"part": s.part, "label": s.label, "heading": s.heading, "paras": s.paras} for s in secs]}
-    (OUT / "cards").mkdir(parents=True, exist_ok=True); (OUT / "texts").mkdir(parents=True, exist_ok=True)
+    (OUT / "cards").mkdir(parents=True, exist_ok=True)
     # Fields shared by every card are stored once ("meta"); the app copies them onto each card on load.
     shared = ("author", "work", "work_id", "translator", "translation_year", "source_url", "rights")
     meta = {k: cards[0][k] for k in shared} if cards else {}
     slim = [{k: v for k, v in c.items() if k not in shared} for c in cards]
     (OUT / "cards" / f"{w['id']}.json").write_text(json.dumps({"meta": meta, "cards": slim}, ensure_ascii=False, separators=(",", ":")))
-    (OUT / "texts" / f"{w['id']}.json").write_text(json.dumps(text, ensure_ascii=False, separators=(",", ":")))
+    # (no separate full-text file: the app's reader rebuilds the text from the cards, in order)
     wc = [c["words"] for c in cards]
     print(f"  {w['id']}: {len(cards)} cards, {len(secs)} sections, words/card median {sorted(wc)[len(wc)//2]}, min {min(wc)}, max {max(wc)}")
     return {
