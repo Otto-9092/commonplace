@@ -1,0 +1,7169 @@
+{
+ "works": {
+  "plato-apology": {
+   "librivox_id": 1268,
+   "title": "Apology",
+   "author": "Plato",
+   "translator": "Benjamin Jowett",
+   "url": "https://librivox.org/the-apology-of-socrates-by-plato/",
+   "readers": "Fr. Richard Zeile of Detroit",
+   "sections": [
+    {
+     "title": "How you have felt, O men of Athens - to - but I am in utter poverty by reason of my devotion to the god.",
+     "url": "https://www.archive.org/download/apology_rz_librivox/Apology_1_Plato_64kb.mp3",
+     "duration": "19:54",
+     "reader": "Fr. Richard Zeile of Detroit",
+     "match": {
+      "cards": [
+       0,
+       20
+      ]
+     },
+     "read": 0,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "There is another thing - to - not even if I have to die many times.",
+     "url": "https://www.archive.org/download/apology_rz_librivox/Apology_2_Plato_64kb.mp3",
+     "duration": "21:43",
+     "reader": "Fr. Richard Zeile of Detroit",
+     "match": {
+      "cards": [
+       21,
+       43
+      ]
+     },
+     "read": 0,
+     "read_p": 10,
+     "approx": true
+    },
+    {
+     "title": "Men of Athens, do not interrup - to- to be determined by you as is best for you and me.",
+     "url": "https://www.archive.org/download/apology_rz_librivox/Apology_3_Plato_64kb.mp3",
+     "duration": "15:24",
+     "reader": "Fr. Richard Zeile of Detroit",
+     "match": {
+      "cards": [
+       44,
+       59
+      ]
+     },
+     "read": 0,
+     "read_p": 55,
+     "approx": true
+    },
+    {
+     "title": "THERE are many reasons why I am not grieved - to - end",
+     "url": "https://www.archive.org/download/apology_rz_librivox/Apology_4_Plato_64kb.mp3",
+     "duration": "18:09",
+     "reader": "Fr. Richard Zeile of Detroit",
+     "match": {
+      "cards": [
+       60,
+       79
+      ]
+     },
+     "read": 0,
+     "read_p": 63,
+     "approx": true
+    }
+   ],
+   "rights": "LibriVox recordings are in the public domain in the USA. archive.org rights: Public Domain Mark / CC0 on archive.org",
+   "rights_detail": {
+    "ia_item": "apology_rz_librivox",
+    "license_url": "http://creativecommons.org/licenses/publicdomain/",
+    "statement": "Public Domain Mark / CC0 on archive.org"
+   },
+   "note": "",
+   "recordings": [
+    {
+     "id": 1268,
+     "url": "https://librivox.org/the-apology-of-socrates-by-plato/",
+     "title": "Apology of Socrates (version 3)",
+     "rights": "http://creativecommons.org/licenses/publicdomain/"
+    }
+   ]
+  },
+  "plato-phaedo": {
+   "librivox_id": 4421,
+   "title": "Phaedo",
+   "author": "Plato",
+   "translator": "Benjamin Jowett",
+   "url": "https://librivox.org/phaedo-by-plato/",
+   "readers": "Bob Neufeld",
+   "sections": [
+    {
+     "title": "01 - Part 1",
+     "url": "https://www.archive.org/download/phaedo_1105_librivox/phaedo_01_plato_64kb.mp3",
+     "duration": "17:35",
+     "reader": "Bob Neufeld",
+     "match": {
+      "cards": [
+       0,
+       20
+      ]
+     },
+     "read": 0,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "02 - Part 2",
+     "url": "https://www.archive.org/download/phaedo_1105_librivox/phaedo_02_plato_64kb.mp3",
+     "duration": "19:44",
+     "reader": "Bob Neufeld",
+     "match": {
+      "cards": [
+       21,
+       43
+      ]
+     },
+     "read": 0,
+     "read_p": 54,
+     "approx": true
+    },
+    {
+     "title": "03 - Part 3",
+     "url": "https://www.archive.org/download/phaedo_1105_librivox/phaedo_03_plato_64kb.mp3",
+     "duration": "24:21",
+     "reader": "Bob Neufeld",
+     "match": {
+      "cards": [
+       44,
+       73
+      ]
+     },
+     "read": 0,
+     "read_p": 131,
+     "approx": true
+    },
+    {
+     "title": "04 - Part 4",
+     "url": "https://www.archive.org/download/phaedo_1105_librivox/phaedo_04_plato_64kb.mp3",
+     "duration": "21:43",
+     "reader": "Bob Neufeld",
+     "match": {
+      "cards": [
+       74,
+       99
+      ]
+     },
+     "read": 0,
+     "read_p": 271,
+     "approx": true
+    },
+    {
+     "title": "05 - Part 5",
+     "url": "https://www.archive.org/download/phaedo_1105_librivox/phaedo_05_plato_64kb.mp3",
+     "duration": "33:09",
+     "reader": "Bob Neufeld",
+     "match": {
+      "cards": [
+       100,
+       139
+      ]
+     },
+     "read": 0,
+     "read_p": 362,
+     "approx": true
+    },
+    {
+     "title": "06 - Part 6",
+     "url": "https://www.archive.org/download/phaedo_1105_librivox/phaedo_06_plato_64kb.mp3",
+     "duration": "17:59",
+     "reader": "Bob Neufeld",
+     "match": {
+      "cards": [
+       140,
+       160
+      ]
+     },
+     "read": 0,
+     "read_p": 464,
+     "approx": true
+    },
+    {
+     "title": "07 - Part 7",
+     "url": "https://www.archive.org/download/phaedo_1105_librivox/phaedo_07_plato_64kb.mp3",
+     "duration": "21:36",
+     "reader": "Bob Neufeld",
+     "match": {
+      "cards": [
+       161,
+       186
+      ]
+     },
+     "read": 0,
+     "read_p": 493,
+     "approx": true
+    },
+    {
+     "title": "08 - Part 8",
+     "url": "https://www.archive.org/download/phaedo_1105_librivox/phaedo_08_plato_64kb.mp3",
+     "duration": "27:48",
+     "reader": "Bob Neufeld",
+     "match": {
+      "cards": [
+       187,
+       220
+      ]
+     },
+     "read": 0,
+     "read_p": 601,
+     "approx": true
+    }
+   ],
+   "rights": "LibriVox recordings are in the public domain in the USA. archive.org rights: Public Domain Mark / CC0 on archive.org",
+   "rights_detail": {
+    "ia_item": "phaedo_1105_librivox",
+    "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "statement": "Public Domain Mark / CC0 on archive.org"
+   },
+   "note": "",
+   "recordings": [
+    {
+     "id": 4421,
+     "url": "https://librivox.org/phaedo-by-plato/",
+     "title": "Phaedo",
+     "rights": "http://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
+  },
+  "epictetus-golden-sayings": {
+   "librivox_id": 1358,
+   "title": "The Golden Sayings of Epictetus",
+   "author": "Epictetus",
+   "translator": "Hastings Crossley",
+   "url": "https://librivox.org/golden-sayings-of-epictetus-by-epictetus/",
+   "readers": "Chris Masterson, Doug Wetzel, Hugh McGuire, Karen Savage, Katie Gibboney, Leon Mire",
+   "sections": [
+    {
+     "title": "Aphorisms 1 - 21",
+     "url": "https://www.archive.org/download/sayings_epictetus_0711_librivox/goldensayings_01_epictetus_64kb.mp3",
+     "duration": "17:18",
+     "reader": "Hugh McGuire",
+     "match": {
+      "cards": [
+       0,
+       21
+      ]
+     },
+     "read": 0,
+     "read_p": 0
+    },
+    {
+     "title": "Aphorisms 22 - 40",
+     "url": "https://www.archive.org/download/sayings_epictetus_0711_librivox/goldensayings_02_epictetus_64kb.mp3",
+     "duration": "14:33",
+     "reader": "Leon Mire",
+     "match": {
+      "cards": [
+       22,
+       41
+      ]
+     },
+     "read": 21,
+     "read_p": 0
+    },
+    {
+     "title": "Aphorisms 41 - 65",
+     "url": "https://www.archive.org/download/sayings_epictetus_0711_librivox/goldensayings_03_epictetus_64kb.mp3",
+     "duration": "17:17",
+     "reader": "Karen Savage",
+     "match": {
+      "cards": [
+       42,
+       71
+      ]
+     },
+     "read": 40,
+     "read_p": 0
+    },
+    {
+     "title": "Aphorisms 66 - 90",
+     "url": "https://www.archive.org/download/sayings_epictetus_0711_librivox/goldensayings_04_epictetus_64kb.mp3",
+     "duration": "27:29",
+     "reader": "Chris Masterson",
+     "match": {
+      "cards": [
+       72,
+       104
+      ]
+     },
+     "read": 65,
+     "read_p": 0
+    },
+    {
+     "title": "Aphorisms 91 - 115",
+     "url": "https://www.archive.org/download/sayings_epictetus_0711_librivox/goldensayings_05_epictetus_64kb.mp3",
+     "duration": "21:33",
+     "reader": "Katie Gibboney",
+     "match": {
+      "cards": [
+       105,
+       135
+      ]
+     },
+     "read": 90,
+     "read_p": 0
+    },
+    {
+     "title": "Aphorisms 116 - 140",
+     "url": "https://www.archive.org/download/sayings_epictetus_0711_librivox/goldensayings_06_epictetus_64kb.mp3",
+     "duration": "20:52",
+     "reader": "Katie Gibboney",
+     "match": {
+      "cards": [
+       136,
+       162
+      ]
+     },
+     "read": 115,
+     "read_p": 0
+    },
+    {
+     "title": "Aphorisms 141 - 175",
+     "url": "https://www.archive.org/download/sayings_epictetus_0711_librivox/goldensayings_07_epictetus_64kb.mp3",
+     "duration": "20:33",
+     "reader": "Katie Gibboney",
+     "match": {
+      "cards": [
+       163,
+       199
+      ]
+     },
+     "read": 140,
+     "read_p": 0
+    },
+    {
+     "title": "Aphorisms 176 - 181 Appendix A & B ( Appendix B is The Hymn of Cleanthes )",
+     "url": "https://www.archive.org/download/sayings_epictetus_0711_librivox/goldensayings_08_epictetus_64kb.mp3",
+     "duration": "20:36",
+     "reader": "Doug Wetzel",
+     "match": {
+      "cards": [
+       200,
+       205
+      ]
+     },
+     "read": 175,
+     "read_p": 0
+    }
+   ],
+   "rights": "LibriVox recordings are in the public domain in the USA. archive.org rights: Public Domain Mark / CC0 on archive.org",
+   "rights_detail": {
+    "ia_item": "sayings_epictetus_0711_librivox",
+    "license_url": "http://creativecommons.org/licenses/publicdomain/",
+    "statement": "Public Domain Mark / CC0 on archive.org"
+   },
+   "note": "",
+   "recordings": [
+    {
+     "id": 1358,
+     "url": "https://librivox.org/golden-sayings-of-epictetus-by-epictetus/",
+     "title": "Golden Sayings of Epictetus",
+     "rights": "http://creativecommons.org/licenses/publicdomain/"
+    }
+   ]
+  },
+  "marcus-aurelius-meditations": {
+   "librivox_id": 1095,
+   "title": "The Meditations (Thoughts) of Marcus Aurelius",
+   "author": "Marcus Aurelius",
+   "translator": "George Long",
+   "url": "https://librivox.org/the-meditations-of-marcus-aurelius/",
+   "readers": "Aegist, Cicorée, Fr. Richard Zeile of Detroit, Kevin McAsh, Leon Mire, ML Cohen, davyobrian, ontheroad",
+   "sections": [
+    {
+     "title": "Introduction",
+     "url": "https://www.archive.org/download/meditations_0708_librivox/meditations_00_marcusaurelius_64kb.mp3",
+     "duration": "2:47",
+     "reader": "Aegist",
+     "note": "not part of the text in this library (e.g. an introduction)"
+    },
+    {
+     "title": "Chapter 1",
+     "url": "https://www.archive.org/download/meditations_0708_librivox/meditations_01_marcusaurelius_64kb.mp3",
+     "duration": "16:25",
+     "reader": "Kevin McAsh",
+     "match": {
+      "cards": [
+       0,
+       24
+      ]
+     },
+     "read": 0,
+     "read_p": 0
+    },
+    {
+     "title": "Chapter 2",
+     "url": "https://www.archive.org/download/meditations_0708_librivox/meditations_02_marcusaurelius_64kb.mp3",
+     "duration": "13:49",
+     "reader": "Kevin McAsh",
+     "match": {
+      "cards": [
+       25,
+       43
+      ]
+     },
+     "read": 17,
+     "read_p": 0
+    },
+    {
+     "title": "Chapter 3",
+     "url": "https://www.archive.org/download/meditations_0708_librivox/meditations_03_marcusaurelius_64kb.mp3",
+     "duration": "17:40",
+     "reader": "Aegist",
+     "match": {
+      "cards": [
+       44,
+       68
+      ]
+     },
+     "read": 34,
+     "read_p": 0
+    },
+    {
+     "title": "Chapter 4",
+     "url": "https://www.archive.org/download/meditations_0708_librivox/meditations_04_marcusaurelius_64kb.mp3",
+     "duration": "28:45",
+     "reader": "davyobrian",
+     "match": {
+      "cards": [
+       69,
+       122
+      ]
+     },
+     "read": 50,
+     "read_p": 0
+    },
+    {
+     "title": "Chapter 5",
+     "url": "https://www.archive.org/download/meditations_0708_librivox/meditations_05_marcusaurelius_64kb.mp3",
+     "duration": "32:36",
+     "reader": "Cicorée",
+     "match": {
+      "cards": [
+       123,
+       163
+      ]
+     },
+     "read": 101,
+     "read_p": 0
+    },
+    {
+     "title": "Chapter 6",
+     "url": "https://www.archive.org/download/meditations_0708_librivox/meditations_06_marcusaurelius_64kb.mp3",
+     "duration": "27:43",
+     "reader": "ontheroad",
+     "match": {
+      "cards": [
+       164,
+       224
+      ]
+     },
+     "read": 137,
+     "read_p": 0
+    },
+    {
+     "title": "Chapter 7",
+     "url": "https://www.archive.org/download/meditations_0708_librivox/meditations_07_marcusaurelius_64kb.mp3",
+     "duration": "32:37",
+     "reader": "davyobrian",
+     "match": {
+      "cards": [
+       225,
+       295
+      ]
+     },
+     "read": 196,
+     "read_p": 0
+    },
+    {
+     "title": "Chapter 8",
+     "url": "https://www.archive.org/download/meditations_0708_librivox/meditations_08_marcusaurelius_64kb.mp3",
+     "duration": "35:59",
+     "reader": "Fr. Richard Zeile of Detroit",
+     "match": {
+      "cards": [
+       296,
+       356
+      ]
+     },
+     "read": 271,
+     "read_p": 0
+    },
+    {
+     "title": "Chapter 9",
+     "url": "https://www.archive.org/download/meditations_0708_librivox/meditations_09_marcusaurelius_64kb.mp3",
+     "duration": "32:49",
+     "reader": "Fr. Richard Zeile of Detroit",
+     "match": {
+      "cards": [
+       357,
+       406
+      ]
+     },
+     "read": 332,
+     "read_p": 0
+    },
+    {
+     "title": "Chapter 10",
+     "url": "https://www.archive.org/download/meditations_0708_librivox/meditations_10_marcusaurelius_64kb.mp3",
+     "duration": "28:36",
+     "reader": "ML Cohen",
+     "match": {
+      "cards": [
+       407,
+       452
+      ]
+     },
+     "read": 374,
+     "read_p": 0
+    },
+    {
+     "title": "Chapter 11",
+     "url": "https://www.archive.org/download/meditations_0708_librivox/meditations_11_marcusaurelius_64kb.mp3",
+     "duration": "25:43",
+     "reader": "Leon Mire",
+     "match": {
+      "cards": [
+       453,
+       496
+      ]
+     },
+     "read": 412,
+     "read_p": 0
+    },
+    {
+     "title": "Chapter 12",
+     "url": "https://www.archive.org/download/meditations_0708_librivox/meditations_12_marcusaurelius_64kb.mp3",
+     "duration": "22:52",
+     "reader": "Leon Mire",
+     "match": {
+      "cards": [
+       497,
+       534
+      ]
+     },
+     "read": 451,
+     "read_p": 0
+    },
+    {
+     "title": "M. Aurelius Antoninus",
+     "url": "https://www.archive.org/download/meditations_0708_librivox/meditations_13_marcusaurelius_64kb.mp3",
+     "duration": "42:55",
+     "reader": "Leon Mire",
+     "note": "not part of the text in this library (e.g. an introduction)"
+    },
+    {
+     "title": "The Philosophy of Marcus Aurelius",
+     "url": "https://www.archive.org/download/meditations_0708_librivox/meditations_14_marcusaurelius_64kb.mp3",
+     "duration": "58:04",
+     "reader": "ML Cohen",
+     "note": "not part of the text in this library (e.g. an introduction)"
+    }
+   ],
+   "rights": "LibriVox recordings are in the public domain in the USA. archive.org rights: Public Domain Mark / CC0 on archive.org",
+   "rights_detail": {
+    "ia_item": "meditations_0708_librivox",
+    "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "statement": "Public Domain Mark / CC0 on archive.org"
+   },
+   "note": "",
+   "recordings": [
+    {
+     "id": 1095,
+     "url": "https://librivox.org/the-meditations-of-marcus-aurelius/",
+     "title": "Meditations",
+     "rights": "http://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
+  },
+  "tacitus-annals": {
+   "librivox_id": 2332,
+   "title": "The Annals",
+   "author": "Tacitus",
+   "translator": "William Jackson Brodribb, Alfred John Church",
+   "url": "https://librivox.org/annals-vol-1-by-tacitus/",
+   "readers": "Andrew Coleman, Anna Simon, Claude Banta, Graham Redman, James Christopher, Justin Brett, Kalynda, Leon Mire, Philippa, Sibella Denton, ontheroad, safemouse",
+   "sections": [
+    {
+     "title": "Book 1, Part 1",
+     "url": "https://www.archive.org/download/annals1_tacitus_0908_libtivox1/annals1_01_tacitus_cb_64kb.mp3",
+     "duration": "31:44",
+     "reader": "ontheroad",
+     "match": {
+      "cards": [
+       0,
+       30
+      ]
+     },
+     "read": 0,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 1, Part 2",
+     "url": "https://www.archive.org/download/annals1_tacitus_0908_libtivox1/annals1_02_tacitus_cb_64kb.mp3",
+     "duration": "27:10",
+     "reader": "ontheroad",
+     "match": {
+      "cards": [
+       31,
+       58
+      ]
+     },
+     "read": 17,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 1, Part 3",
+     "url": "https://www.archive.org/download/annals1_tacitus_0908_libtivox1/annals1_03_tacitus_cb_64kb.mp3",
+     "duration": "36:32",
+     "reader": "ontheroad",
+     "match": {
+      "cards": [
+       59,
+       95
+      ]
+     },
+     "read": 38,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 1, Part 4",
+     "url": "https://www.archive.org/download/annals1_tacitus_0908_libtivox1/annals1_04_tacitus_cb_64kb.mp3",
+     "duration": "28:34",
+     "reader": "ontheroad",
+     "match": {
+      "cards": [
+       96,
+       124
+      ]
+     },
+     "read": 62,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 2, Part 1",
+     "url": "https://www.archive.org/download/annals1_tacitus_0908_libtivox1/annals1_05_tacitus_cb_64kb.mp3",
+     "duration": "21:17",
+     "reader": "James Christopher",
+     "match": {
+      "cards": [
+       125,
+       142
+      ]
+     },
+     "read": 81,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 2, Part 2",
+     "url": "https://www.archive.org/download/annals1_tacitus_0908_libtivox1/annals1_06_tacitus_cb_64kb.mp3",
+     "duration": "38:16",
+     "reader": "Graham Redman",
+     "match": {
+      "cards": [
+       143,
+       176
+      ]
+     },
+     "read": 96,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 2, Part 3",
+     "url": "https://www.archive.org/download/annals1_tacitus_0908_libtivox1/annals1_07_tacitus_cb_64kb.mp3",
+     "duration": "35:45",
+     "reader": "Graham Redman",
+     "match": {
+      "cards": [
+       177,
+       208
+      ]
+     },
+     "read": 120,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 2, Part 4",
+     "url": "https://www.archive.org/download/annals1_tacitus_0908_libtivox1/annals1_08_tacitus_cb_64kb.mp3",
+     "duration": "38:05",
+     "reader": "Graham Redman",
+     "match": {
+      "cards": [
+       209,
+       242
+      ]
+     },
+     "read": 141,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 3, Part 1",
+     "url": "https://www.archive.org/download/annals1_tacitus_0908_libtivox1/annals1_09_tacitus_cb_64kb.mp3",
+     "duration": "30:28",
+     "reader": "Graham Redman",
+     "match": {
+      "cards": [
+       243,
+       265
+      ]
+     },
+     "read": 169,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 3, Part 2",
+     "url": "https://www.archive.org/download/annals1_tacitus_0908_libtivox1/annals1_10_tacitus_cb_64kb.mp3",
+     "duration": "30:00",
+     "reader": "Andrew Coleman",
+     "match": {
+      "cards": [
+       266,
+       288
+      ]
+     },
+     "read": 185,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 3, Part 3",
+     "url": "https://www.archive.org/download/annals1_tacitus_0908_libtivox1/annals1_11_tacitus_cb_64kb.mp3",
+     "duration": "32:30",
+     "reader": "Andrew Coleman",
+     "match": {
+      "cards": [
+       289,
+       314
+      ]
+     },
+     "read": 202,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 3, Part 4",
+     "url": "https://www.archive.org/download/annals1_tacitus_0908_libtivox1/annals1_12_tacitus_cb_64kb.mp3",
+     "duration": "33:13",
+     "reader": "Andrew Coleman",
+     "match": {
+      "cards": [
+       315,
+       340
+      ]
+     },
+     "read": 223,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 04, Part 1",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol2_0809_librivox1/annals2_01_tacitusCB_64kb.mp3",
+     "duration": "29:56",
+     "reader": "Graham Redman",
+     "match": {
+      "cards": [
+       341,
+       366
+      ]
+     },
+     "read": 245,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 04, Part 2",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol2_0809_librivox1/annals2_02_tacitusCB_64kb.mp3",
+     "duration": "37:42",
+     "reader": "Graham Redman",
+     "match": {
+      "cards": [
+       367,
+       399
+      ]
+     },
+     "read": 261,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 04, Part 3",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol2_0809_librivox1/annals2_03_tacitusCB_64kb.mp3",
+     "duration": "30:33",
+     "reader": "safemouse",
+     "match": {
+      "cards": [
+       400,
+       426
+      ]
+     },
+     "read": 285,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 04, Part 4",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol2_0809_librivox1/annals2_04_tacitusCB_64kb.mp3",
+     "duration": "24:29",
+     "reader": "Sibella Denton",
+     "match": {
+      "cards": [
+       427,
+       448
+      ]
+     },
+     "read": 305,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 05",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol2_0809_librivox1/annals2_05_tacitusCB_64kb.mp3",
+     "duration": "15:44",
+     "reader": "Graham Redman",
+     "match": {
+      "cards": [
+       449,
+       461
+      ]
+     },
+     "read": 320,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 06, Part 1",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol2_0809_librivox1/annals2_06_tacitusCB_64kb.mp3",
+     "duration": "30:54",
+     "reader": "Justin Brett",
+     "match": {
+      "cards": [
+       462,
+       487
+      ]
+     },
+     "read": 331,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 06, Part 2",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol2_0809_librivox1/annals2_07_tacitusCB_64kb.mp3",
+     "duration": "19:54",
+     "reader": "Kalynda",
+     "match": {
+      "cards": [
+       488,
+       504
+      ]
+     },
+     "read": 349,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 06, Part 3",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol2_0809_librivox1/annals2_08_tacitusCB_64kb.mp3",
+     "duration": "40:42",
+     "reader": "Andrew Coleman",
+     "match": {
+      "cards": [
+       505,
+       539
+      ]
+     },
+     "read": 361,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 11, part 1",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol3_0809_librivox1/annals2_09_tacitusCB_64kb.mp3",
+     "duration": "31:10",
+     "reader": "Claude Banta",
+     "match": {
+      "cards": [
+       540,
+       564
+      ]
+     },
+     "read": 382,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 11, part 2",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol3_0809_librivox1/annals2_10_tacitusCB_64kb.mp3",
+     "duration": "31:01",
+     "reader": "Claude Banta",
+     "match": {
+      "cards": [
+       565,
+       589
+      ]
+     },
+     "read": 403,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 12, part 1",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol3_0809_librivox1/annals2_11_tacitusCB_64kb.mp3",
+     "duration": "28:10",
+     "reader": "Philippa",
+     "match": {
+      "cards": [
+       590,
+       615
+      ]
+     },
+     "read": 420,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 12, part 2",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol3_0809_librivox1/annals2_12_tacitusCB_64kb.mp3",
+     "duration": "25:05",
+     "reader": "Philippa",
+     "match": {
+      "cards": [
+       616,
+       639
+      ]
+     },
+     "read": 444,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 12, part 3",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol3_0809_librivox1/annals2_13_tacitusCB_64kb.mp3",
+     "duration": "33:33",
+     "reader": "Philippa",
+     "match": {
+      "cards": [
+       640,
+       672
+      ]
+     },
+     "read": 464,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 13, part 1",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol3_0809_librivox1/annals2_14_tacitusCB_64kb.mp3",
+     "duration": "22:43",
+     "reader": "Anna Simon",
+     "match": {
+      "cards": [
+       673,
+       696
+      ]
+     },
+     "read": 489,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 13, part 2",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol3_0809_librivox1/annals2_15_tacitusCB_64kb.mp3",
+     "duration": "20:14",
+     "reader": "Anna Simon",
+     "match": {
+      "cards": [
+       697,
+       718
+      ]
+     },
+     "read": 505,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 13, part 3a",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol3_0809_librivox1/annals2_16_tacitusCB_64kb.mp3",
+     "duration": "18:36",
+     "reader": "Sibella Denton",
+     "match": {
+      "cards": [
+       719,
+       738
+      ]
+     },
+     "read": 521,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 13, part 3b",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol3_0809_librivox1/annals2_17_tacitusCB_64kb.mp3",
+     "duration": "20:30",
+     "reader": "Sibella Denton",
+     "match": {
+      "cards": [
+       739,
+       761
+      ]
+     },
+     "read": 532,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 14, part 1",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol3_0809_librivox1/annals2_18_tacitusCB_64kb.mp3",
+     "duration": "34:49",
+     "reader": "Leon Mire",
+     "match": {
+      "cards": [
+       762,
+       793
+      ]
+     },
+     "read": 547,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 14, part 2",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol3_0809_librivox1/annals2_19_tacitusCB_64kb.mp3",
+     "duration": "20:20",
+     "reader": "Sibella Denton",
+     "match": {
+      "cards": [
+       794,
+       811
+      ]
+     },
+     "read": 567,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 14, part 3",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol3_0809_librivox1/annals2_20_tacitusCB_64kb.mp3",
+     "duration": "46:43",
+     "reader": "Andrew Coleman",
+     "match": {
+      "cards": [
+       812,
+       855
+      ]
+     },
+     "read": 581,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 15, part 1",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol3_0809_librivox1/annals2_21_tacitusCB_64kb.mp3",
+     "duration": "27:24",
+     "reader": "Sibella Denton",
+     "match": {
+      "cards": [
+       856,
+       884
+      ]
+     },
+     "read": 612,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 15, part 2",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol3_0809_librivox1/annals2_22_tacitusCB_64kb.mp3",
+     "duration": "16:26",
+     "reader": "Sibella Denton",
+     "match": {
+      "cards": [
+       885,
+       901
+      ]
+     },
+     "read": 634,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 15, part 3",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol3_0809_librivox1/annals2_23_tacitusCB_64kb.mp3",
+     "duration": "13:42",
+     "reader": "Sibella Denton",
+     "match": {
+      "cards": [
+       902,
+       916
+      ]
+     },
+     "read": 648,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 15, part 4a",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol3_0809_librivox1/annals2_24_tacitusCB_64kb.mp3",
+     "duration": "19:00",
+     "reader": "ontheroad",
+     "match": {
+      "cards": [
+       917,
+       936
+      ]
+     },
+     "read": 657,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 15, part 4b",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol3_0809_librivox1/annals2_25_tacitusCB_64kb.mp3",
+     "duration": "19:51",
+     "reader": "ontheroad",
+     "match": {
+      "cards": [
+       937,
+       958
+      ]
+     },
+     "read": 670,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 16, part 1",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol3_0809_librivox1/annals2_26_tacitusCB_64kb.mp3",
+     "duration": "24:50",
+     "reader": "ontheroad",
+     "match": {
+      "cards": [
+       959,
+       982
+      ]
+     },
+     "read": 686,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book 16, part 2",
+     "url": "https://www.archive.org/download/tacitus_annals_cb_vol3_0809_librivox1/annals2_27_tacitusCB_64kb.mp3",
+     "duration": "18:20",
+     "reader": "ontheroad",
+     "match": {
+      "cards": [
+       983,
+       1000
+      ]
+     },
+     "read": 707,
+     "read_p": 0,
+     "approx": true
+    }
+   ],
+   "rights": "LibriVox recordings are in the public domain in the USA. archive.org rights: Public Domain Mark / CC0 on archive.org",
+   "rights_detail": {
+    "ia_item": "annals1_tacitus_0908_libtivox1",
+    "license_url": "http://creativecommons.org/licenses/publicdomain/",
+    "statement": "Public Domain Mark / CC0 on archive.org"
+   },
+   "note": "",
+   "recordings": [
+    {
+     "id": 2332,
+     "url": "https://librivox.org/annals-vol-1-by-tacitus/",
+     "title": "Annals Vol 1",
+     "rights": "http://creativecommons.org/licenses/publicdomain/"
+    },
+    {
+     "id": 1924,
+     "url": "https://librivox.org/tacitus-annals-vol-2-trans-church-and-brodribb/",
+     "title": "Annals Vol 2",
+     "rights": "http://creativecommons.org/licenses/publicdomain/"
+    },
+    {
+     "id": 2536,
+     "url": "https://librivox.org/tacitus-annals-vol-3-church-and-brodribb/",
+     "title": "Annals Vol 3",
+     "rights": "http://creativecommons.org/licenses/publicdomain/"
+    }
+   ]
+  },
+  "gibbon-decline-fall-1": {
+   "librivox_id": 688,
+   "title": "The History of the Decline and Fall of the Roman Empire, Vol. 1",
+   "author": "Edward Gibbon",
+   "translator": "",
+   "url": "https://librivox.org/the-decline-and-fall-of-the-roman-empire-vol-i-by-edward-gibbon/",
+   "readers": "Chris Chapman, Christie Nowak, Cori Samuel, Gesine, J. M. Smallheer, Jim Mowatt, Julian Jamison, Justin Brett, Kirsten Ferreri, Lizzie Driver, Lucy Burgoyne (1950-2014), Måns Broo, Robin Cotter, Sibel",
+   "sections": [
+    {
+     "title": "Introduction and Prefaces",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_00_gibbon_64kb.mp3",
+     "duration": "14:21",
+     "reader": "Kirsten Ferreri",
+     "note": "not part of the text in this library (e.g. an introduction)"
+    },
+    {
+     "title": "Chapter I: Part 1",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_01_gibbon_64kb.mp3",
+     "duration": "16:14",
+     "reader": "Chris Chapman",
+     "match": {
+      "cards": [
+       0,
+       13
+      ]
+     },
+     "read": 0,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter I: Part 2",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_02_gibbon_64kb.mp3",
+     "duration": "23:11",
+     "reader": "Chris Chapman",
+     "match": {
+      "cards": [
+       14,
+       33
+      ]
+     },
+     "read": 1,
+     "read_p": 1,
+     "approx": true
+    },
+    {
+     "title": "Chapter I: Part 3",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_03_gibbon_64kb.mp3",
+     "duration": "34:24",
+     "reader": "Chris Chapman",
+     "match": {
+      "cards": [
+       34,
+       63
+      ]
+     },
+     "read": 2,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter II: Part 1",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_04_gibbon_64kb.mp3",
+     "duration": "12:54",
+     "reader": "Sibella Denton",
+     "match": {
+      "cards": [
+       64,
+       75
+      ]
+     },
+     "read": 3,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter II: Part 2",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_05_gibbon_64kb.mp3",
+     "duration": "17:37",
+     "reader": "Sibella Denton",
+     "match": {
+      "cards": [
+       76,
+       93
+      ]
+     },
+     "read": 4,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter II: Part 3",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_06_gibbon_64kb.mp3",
+     "duration": "15:42",
+     "reader": "Sibella Denton",
+     "match": {
+      "cards": [
+       94,
+       109
+      ]
+     },
+     "read": 5,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter II: Part 4",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_07_gibbon_64kb.mp3",
+     "duration": "17:23",
+     "reader": "Sibella Denton",
+     "match": {
+      "cards": [
+       110,
+       127
+      ]
+     },
+     "read": 5,
+     "read_p": 8,
+     "approx": true
+    },
+    {
+     "title": "Chapter III: Part 1",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_08_gibbon_64kb.mp3",
+     "duration": "23:42",
+     "reader": "Christie Nowak",
+     "match": {
+      "cards": [
+       128,
+       155
+      ]
+     },
+     "read": 6,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter III: Part 2",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_09_gibbon_64kb.mp3",
+     "duration": "24:38",
+     "reader": "Christie Nowak",
+     "match": {
+      "cards": [
+       156,
+       186
+      ]
+     },
+     "read": 7,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter IV: Part 1",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_10_gibbon_64kb.mp3",
+     "duration": "20:58",
+     "reader": "Gesine",
+     "match": {
+      "cards": [
+       187,
+       207
+      ]
+     },
+     "read": 8,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter IV: Part 2",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_11_gibbon_64kb.mp3",
+     "duration": "24:13",
+     "reader": "ontheroad",
+     "match": {
+      "cards": [
+       208,
+       233
+      ]
+     },
+     "read": 9,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter V: Part 1",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_12_gibbon_64kb.mp3",
+     "duration": "25:47",
+     "reader": "Jim Mowatt",
+     "match": {
+      "cards": [
+       234,
+       258
+      ]
+     },
+     "read": 10,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter V: Part 2",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_13_gibbon_64kb.mp3",
+     "duration": "29:36",
+     "reader": "Jim Mowatt",
+     "match": {
+      "cards": [
+       259,
+       287
+      ]
+     },
+     "read": 11,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter VI: Part 1",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_14_gibbon_64kb.mp3",
+     "duration": "17:11",
+     "reader": "ontheroad",
+     "match": {
+      "cards": [
+       288,
+       306
+      ]
+     },
+     "read": 12,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter VI: Part 2",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_15_gibbon_64kb.mp3",
+     "duration": "22:43",
+     "reader": "ontheroad",
+     "match": {
+      "cards": [
+       307,
+       332
+      ]
+     },
+     "read": 13,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter VI: Part 3",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_16_gibbon_64kb.mp3",
+     "duration": "21:03",
+     "reader": "ontheroad",
+     "match": {
+      "cards": [
+       333,
+       356
+      ]
+     },
+     "read": 13,
+     "read_p": 13,
+     "approx": true
+    },
+    {
+     "title": "Chapter VI: Part 4",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_17_gibbon_64kb.mp3",
+     "duration": "23:32",
+     "reader": "ontheroad",
+     "match": {
+      "cards": [
+       357,
+       383
+      ]
+     },
+     "read": 14,
+     "read_p": 13,
+     "approx": true
+    },
+    {
+     "title": "Chapter VII: Part 1",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_18_gibbon_64kb.mp3",
+     "duration": "33:45",
+     "reader": "krithiga",
+     "match": {
+      "cards": [
+       384,
+       415
+      ]
+     },
+     "read": 16,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter VII: Part 2",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_19_gibbon_64kb.mp3",
+     "duration": "28:31",
+     "reader": "Robin Cotter",
+     "match": {
+      "cards": [
+       416,
+       442
+      ]
+     },
+     "read": 17,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter VII: Part 3",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_20_gibbon_64kb.mp3",
+     "duration": "5:07",
+     "reader": "Robin Cotter",
+     "match": {
+      "cards": [
+       443,
+       447
+      ]
+     },
+     "read": 17,
+     "read_p": 14,
+     "approx": true
+    },
+    {
+     "title": "Chapter VIII: Part 1",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_21_gibbon_64kb.mp3",
+     "duration": "10:54",
+     "reader": "Julian Jamison",
+     "match": {
+      "cards": [
+       448,
+       457
+      ]
+     },
+     "read": 19,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter VIII: Part 2",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_22_gibbon_64kb.mp3",
+     "duration": "28:15",
+     "reader": "Julian Jamison",
+     "match": {
+      "cards": [
+       458,
+       486
+      ]
+     },
+     "read": 20,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter IX: Part 1 & 2",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_23-24_gibbon_64kb.mp3",
+     "duration": "28:12",
+     "reader": "J. M. Smallheer",
+     "match": {
+      "cards": [
+       487,
+       516
+      ]
+     },
+     "read": 21,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter IX: Part 3",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_25_gibbon_64kb.mp3",
+     "duration": "25:19",
+     "reader": "J. M. Smallheer",
+     "match": {
+      "cards": [
+       517,
+       544
+      ]
+     },
+     "read": 23,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter X: Part 1",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_26_gibbon_64kb.mp3",
+     "duration": "16:57",
+     "reader": "Lizzie Driver",
+     "match": {
+      "cards": [
+       545,
+       560
+      ]
+     },
+     "read": 24,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter X: Part 2",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_27_gibbon_64kb.mp3",
+     "duration": "22:52",
+     "reader": "Lizzie Driver",
+     "match": {
+      "cards": [
+       561,
+       583
+      ]
+     },
+     "read": 24,
+     "read_p": 10,
+     "approx": true
+    },
+    {
+     "title": "Chapter X: Part 3",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_28_gibbon_64kb.mp3",
+     "duration": "31:44",
+     "reader": "Lizzie Driver",
+     "match": {
+      "cards": [
+       584,
+       615
+      ]
+     },
+     "read": 25,
+     "read_p": 11,
+     "approx": true
+    },
+    {
+     "title": "Chapter X: Part 4",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_29_gibbon_64kb.mp3",
+     "duration": "35:47",
+     "reader": "Lizzie Driver",
+     "match": {
+      "cards": [
+       616,
+       651
+      ]
+     },
+     "read": 27,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter XI: Part 1",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_30_gibbon_64kb.mp3",
+     "duration": "26:34",
+     "reader": "krithiga",
+     "match": {
+      "cards": [
+       652,
+       679
+      ]
+     },
+     "read": 28,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter XI: Part 2",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_31_gibbon_64kb.mp3",
+     "duration": "20:41",
+     "reader": "Måns Broo",
+     "match": {
+      "cards": [
+       680,
+       702
+      ]
+     },
+     "read": 29,
+     "read_p": 1,
+     "approx": true
+    },
+    {
+     "title": "Chapter XI: Part 3",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_32_gibbon_64kb.mp3",
+     "duration": "27:25",
+     "reader": "Måns Broo",
+     "match": {
+      "cards": [
+       703,
+       732
+      ]
+     },
+     "read": 30,
+     "read_p": 2,
+     "approx": true
+    },
+    {
+     "title": "Chapter XII: Part 1",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_33_gibbon_64kb.mp3",
+     "duration": "32:47",
+     "reader": "Lucy Burgoyne (1950-2014)",
+     "match": {
+      "cards": [
+       733,
+       760
+      ]
+     },
+     "read": 31,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter XII: Part 2",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_34_gibbon_64kb.mp3",
+     "duration": "37:31",
+     "reader": "Lucy Burgoyne (1950-2014)",
+     "match": {
+      "cards": [
+       761,
+       793
+      ]
+     },
+     "read": 31,
+     "read_p": 18,
+     "approx": true
+    },
+    {
+     "title": "Chapter XII: Part 3",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_35_gibbon_64kb.mp3",
+     "duration": "25:15",
+     "reader": "Lucy Burgoyne (1950-2014)",
+     "match": {
+      "cards": [
+       794,
+       815
+      ]
+     },
+     "read": 32,
+     "read_p": 16,
+     "approx": true
+    },
+    {
+     "title": "Chapter XIII: Part 1",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_36_gibbon_64kb.mp3",
+     "duration": "25:02",
+     "reader": "Justin Brett",
+     "match": {
+      "cards": [
+       816,
+       835
+      ]
+     },
+     "read": 34,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter XIII: Part 2",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_37_gibbon_64kb.mp3",
+     "duration": "28:12",
+     "reader": "Justin Brett",
+     "match": {
+      "cards": [
+       836,
+       859
+      ]
+     },
+     "read": 34,
+     "read_p": 10,
+     "approx": true
+    },
+    {
+     "title": "Chapter XIII: Part 3",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_38_gibbon_64kb.mp3",
+     "duration": "33:12",
+     "reader": "Justin Brett",
+     "match": {
+      "cards": [
+       860,
+       886
+      ]
+     },
+     "read": 35,
+     "read_p": 11,
+     "approx": true
+    },
+    {
+     "title": "Chapter XIII: Part 4",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_39_gibbon_64kb.mp3",
+     "duration": "33:12",
+     "reader": "Justin Brett",
+     "match": {
+      "cards": [
+       887,
+       914
+      ]
+     },
+     "read": 37,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter XIV: Part 1",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_40_gibbon_64kb.mp3",
+     "duration": "24:48",
+     "reader": "Justin Brett",
+     "match": {
+      "cards": [
+       915,
+       940
+      ]
+     },
+     "read": 38,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter XIV: Part 2",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_41_gibbon_64kb.mp3",
+     "duration": "26:07",
+     "reader": "Justin Brett",
+     "match": {
+      "cards": [
+       941,
+       967
+      ]
+     },
+     "read": 39,
+     "read_p": 2,
+     "approx": true
+    },
+    {
+     "title": "Chapter XIV: Part 3",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_42_gibbon_64kb.mp3",
+     "duration": "32:16",
+     "reader": "Justin Brett",
+     "match": {
+      "cards": [
+       968,
+       1001
+      ]
+     },
+     "read": 40,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter XIV: Part 4",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_43_gibbon_64kb.mp3",
+     "duration": "23:07",
+     "reader": "Justin Brett",
+     "match": {
+      "cards": [
+       1002,
+       1026
+      ]
+     },
+     "read": 41,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter XV: Part 1",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_44_gibbon_64kb.mp3",
+     "duration": "13:42",
+     "reader": "ontheroad",
+     "match": {
+      "cards": [
+       1027,
+       1040
+      ]
+     },
+     "read": 42,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Chapter XV: Part 2",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_45_gibbon_64kb.mp3",
+     "duration": "16:45",
+     "reader": "ontheroad",
+     "match": {
+      "cards": [
+       1041,
+       1059
+      ]
+     },
+     "read": 42,
+     "read_p": 16,
+     "approx": true
+    },
+    {
+     "title": "Chapter XV: Part 3",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_46_gibbon_64kb.mp3",
+     "duration": "17:34",
+     "reader": "Cori Samuel",
+     "match": {
+      "cards": [
+       1060,
+       1078
+      ]
+     },
+     "read": 43,
+     "read_p": 3,
+     "approx": true
+    },
+    {
+     "title": "Chapter XV: Part 4",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_47_gibbon_64kb.mp3",
+     "duration": "21:25",
+     "reader": "Cori Samuel",
+     "match": {
+      "cards": [
+       1079,
+       1101
+      ]
+     },
+     "read": 44,
+     "read_p": 3,
+     "approx": true
+    },
+    {
+     "title": "Chapter XV: Part 5",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_48_gibbon_64kb.mp3",
+     "duration": "17:18",
+     "reader": "Måns Broo",
+     "match": {
+      "cards": [
+       1102,
+       1120
+      ]
+     },
+     "read": 45,
+     "read_p": 7,
+     "approx": true
+    },
+    {
+     "title": "Chapter XV: Part 6",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_49_gibbon_64kb.mp3",
+     "duration": "17:58",
+     "reader": "Måns Broo",
+     "match": {
+      "cards": [
+       1121,
+       1140
+      ]
+     },
+     "read": 46,
+     "read_p": 7,
+     "approx": true
+    },
+    {
+     "title": "Chapter XV: Part 7",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_50_gibbon_64kb.mp3",
+     "duration": "23:08",
+     "reader": "Måns Broo",
+     "match": {
+      "cards": [
+       1141,
+       1165
+      ]
+     },
+     "read": 47,
+     "read_p": 5,
+     "approx": true
+    },
+    {
+     "title": "Chapter XV: Part 8",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_51_gibbon_64kb.mp3",
+     "duration": "14:35",
+     "reader": "Måns Broo",
+     "match": {
+      "cards": [
+       1166,
+       1181
+      ]
+     },
+     "read": 47,
+     "read_p": 14,
+     "approx": true
+    },
+    {
+     "title": "Chapter XV: Part 9",
+     "url": "https://www.archive.org/download/decline_fall_1_0707_librivox/declineandfall_bk1_52_gibbon_64kb.mp3",
+     "duration": "12:15",
+     "reader": "Måns Broo",
+     "match": {
+      "cards": [
+       1182,
+       1195
+      ]
+     },
+     "read": 49,
+     "read_p": 0,
+     "approx": true
+    }
+   ],
+   "rights": "LibriVox recordings are in the public domain in the USA. archive.org rights: Public Domain Mark / CC0 on archive.org",
+   "rights_detail": {
+    "ia_item": "decline_fall_1_0707_librivox",
+    "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "statement": "Public Domain Mark / CC0 on archive.org"
+   },
+   "note": "",
+   "recordings": [
+    {
+     "id": 688,
+     "url": "https://librivox.org/the-decline-and-fall-of-the-roman-empire-vol-i-by-edward-gibbon/",
+     "title": "History of the Decline and Fall of the Roman Empire Vol. I",
+     "rights": "http://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
+  },
+  "franklin-autobiography": {
+   "librivox_id": 12556,
+   "title": "Autobiography",
+   "author": "Benjamin Franklin",
+   "translator": "",
+   "url": "https://librivox.org/the-autobiography-of-benjamin-franklin-by-benjamin-franklin/",
+   "readers": "Ciufi Galeazzi, Duane Desalvo, Elijah Fisher, Greg Giordano, Kathleen Moore, KevinS, Seth Pate, Tommy Hersant",
+   "sections": [
+    {
+     "title": "Introduction",
+     "url": "https://www.archive.org/download/autobiography_1912_librivox/autobiography_00_franklin_64kb.mp3",
+     "duration": "19:08",
+     "reader": "Duane Desalvo",
+     "note": "not part of the text in this library (e.g. an introduction)"
+    },
+    {
+     "title": "Ancestry and Early Life in Boston",
+     "url": "https://www.archive.org/download/autobiography_1912_librivox/autobiography_01_franklin_64kb.mp3",
+     "duration": "27:28",
+     "reader": "Tommy Hersant",
+     "match": {
+      "cards": [
+       0,
+       30
+      ]
+     },
+     "read": 0,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Beginning Life as a Printer",
+     "url": "https://www.archive.org/download/autobiography_1912_librivox/autobiography_02_franklin_64kb.mp3",
+     "duration": "20:36",
+     "reader": "Seth Pate",
+     "match": {
+      "cards": [
+       31,
+       53
+      ]
+     },
+     "read": 0,
+     "read_p": 29,
+     "approx": true
+    },
+    {
+     "title": "Arrival in Philadelphia",
+     "url": "https://www.archive.org/download/autobiography_1912_librivox/autobiography_03_franklin_64kb.mp3",
+     "duration": "15:18",
+     "reader": "Seth Pate",
+     "match": {
+      "cards": [
+       54,
+       70
+      ]
+     },
+     "read": 0,
+     "read_p": 56,
+     "approx": true
+    },
+    {
+     "title": "First Visit to Boston",
+     "url": "https://www.archive.org/download/autobiography_1912_librivox/autobiography_04_franklin_64kb.mp3",
+     "duration": "17:38",
+     "reader": "Ciufi Galeazzi",
+     "match": {
+      "cards": [
+       71,
+       90
+      ]
+     },
+     "read": 0,
+     "read_p": 68,
+     "approx": true
+    },
+    {
+     "title": "Early Friends in Philadelphia",
+     "url": "https://www.archive.org/download/autobiography_1912_librivox/autobiography_05_franklin_64kb.mp3",
+     "duration": "9:54",
+     "reader": "Ciufi Galeazzi",
+     "match": {
+      "cards": [
+       91,
+       101
+      ]
+     },
+     "read": 0,
+     "read_p": 84,
+     "approx": true
+    },
+    {
+     "title": "First Visit to London",
+     "url": "https://www.archive.org/download/autobiography_1912_librivox/autobiography_06_franklin_64kb.mp3",
+     "duration": "27:46",
+     "reader": "Ciufi Galeazzi",
+     "match": {
+      "cards": [
+       102,
+       133
+      ]
+     },
+     "read": 0,
+     "read_p": 93,
+     "approx": true
+    },
+    {
+     "title": "Beginning Business in Philadelphia",
+     "url": "https://www.archive.org/download/autobiography_1912_librivox/autobiography_07_franklin_64kb.mp3",
+     "duration": "34:36",
+     "reader": "Ciufi Galeazzi",
+     "match": {
+      "cards": [
+       134,
+       172
+      ]
+     },
+     "read": 0,
+     "read_p": 120,
+     "approx": true
+    },
+    {
+     "title": "Business Success and First Public Service",
+     "url": "https://www.archive.org/download/autobiography_1912_librivox/autobiography_08_franklin_64kb.mp3",
+     "duration": "25:31",
+     "reader": "Ciufi Galeazzi",
+     "match": {
+      "cards": [
+       173,
+       201
+      ]
+     },
+     "read": 0,
+     "read_p": 158,
+     "approx": true
+    },
+    {
+     "title": "Plan for Attaining Moral Perfection",
+     "url": "https://www.archive.org/download/autobiography_1912_librivox/autobiography_09_franklin_64kb.mp3",
+     "duration": "33:17",
+     "reader": "Tommy Hersant",
+     "match": {
+      "cards": [
+       202,
+       238
+      ]
+     },
+     "read": 0,
+     "read_p": 181,
+     "approx": true
+    },
+    {
+     "title": "\"Poor Richard's Almanac\" and Other Activities",
+     "url": "https://www.archive.org/download/autobiography_1912_librivox/autobiography_10_franklin_64kb.mp3",
+     "duration": "18:39",
+     "reader": "Duane Desalvo",
+     "match": {
+      "cards": [
+       239,
+       259
+      ]
+     },
+     "read": 0,
+     "read_p": 222,
+     "approx": true
+    },
+    {
+     "title": "Interest in Public Affairs",
+     "url": "https://www.archive.org/download/autobiography_1912_librivox/autobiography_11_franklin_64kb.mp3",
+     "duration": "17:30",
+     "reader": "Elijah Fisher",
+     "match": {
+      "cards": [
+       260,
+       279
+      ]
+     },
+     "read": 0,
+     "read_p": 260,
+     "approx": true
+    },
+    {
+     "title": "Defense of the Province",
+     "url": "https://www.archive.org/download/autobiography_1912_librivox/autobiography_12_franklin_64kb.mp3",
+     "duration": "20:28",
+     "reader": "Ciufi Galeazzi",
+     "match": {
+      "cards": [
+       280,
+       302
+      ]
+     },
+     "read": 0,
+     "read_p": 276,
+     "approx": true
+    },
+    {
+     "title": "Public Services and Duties",
+     "url": "https://www.archive.org/download/autobiography_1912_librivox/autobiography_13_franklin_64kb.mp3",
+     "duration": "33:05",
+     "reader": "Kathleen Moore",
+     "match": {
+      "cards": [
+       303,
+       340
+      ]
+     },
+     "read": 0,
+     "read_p": 296,
+     "approx": true
+    },
+    {
+     "title": "Albany Plan of Union",
+     "url": "https://www.archive.org/download/autobiography_1912_librivox/autobiography_14_franklin_64kb.mp3",
+     "duration": "5:25",
+     "reader": "Duane Desalvo",
+     "match": {
+      "cards": [
+       341,
+       346
+      ]
+     },
+     "read": 0,
+     "read_p": 327,
+     "approx": true
+    },
+    {
+     "title": "Quarrels with the Proprietary Governors",
+     "url": "https://www.archive.org/download/autobiography_1912_librivox/autobiography_15_franklin_64kb.mp3",
+     "duration": "8:32",
+     "reader": "Elijah Fisher",
+     "match": {
+      "cards": [
+       347,
+       356
+      ]
+     },
+     "read": 0,
+     "read_p": 333,
+     "approx": true
+    },
+    {
+     "title": "Braddock's Expedition",
+     "url": "https://www.archive.org/download/autobiography_1912_librivox/autobiography_16_franklin_64kb.mp3",
+     "duration": "27:02",
+     "reader": "KevinS",
+     "match": {
+      "cards": [
+       357,
+       386
+      ]
+     },
+     "read": 0,
+     "read_p": 343,
+     "approx": true
+    },
+    {
+     "title": "Franklin's Defense of the Frontier",
+     "url": "https://www.archive.org/download/autobiography_1912_librivox/autobiography_17_franklin_64kb.mp3",
+     "duration": "21:16",
+     "reader": "Tommy Hersant",
+     "match": {
+      "cards": [
+       387,
+       410
+      ]
+     },
+     "read": 0,
+     "read_p": 380,
+     "approx": true
+    },
+    {
+     "title": "Scientific Experiments",
+     "url": "https://www.archive.org/download/autobiography_1912_librivox/autobiography_18_franklin_64kb.mp3",
+     "duration": "10:02",
+     "reader": "Greg Giordano",
+     "match": {
+      "cards": [
+       411,
+       421
+      ]
+     },
+     "read": 0,
+     "read_p": 400,
+     "approx": true
+    },
+    {
+     "title": "Agent of Pennsylvania in London",
+     "url": "https://www.archive.org/download/autobiography_1912_librivox/autobiography_19_franklin_64kb.mp3",
+     "duration": "40:41",
+     "reader": "Kathleen Moore",
+     "match": {
+      "cards": [
+       422,
+       468
+      ]
+     },
+     "read": 0,
+     "read_p": 410,
+     "approx": true
+    },
+    {
+     "title": "Appendix",
+     "url": "https://www.archive.org/download/autobiography_1912_librivox/autobiography_20_franklin_64kb.mp3",
+     "duration": "3:16",
+     "reader": "Elijah Fisher",
+     "note": "not part of the text in this library (e.g. an introduction)"
+    }
+   ],
+   "rights": "LibriVox recordings are in the public domain in the USA. archive.org rights: Public Domain Mark / CC0 on archive.org",
+   "rights_detail": {
+    "ia_item": "autobiography_1912_librivox",
+    "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "statement": "Public Domain Mark / CC0 on archive.org"
+   },
+   "note": "",
+   "recordings": [
+    {
+     "id": 12556,
+     "url": "https://librivox.org/the-autobiography-of-benjamin-franklin-by-benjamin-franklin/",
+     "title": "Autobiography of Benjamin Franklin (Version 2)",
+     "rights": "http://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
+  },
+  "federalist-papers": {
+   "librivox_id": 670,
+   "title": "The Federalist Papers",
+   "author": "Alexander Hamilton, James Madison, John Jay",
+   "translator": "",
+   "url": "https://librivox.org/the-federalist-papers-by-alexander-hamilton-john-jay-and-james-madison/",
+   "readers": "Anadaxis_Canejia, Bookworm, DaveF, Dr.ElwinRansom, Greg Bryant, Jason X., Kim Braun, Kirsten Ferreri, Leon Mire, ML Cohen, Maria Morabe, Robert Scott, Robin Cotter, Scott Mather, Sibella Denton, Susan",
+   "sections": [
+    {
+     "title": "Federalist No. 01 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_01_64kb.mp3",
+     "duration": "11:21",
+     "reader": "Kim Braun",
+     "match": {
+      "cards": [
+       0,
+       10
+      ]
+     },
+     "read": 0,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 02 by John Jay",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_02_64kb.mp3",
+     "duration": "12:10",
+     "reader": "Kim Braun",
+     "match": {
+      "cards": [
+       11,
+       22
+      ]
+     },
+     "read": 1,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 03 by John Jay",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_03_64kb.mp3",
+     "duration": "11:20",
+     "reader": "Kim Braun",
+     "match": {
+      "cards": [
+       23,
+       35
+      ]
+     },
+     "read": 2,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 04 by John Jay",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_04_64kb.mp3",
+     "duration": "11:58",
+     "reader": "Kim Braun",
+     "match": {
+      "cards": [
+       36,
+       48
+      ]
+     },
+     "read": 3,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 05 by John Jay",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_05_64kb.mp3",
+     "duration": "10:38",
+     "reader": "Kim Braun",
+     "match": {
+      "cards": [
+       49,
+       58
+      ]
+     },
+     "read": 4,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 06 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_06_64kb.mp3",
+     "duration": "15:39",
+     "reader": "DaveF",
+     "match": {
+      "cards": [
+       59,
+       75
+      ]
+     },
+     "read": 5,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 07 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_07_64kb.mp3",
+     "duration": "15:01",
+     "reader": "DaveF",
+     "match": {
+      "cards": [
+       76,
+       91
+      ]
+     },
+     "read": 6,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 08 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_08_64kb.mp3",
+     "duration": "13:28",
+     "reader": "DaveF",
+     "match": {
+      "cards": [
+       92,
+       108
+      ]
+     },
+     "read": 7,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 09 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_09_64kb.mp3",
+     "duration": "12:46",
+     "reader": "DaveF",
+     "match": {
+      "cards": [
+       109,
+       122
+      ]
+     },
+     "read": 8,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 10 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_10_64kb.mp3",
+     "duration": "18:15",
+     "reader": "DaveF",
+     "match": {
+      "cards": [
+       123,
+       143
+      ]
+     },
+     "read": 9,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 11 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_11_64kb.mp3",
+     "duration": "20:19",
+     "reader": "Anadaxis_Canejia",
+     "match": {
+      "cards": [
+       144,
+       161
+      ]
+     },
+     "read": 10,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 12 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_12_64kb.mp3",
+     "duration": "18:04",
+     "reader": "Anadaxis_Canejia",
+     "match": {
+      "cards": [
+       162,
+       178
+      ]
+     },
+     "read": 11,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 13 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_13_64kb.mp3",
+     "duration": "8:15",
+     "reader": "Anadaxis_Canejia",
+     "match": {
+      "cards": [
+       179,
+       184
+      ]
+     },
+     "read": 12,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 14 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_14_64kb.mp3",
+     "duration": "20:29",
+     "reader": "Robert Scott",
+     "match": {
+      "cards": [
+       185,
+       199
+      ]
+     },
+     "read": 13,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 15 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_15_64kb.mp3",
+     "duration": "19:36",
+     "reader": "Scott Mather",
+     "match": {
+      "cards": [
+       200,
+       224
+      ]
+     },
+     "read": 14,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 16 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_16_64kb.mp3",
+     "duration": "13:08",
+     "reader": "Scott Mather",
+     "match": {
+      "cards": [
+       225,
+       240
+      ]
+     },
+     "read": 15,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 17 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_17_64kb.mp3",
+     "duration": "9:47",
+     "reader": "Scott Mather",
+     "match": {
+      "cards": [
+       241,
+       252
+      ]
+     },
+     "read": 16,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 18 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_18_64kb.mp3",
+     "duration": "14:56",
+     "reader": "Scott Mather",
+     "match": {
+      "cards": [
+       253,
+       269
+      ]
+     },
+     "read": 17,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 19 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_19_64kb.mp3",
+     "duration": "14:32",
+     "reader": "Scott Mather",
+     "match": {
+      "cards": [
+       270,
+       286
+      ]
+     },
+     "read": 18,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 20 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_20_64kb.mp3",
+     "duration": "11:24",
+     "reader": "Scott Mather",
+     "match": {
+      "cards": [
+       287,
+       298
+      ]
+     },
+     "read": 19,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 21 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_21_64kb.mp3",
+     "duration": "12:47",
+     "reader": "Bookworm",
+     "match": {
+      "cards": [
+       299,
+       313
+      ]
+     },
+     "read": 20,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 22 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_22_64kb.mp3",
+     "duration": "20:24",
+     "reader": "featherheadfop",
+     "match": {
+      "cards": [
+       314,
+       340
+      ]
+     },
+     "read": 21,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 23 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_23_64kb.mp3",
+     "duration": "10:45",
+     "reader": "featherheadfop",
+     "match": {
+      "cards": [
+       341,
+       354
+      ]
+     },
+     "read": 22,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 24 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_24_64kb.mp3",
+     "duration": "13:42",
+     "reader": "featherheadfop",
+     "match": {
+      "cards": [
+       355,
+       370
+      ]
+     },
+     "read": 23,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 25 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_25_64kb.mp3",
+     "duration": "12:50",
+     "reader": "Leon Mire",
+     "match": {
+      "cards": [
+       371,
+       384
+      ]
+     },
+     "read": 24,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 26 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_26_64kb.mp3",
+     "duration": "15:21",
+     "reader": "Robin Cotter",
+     "match": {
+      "cards": [
+       385,
+       401
+      ]
+     },
+     "read": 25,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 27 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_27_64kb.mp3",
+     "duration": "9:15",
+     "reader": "Robin Cotter",
+     "match": {
+      "cards": [
+       402,
+       411
+      ]
+     },
+     "read": 26,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 28 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_28_64kb.mp3",
+     "duration": "10:16",
+     "reader": "Maria Morabe",
+     "match": {
+      "cards": [
+       412,
+       424
+      ]
+     },
+     "read": 27,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 29 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_29_64kb.mp3",
+     "duration": "14:44",
+     "reader": "Robin Cotter",
+     "match": {
+      "cards": [
+       425,
+       439
+      ]
+     },
+     "read": 28,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 30 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_30_64kb.mp3",
+     "duration": "13:12",
+     "reader": "tonypettit",
+     "match": {
+      "cards": [
+       440,
+       453
+      ]
+     },
+     "read": 29,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 31 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_31_64kb.mp3",
+     "duration": "11:23",
+     "reader": "tonypettit",
+     "match": {
+      "cards": [
+       454,
+       466
+      ]
+     },
+     "read": 30,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 32 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_32_64kb.mp3",
+     "duration": "9:50",
+     "reader": "tonypettit",
+     "match": {
+      "cards": [
+       467,
+       475
+      ]
+     },
+     "read": 31,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 33 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_33_64kb.mp3",
+     "duration": "11:34",
+     "reader": "brenthumphries",
+     "match": {
+      "cards": [
+       476,
+       487
+      ]
+     },
+     "read": 32,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 34 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_34_64kb.mp3",
+     "duration": "14:42",
+     "reader": "brenthumphries",
+     "match": {
+      "cards": [
+       488,
+       501
+      ]
+     },
+     "read": 33,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 35 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_35_64kb.mp3",
+     "duration": "14:46",
+     "reader": "brenthumphries",
+     "match": {
+      "cards": [
+       502,
+       517
+      ]
+     },
+     "read": 34,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 36 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_36_64kb.mp3",
+     "duration": "19:26",
+     "reader": "brenthumphries",
+     "match": {
+      "cards": [
+       518,
+       537
+      ]
+     },
+     "read": 35,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 37 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_37_64kb.mp3",
+     "duration": "20:39",
+     "reader": "Susan Denney",
+     "match": {
+      "cards": [
+       538,
+       555
+      ]
+     },
+     "read": 36,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 38 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_38_64kb.mp3",
+     "duration": "25:19",
+     "reader": "Susan Denney",
+     "match": {
+      "cards": [
+       556,
+       579
+      ]
+     },
+     "read": 37,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 39 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_39_64kb.mp3",
+     "duration": "14:50",
+     "reader": "Dr.ElwinRansom",
+     "match": {
+      "cards": [
+       580,
+       597
+      ]
+     },
+     "read": 38,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 40 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_40_64kb.mp3",
+     "duration": "22:12",
+     "reader": "Jason X.",
+     "match": {
+      "cards": [
+       598,
+       619
+      ]
+     },
+     "read": 39,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 41 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_41_64kb.mp3",
+     "duration": "20:55",
+     "reader": "rachelellen",
+     "match": {
+      "cards": [
+       620,
+       646
+      ]
+     },
+     "read": 40,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 42 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_42_64kb.mp3",
+     "duration": "17:45",
+     "reader": "rachelellen",
+     "match": {
+      "cards": [
+       647,
+       667
+      ]
+     },
+     "read": 41,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 43 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_43_64kb.mp3",
+     "duration": "22:40",
+     "reader": "rachelellen",
+     "match": {
+      "cards": [
+       668,
+       694
+      ]
+     },
+     "read": 42,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 44 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_44_64kb.mp3",
+     "duration": "19:42",
+     "reader": "rachelellen",
+     "match": {
+      "cards": [
+       695,
+       717
+      ]
+     },
+     "read": 43,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 45 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_45_64kb.mp3",
+     "duration": "14:02",
+     "reader": "rachelellen",
+     "match": {
+      "cards": [
+       718,
+       735
+      ]
+     },
+     "read": 44,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 46 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_46_64kb.mp3",
+     "duration": "16:24",
+     "reader": "rachelellen",
+     "match": {
+      "cards": [
+       736,
+       753
+      ]
+     },
+     "read": 45,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 47 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_47_64kb.mp3",
+     "duration": "18:07",
+     "reader": "Zachary Brewster-Geisz",
+     "match": {
+      "cards": [
+       754,
+       772
+      ]
+     },
+     "read": 46,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 48 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_48_64kb.mp3",
+     "duration": "12:52",
+     "reader": "Zachary Brewster-Geisz",
+     "match": {
+      "cards": [
+       773,
+       787
+      ]
+     },
+     "read": 47,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 49 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_49_64kb.mp3",
+     "duration": "12:19",
+     "reader": "esnoble",
+     "match": {
+      "cards": [
+       788,
+       799
+      ]
+     },
+     "read": 48,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 50 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_50_64kb.mp3",
+     "duration": "7:15",
+     "reader": "Sibella Denton",
+     "match": {
+      "cards": [
+       800,
+       808
+      ]
+     },
+     "read": 49,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 51 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_51_64kb.mp3",
+     "duration": "12:15",
+     "reader": "Sibella Denton",
+     "match": {
+      "cards": [
+       809,
+       822
+      ]
+     },
+     "read": 50,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 52 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_52_64kb.mp3",
+     "duration": "10:38",
+     "reader": "Sibella Denton",
+     "match": {
+      "cards": [
+       823,
+       836
+      ]
+     },
+     "read": 51,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 53 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_53_64kb.mp3",
+     "duration": "12:38",
+     "reader": "Sibella Denton",
+     "match": {
+      "cards": [
+       837,
+       849
+      ]
+     },
+     "read": 52,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 54 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_54_64kb.mp3",
+     "duration": "11:46",
+     "reader": "Sibella Denton",
+     "match": {
+      "cards": [
+       850,
+       863
+      ]
+     },
+     "read": 53,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 55 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_55_64kb.mp3",
+     "duration": "11:35",
+     "reader": "Sibella Denton",
+     "match": {
+      "cards": [
+       864,
+       877
+      ]
+     },
+     "read": 54,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 56 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_56_64kb.mp3",
+     "duration": "10:51",
+     "reader": "brenthumphries",
+     "match": {
+      "cards": [
+       878,
+       889
+      ]
+     },
+     "read": 55,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 57 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_57_64kb.mp3",
+     "duration": "14:33",
+     "reader": "koijmonop",
+     "match": {
+      "cards": [
+       890,
+       906
+      ]
+     },
+     "read": 56,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 58 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_58_64kb.mp3",
+     "duration": "14:11",
+     "reader": "rachelellen",
+     "match": {
+      "cards": [
+       907,
+       923
+      ]
+     },
+     "read": 57,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 59 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_59_64kb.mp3",
+     "duration": "12:44",
+     "reader": "rachelellen",
+     "match": {
+      "cards": [
+       924,
+       935
+      ]
+     },
+     "read": 58,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 60 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_60_64kb.mp3",
+     "duration": "14:39",
+     "reader": "rachelellen",
+     "match": {
+      "cards": [
+       936,
+       951
+      ]
+     },
+     "read": 59,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 61 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_61_64kb.mp3",
+     "duration": "9:54",
+     "reader": "rachelellen",
+     "match": {
+      "cards": [
+       952,
+       960
+      ]
+     },
+     "read": 60,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 62 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_62_64kb.mp3",
+     "duration": "15:51",
+     "reader": "rachelellen",
+     "match": {
+      "cards": [
+       961,
+       978
+      ]
+     },
+     "read": 61,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 63 by James Madison",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_63_64kb.mp3",
+     "duration": "19:52",
+     "reader": "rachelellen",
+     "match": {
+      "cards": [
+       979,
+       1000
+      ]
+     },
+     "read": 62,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 64 by John Jay",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_64_64kb.mp3",
+     "duration": "15:02",
+     "reader": "rachelellen",
+     "match": {
+      "cards": [
+       1001,
+       1016
+      ]
+     },
+     "read": 63,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 65 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_65_64kb.mp3",
+     "duration": "13:08",
+     "reader": "rachelellen",
+     "match": {
+      "cards": [
+       1017,
+       1032
+      ]
+     },
+     "read": 64,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 66 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_66_64kb.mp3",
+     "duration": "14:56",
+     "reader": "rachelellen",
+     "match": {
+      "cards": [
+       1033,
+       1049
+      ]
+     },
+     "read": 65,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 67 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_67_64kb.mp3",
+     "duration": "12:05",
+     "reader": "koijmonop",
+     "match": {
+      "cards": [
+       1050,
+       1061
+      ]
+     },
+     "read": 66,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 68 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_68_64kb.mp3",
+     "duration": "9:49",
+     "reader": "Greg Bryant",
+     "match": {
+      "cards": [
+       1062,
+       1072
+      ]
+     },
+     "read": 67,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 69 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_69_64kb.mp3",
+     "duration": "19:57",
+     "reader": "Greg Bryant",
+     "match": {
+      "cards": [
+       1073,
+       1092
+      ]
+     },
+     "read": 68,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 70 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_70_64kb.mp3",
+     "duration": "20:38",
+     "reader": "Greg Bryant",
+     "match": {
+      "cards": [
+       1093,
+       1117
+      ]
+     },
+     "read": 69,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 71 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_71_64kb.mp3",
+     "duration": "10:49",
+     "reader": "Greg Bryant",
+     "match": {
+      "cards": [
+       1118,
+       1129
+      ]
+     },
+     "read": 70,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 72 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_72_64kb.mp3",
+     "duration": "13:12",
+     "reader": "Greg Bryant",
+     "match": {
+      "cards": [
+       1130,
+       1145
+      ]
+     },
+     "read": 71,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 73 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_73_64kb.mp3",
+     "duration": "16:53",
+     "reader": "darkwolfb87",
+     "match": {
+      "cards": [
+       1146,
+       1162
+      ]
+     },
+     "read": 72,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 74 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_74_64kb.mp3",
+     "duration": "7:09",
+     "reader": "Robin Cotter",
+     "match": {
+      "cards": [
+       1163,
+       1169
+      ]
+     },
+     "read": 73,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 75 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_75_64kb.mp3",
+     "duration": "12:40",
+     "reader": "Robin Cotter",
+     "match": {
+      "cards": [
+       1170,
+       1182
+      ]
+     },
+     "read": 74,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 76 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_76_64kb.mp3",
+     "duration": "12:42",
+     "reader": "Robin Cotter",
+     "match": {
+      "cards": [
+       1183,
+       1196
+      ]
+     },
+     "read": 75,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 77 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_77_64kb.mp3",
+     "duration": "13:01",
+     "reader": "Robin Cotter",
+     "match": {
+      "cards": [
+       1197,
+       1210
+      ]
+     },
+     "read": 76,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 78 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_78_64kb.mp3",
+     "duration": "19:57",
+     "reader": "Leon Mire",
+     "match": {
+      "cards": [
+       1211,
+       1235
+      ]
+     },
+     "read": 77,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 79 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_79_64kb.mp3",
+     "duration": "6:53",
+     "reader": "Leon Mire",
+     "match": {
+      "cards": [
+       1236,
+       1243
+      ]
+     },
+     "read": 78,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 80 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_80_64kb.mp3",
+     "duration": "14:51",
+     "reader": "Kirsten Ferreri",
+     "match": {
+      "cards": [
+       1244,
+       1261
+      ]
+     },
+     "read": 79,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 81 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_81_64kb.mp3",
+     "duration": "22:17",
+     "reader": "Kirsten Ferreri",
+     "match": {
+      "cards": [
+       1262,
+       1289
+      ]
+     },
+     "read": 80,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 82 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_82_64kb.mp3",
+     "duration": "9:37",
+     "reader": "Kirsten Ferreri",
+     "match": {
+      "cards": [
+       1290,
+       1300
+      ]
+     },
+     "read": 81,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 83 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_83_64kb.mp3",
+     "duration": "51:54",
+     "reader": "Robert Scott",
+     "match": {
+      "cards": [
+       1301,
+       1346
+      ]
+     },
+     "read": 82,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 84 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_84_64kb.mp3",
+     "duration": "23:21",
+     "reader": "ML Cohen",
+     "match": {
+      "cards": [
+       1347,
+       1376
+      ]
+     },
+     "read": 83,
+     "read_p": 0
+    },
+    {
+     "title": "Federalist No. 85 by Alexander Hamilton",
+     "url": "https://www.archive.org/download/federalist_papers_librivox/federalist-papers_85_64kb.mp3",
+     "duration": "16:28",
+     "reader": "ML Cohen",
+     "match": {
+      "cards": [
+       1377,
+       1396
+      ]
+     },
+     "read": 84,
+     "read_p": 0
+    }
+   ],
+   "rights": "LibriVox recordings are in the public domain in the USA. archive.org rights: Public Domain Mark / CC0 on archive.org",
+   "rights_detail": {
+    "ia_item": "federalist_papers_librivox",
+    "license_url": "http://creativecommons.org/licenses/publicdomain/",
+    "statement": "Public Domain Mark / CC0 on archive.org"
+   },
+   "note": "",
+   "recordings": [
+    {
+     "id": 670,
+     "url": "https://librivox.org/the-federalist-papers-by-alexander-hamilton-john-jay-and-james-madison/",
+     "title": "Federalist Papers",
+     "rights": "http://creativecommons.org/licenses/publicdomain/"
+    }
+   ]
+  },
+  "seneca-letters": {
+   "librivox_id": 14722,
+   "title": "Moral Letters to Lucilius",
+   "author": "Seneca",
+   "translator": "Richard M. Gummere",
+   "url": "https://librivox.org/moral-letters-to-lucilius-epistulae-morales-ad-lucilium-by-lucius-annaeus-seneca/",
+   "readers": "John Van Stan",
+   "sections": [
+    {
+     "title": "Introduction",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_001_seneca_64kb.mp3",
+     "duration": "11:05",
+     "reader": "John Van Stan",
+     "note": "not part of the text in this library (e.g. an introduction)"
+    },
+    {
+     "title": "On Saving Time",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_002_seneca_64kb.mp3",
+     "duration": "3:45",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       0,
+       3
+      ]
+     },
+     "read": 1,
+     "read_p": 0
+    },
+    {
+     "title": "On Discursiveness in Reading",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_003_seneca_64kb.mp3",
+     "duration": "3:50",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       4,
+       7
+      ]
+     },
+     "read": 4,
+     "read_p": 0
+    },
+    {
+     "title": "On True and False Friendship",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_004_seneca_64kb.mp3",
+     "duration": "4:16",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       8,
+       11
+      ]
+     },
+     "read": 5,
+     "read_p": 0
+    },
+    {
+     "title": "On the Terrors of Death",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_005_seneca_64kb.mp3",
+     "duration": "6:55",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       12,
+       18
+      ]
+     },
+     "read": 7,
+     "read_p": 0
+    },
+    {
+     "title": "On the Philosopher's Mean",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_006_seneca_64kb.mp3",
+     "duration": "5:31",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       19,
+       23
+      ]
+     },
+     "read": 11,
+     "read_p": 0
+    },
+    {
+     "title": "On Sharing Knowledge",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_007_seneca_64kb.mp3",
+     "duration": "4:15",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       24,
+       27
+      ]
+     },
+     "read": 15,
+     "read_p": 0
+    },
+    {
+     "title": "On Crowds",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_008_seneca_64kb.mp3",
+     "duration": "7:25",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       28,
+       34
+      ]
+     },
+     "read": 19,
+     "read_p": 0
+    },
+    {
+     "title": "On the Philosopher's Seclusion",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_009_seneca_64kb.mp3",
+     "duration": "6:27",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       35,
+       41
+      ]
+     },
+     "read": 22,
+     "read_p": 0
+    },
+    {
+     "title": "On Philosophy and Friendship",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_010_seneca_64kb.mp3",
+     "duration": "14:26",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       42,
+       56
+      ]
+     },
+     "read": 29,
+     "read_p": 0
+    },
+    {
+     "title": "On Living to Onself",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_011_seneca_64kb.mp3",
+     "duration": "3:50",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       57,
+       60
+      ]
+     },
+     "read": 37,
+     "read_p": 0
+    },
+    {
+     "title": "On the Blush of Modesty",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_012_seneca_64kb.mp3",
+     "duration": "5:40",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       61,
+       66
+      ]
+     },
+     "read": 40,
+     "read_p": 0
+    },
+    {
+     "title": "On Old Age",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_013_seneca_64kb.mp3",
+     "duration": "7:50",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       67,
+       74
+      ]
+     },
+     "read": 43,
+     "read_p": 0
+    },
+    {
+     "title": "On Groundless Fears",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_014_seneca_64kb.mp3",
+     "duration": "12:05",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       75,
+       86
+      ]
+     },
+     "read": 46,
+     "read_p": 0
+    },
+    {
+     "title": "On the Reasons for Withdrawing from the World",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_015_seneca_64kb.mp3",
+     "duration": "12:15",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       87,
+       99
+      ]
+     },
+     "read": 54,
+     "read_p": 0
+    },
+    {
+     "title": "On Brawn and Brains",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_016_seneca_64kb.mp3",
+     "duration": "7:55",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       100,
+       106
+      ]
+     },
+     "read": 62,
+     "read_p": 0
+    },
+    {
+     "title": "On Philosophy, the Guide of Life",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_017_seneca_64kb.mp3",
+     "duration": "6:25",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       107,
+       112
+      ]
+     },
+     "read": 67,
+     "read_p": 0
+    },
+    {
+     "title": "On Philosophy and Riches",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_018_seneca_64kb.mp3",
+     "duration": "7:42",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       113,
+       119
+      ]
+     },
+     "read": 71,
+     "read_p": 0
+    },
+    {
+     "title": "On Festivals and Fasting",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_019_seneca_64kb.mp3",
+     "duration": "8:46",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       120,
+       130
+      ]
+     },
+     "read": 73,
+     "read_p": 0
+    },
+    {
+     "title": "On Worldliness and Retirement",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_020_seneca_64kb.mp3",
+     "duration": "8:25",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       131,
+       138
+      ]
+     },
+     "read": 82,
+     "read_p": 0
+    },
+    {
+     "title": "On Practising What You Preach",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_021_seneca_64kb.mp3",
+     "duration": "8:30",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       139,
+       147
+      ]
+     },
+     "read": 85,
+     "read_p": 0
+    },
+    {
+     "title": "On the Renown which My Writings Will Bring You",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_022_seneca_64kb.mp3",
+     "duration": "8:00",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       148,
+       157
+      ]
+     },
+     "read": 91,
+     "read_p": 0
+    },
+    {
+     "title": "On the Futility of Half-way Measures",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_023_seneca_64kb.mp3",
+     "duration": "10:40",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       158,
+       168
+      ]
+     },
+     "read": 96,
+     "read_p": 0
+    },
+    {
+     "title": "On the True Joy which Comes from Philosophy",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_024_seneca_64kb.mp3",
+     "duration": "7:15",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       169,
+       174
+      ]
+     },
+     "read": 100,
+     "read_p": 0
+    },
+    {
+     "title": "On Despising Death",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_025_seneca_64kb.mp3",
+     "duration": "17:10",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       175,
+       191
+      ]
+     },
+     "read": 103,
+     "read_p": 0
+    },
+    {
+     "title": "On Reformation",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_026_seneca_64kb.mp3",
+     "duration": "5:05",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       192,
+       196
+      ]
+     },
+     "read": 113,
+     "read_p": 0
+    },
+    {
+     "title": "On Old Age and Death",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_027_seneca_64kb.mp3",
+     "duration": "6:30",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       197,
+       203
+      ]
+     },
+     "read": 116,
+     "read_p": 0
+    },
+    {
+     "title": "On the Good which Abides",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_028_seneca_64kb.mp3",
+     "duration": "6:05",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       204,
+       209
+      ]
+     },
+     "read": 119,
+     "read_p": 0
+    },
+    {
+     "title": "On Travel as a Cure for Discontent",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_029_seneca_64kb.mp3",
+     "duration": "6:00",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       210,
+       216
+      ]
+     },
+     "read": 122,
+     "read_p": 0
+    },
+    {
+     "title": "On the Critical Condition of Marcellinus",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_030_seneca_64kb.mp3",
+     "duration": "8:00",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       217,
+       224
+      ]
+     },
+     "read": 125,
+     "read_p": 0
+    },
+    {
+     "title": "On Conquering the Conqueror",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_031_seneca_64kb.mp3",
+     "duration": "11:00",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       225,
+       237
+      ]
+     },
+     "read": 129,
+     "read_p": 0
+    },
+    {
+     "title": "On Siren Songs",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_032_seneca_64kb.mp3",
+     "duration": "7:50",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       238,
+       244
+      ]
+     },
+     "read": 138,
+     "read_p": 0
+    },
+    {
+     "title": "On Progress",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_033_seneca_64kb.mp3",
+     "duration": "3:40",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       245,
+       248
+      ]
+     },
+     "read": 143,
+     "read_p": 0
+    },
+    {
+     "title": "On the Futility of Learning Maxims",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_034_seneca_64kb.mp3",
+     "duration": "7:45",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       249,
+       255
+      ]
+     },
+     "read": 145,
+     "read_p": 0
+    },
+    {
+     "title": "On a Promising Pupil",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_035_seneca_64kb.mp3",
+     "duration": "2:25",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       256,
+       258
+      ]
+     },
+     "read": 150,
+     "read_p": 0
+    },
+    {
+     "title": "On the Friendship of Kindred Minds",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_036_seneca_64kb.mp3",
+     "duration": "3:22",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       259,
+       261
+      ]
+     },
+     "read": 153,
+     "read_p": 0
+    },
+    {
+     "title": "On the Value of Retirement",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_037_seneca_64kb.mp3",
+     "duration": "8:05",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       262,
+       269
+      ]
+     },
+     "read": 155,
+     "read_p": 0
+    },
+    {
+     "title": "On Allegiance to Virtue",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_038_seneca_64kb.mp3",
+     "duration": "3:25",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       270,
+       272
+      ]
+     },
+     "read": 160,
+     "read_p": 0
+    },
+    {
+     "title": "On Quiet Conversation",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_039_seneca_64kb.mp3",
+     "duration": "2:15",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       273,
+       274
+      ]
+     },
+     "read": 162,
+     "read_p": 0
+    },
+    {
+     "title": "On Noble Aspirations",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_040_seneca_64kb.mp3",
+     "duration": "4:40",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       275,
+       279
+      ]
+     },
+     "read": 164,
+     "read_p": 0
+    },
+    {
+     "title": "On the Proper Style for a Philosopher's Discourse",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_041_seneca_64kb.mp3",
+     "duration": "9:40",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       280,
+       287
+      ]
+     },
+     "read": 165,
+     "read_p": 0
+    },
+    {
+     "title": "On the God within Us",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_042_seneca_64kb.mp3",
+     "duration": "6:35",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       288,
+       294
+      ]
+     },
+     "read": 173,
+     "read_p": 0
+    },
+    {
+     "title": "On Values",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_043_seneca_64kb.mp3",
+     "duration": "6:45",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       295,
+       301
+      ]
+     },
+     "read": 177,
+     "read_p": 0
+    },
+    {
+     "title": "On the Relativity of Fame",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_044_seneca_64kb.mp3",
+     "duration": "3:00",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       302,
+       303
+      ]
+     },
+     "read": 183,
+     "read_p": 0
+    },
+    {
+     "title": "Of Philosophy and Pedigrees",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_045_seneca_64kb.mp3",
+     "duration": "5:10",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       304,
+       307
+      ]
+     },
+     "read": 185,
+     "read_p": 0
+    },
+    {
+     "title": "On Sophistical Argumentation",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_046_seneca_64kb.mp3",
+     "duration": "9:20",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       308,
+       316
+      ]
+     },
+     "read": 187,
+     "read_p": 0
+    },
+    {
+     "title": "On a New Book by Lucilius",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_047_seneca_64kb.mp3",
+     "duration": "2:45",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       317,
+       319
+      ]
+     },
+     "read": 193,
+     "read_p": 0
+    },
+    {
+     "title": "On Master and Slave",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_048_seneca_64kb.mp3",
+     "duration": "13:40",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       320,
+       333
+      ]
+     },
+     "read": 196,
+     "read_p": 0
+    },
+    {
+     "title": "On Quibbling as Unworthy of the Philosopher",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_049_seneca_64kb.mp3",
+     "duration": "9:05",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       334,
+       342
+      ]
+     },
+     "read": 205,
+     "read_p": 0
+    },
+    {
+     "title": "On the Shortness of Life",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_050_seneca_64kb.mp3",
+     "duration": "9:15",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       343,
+       352
+      ]
+     },
+     "read": 209,
+     "read_p": 0
+    },
+    {
+     "title": "On Our Blindness and Its Cure",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_051_seneca_64kb.mp3",
+     "duration": "6:05",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       353,
+       358
+      ]
+     },
+     "read": 211,
+     "read_p": 0
+    },
+    {
+     "title": "On Baiae and Morals",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_052_seneca_64kb.mp3",
+     "duration": "8:50",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       359,
+       367
+      ]
+     },
+     "read": 215,
+     "read_p": 0
+    },
+    {
+     "title": "On Choosing Our Teachers",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_053_seneca_64kb.mp3",
+     "duration": "9:35",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       368,
+       376
+      ]
+     },
+     "read": 220,
+     "read_p": 0
+    },
+    {
+     "title": "On the Faults of the Spirit",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_054_seneca_64kb.mp3",
+     "duration": "8:35",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       377,
+       384
+      ]
+     },
+     "read": 227,
+     "read_p": 0
+    },
+    {
+     "title": "On Asthma and Death",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_055_seneca_64kb.mp3",
+     "duration": "5:05",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       385,
+       387
+      ]
+     },
+     "read": 231,
+     "read_p": 0
+    },
+    {
+     "title": "On Vatia's Villa",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_056_seneca_64kb.mp3",
+     "duration": "8:05",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       388,
+       396
+      ]
+     },
+     "read": 234,
+     "read_p": 0
+    },
+    {
+     "title": "On Quiet and Study",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_057_seneca_64kb.mp3",
+     "duration": "10:05",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       397,
+       405
+      ]
+     },
+     "read": 238,
+     "read_p": 0
+    },
+    {
+     "title": "On the Trials of Travel",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_058_seneca_64kb.mp3",
+     "duration": "5:40",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       406,
+       410
+      ]
+     },
+     "read": 244,
+     "read_p": 0
+    },
+    {
+     "title": "On Being",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_059_seneca_64kb.mp3",
+     "duration": "24:50",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       411,
+       436
+      ]
+     },
+     "read": 247,
+     "read_p": 0
+    },
+    {
+     "title": "On Pleasure and Joy",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_060_seneca_64kb.mp3",
+     "duration": "13:20",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       437,
+       449
+      ]
+     },
+     "read": 261,
+     "read_p": 0
+    },
+    {
+     "title": "On Harmful Prayers",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_061_seneca_64kb.mp3",
+     "duration": "3:00",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       450,
+       452
+      ]
+     },
+     "read": 270,
+     "read_p": 0
+    },
+    {
+     "title": "On Meeting Death Cheerfully",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_062_seneca_64kb.mp3",
+     "duration": "2:50",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       453,
+       454
+      ]
+     },
+     "read": 272,
+     "read_p": 0
+    },
+    {
+     "title": "On Good Company",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_063_seneca_64kb.mp3",
+     "duration": "2:20",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       455,
+       456
+      ]
+     },
+     "read": 273,
+     "read_p": 0
+    },
+    {
+     "title": "On Grief for Lost Friends",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_064_seneca_64kb.mp3",
+     "duration": "9:50",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       457,
+       467
+      ]
+     },
+     "read": 274,
+     "read_p": 0
+    },
+    {
+     "title": "On the Philosopher's Task",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_065_seneca_64kb.mp3",
+     "duration": "6:00",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       468,
+       473
+      ]
+     },
+     "read": 280,
+     "read_p": 0
+    },
+    {
+     "title": "On the First Cause",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_066_seneca_64kb.mp3",
+     "duration": "16:00",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       474,
+       489
+      ]
+     },
+     "read": 283,
+     "read_p": 0
+    },
+    {
+     "title": "On Various Aspects of Virtue",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_067_seneca_64kb.mp3",
+     "duration": "35:10",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       490,
+       523
+      ]
+     },
+     "read": 290,
+     "read_p": 0
+    },
+    {
+     "title": "On Ill-health and Endurance of Suffering",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_068_seneca_64kb.mp3",
+     "duration": "10:10",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       524,
+       531
+      ]
+     },
+     "read": 303,
+     "read_p": 0
+    },
+    {
+     "title": "On Wisdom and Retirement",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_069_seneca_64kb.mp3",
+     "duration": "8:41",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       532,
+       539
+      ]
+     },
+     "read": 310,
+     "read_p": 0
+    },
+    {
+     "title": "On Rest and Restlessness",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_070_seneca_64kb.mp3",
+     "duration": "3:35",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       540,
+       542
+      ]
+     },
+     "read": 316,
+     "read_p": 0
+    },
+    {
+     "title": "On the Proper Time to Slip the Cable",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_071_seneca_64kb.mp3",
+     "duration": "16:55",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       543,
+       561
+      ]
+     },
+     "read": 317,
+     "read_p": 0
+    },
+    {
+     "title": "On the Supreme Good",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_072_seneca_64kb.mp3",
+     "duration": "23:55",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       562,
+       588
+      ]
+     },
+     "read": 325,
+     "read_p": 0
+    },
+    {
+     "title": "On Business as the Enemy of Philosophy",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_073_seneca_64kb.mp3",
+     "duration": "8:25",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       589,
+       597
+      ]
+     },
+     "read": 333,
+     "read_p": 0
+    },
+    {
+     "title": "On Philosophers and Kings",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_074_seneca_64kb.mp3",
+     "duration": "9:40",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       598,
+       608
+      ]
+     },
+     "read": 337,
+     "read_p": 0
+    },
+    {
+     "title": "On Virtue as a Refuge from Worldly Distractions",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_075_seneca_64kb.mp3",
+     "duration": "24:40",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       609,
+       632
+      ]
+     },
+     "read": 342,
+     "read_p": 0
+    },
+    {
+     "title": "On the Diseases of the Soul",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_076_seneca_64kb.mp3",
+     "duration": "10:50",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       633,
+       642
+      ]
+     },
+     "read": 352,
+     "read_p": 0
+    },
+    {
+     "title": "On Learning Wisdom in Old Age",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_077_seneca_64kb.mp3",
+     "duration": "21:44",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       643,
+       663
+      ]
+     },
+     "read": 358,
+     "read_p": 0
+    },
+    {
+     "title": "On Taking One's Own Life",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_078_seneca_64kb.mp3",
+     "duration": "12:40",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       664,
+       674
+      ]
+     },
+     "read": 370,
+     "read_p": 0
+    },
+    {
+     "title": "On the Healing Power of the Mind",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_079_seneca_64kb.mp3",
+     "duration": "19:00",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       675,
+       695
+      ]
+     },
+     "read": 377,
+     "read_p": 0
+    },
+    {
+     "title": "On the Rewards of Scientific Discovery",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_080_seneca_64kb.mp3",
+     "duration": "12:00",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       696,
+       708
+      ]
+     },
+     "read": 386,
+     "read_p": 0
+    },
+    {
+     "title": "On Worldly Deceptions",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_081_seneca_64kb.mp3",
+     "duration": "7:20",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       709,
+       716
+      ]
+     },
+     "read": 392,
+     "read_p": 0
+    },
+    {
+     "title": "On Benefits",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_082_seneca_64kb.mp3",
+     "duration": "20:50",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       717,
+       740
+      ]
+     },
+     "read": 395,
+     "read_p": 0
+    },
+    {
+     "title": "On the Natural Fear of Death",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_083_seneca_64kb.mp3",
+     "duration": "18:50",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       741,
+       759
+      ]
+     },
+     "read": 401,
+     "read_p": 0
+    },
+    {
+     "title": "On Drunkenness",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_084_seneca_64kb.mp3",
+     "duration": "17:50",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       760,
+       778
+      ]
+     },
+     "read": 409,
+     "read_p": 0
+    },
+    {
+     "title": "On Gathering Ideas",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_085_seneca_64kb.mp3",
+     "duration": "8:55",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       779,
+       786
+      ]
+     },
+     "read": 419,
+     "read_p": 0
+    },
+    {
+     "title": "On Some Vain Syllogisms",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_086_seneca_64kb.mp3",
+     "duration": "27:30",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       787,
+       814
+      ]
+     },
+     "read": 424,
+     "read_p": 0
+    },
+    {
+     "title": "On Scipio's Villa",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_087_seneca_64kb.mp3",
+     "duration": "12:25",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       815,
+       828
+      ]
+     },
+     "read": 435,
+     "read_p": 0
+    },
+    {
+     "title": "Some Arguments in Favour of the Simple Life",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_088_seneca_64kb.mp3",
+     "duration": "26:05",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       829,
+       855
+      ]
+     },
+     "read": 444,
+     "read_p": 0
+    },
+    {
+     "title": "On Liberal and Vocational Studies",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_089_seneca_64kb.mp3",
+     "duration": "29:50",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       856,
+       883
+      ]
+     },
+     "read": 460,
+     "read_p": 0
+    },
+    {
+     "title": "On the Parts of Philosophy",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_090_seneca_64kb.mp3",
+     "duration": "15:45",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       884,
+       900
+      ]
+     },
+     "read": 475,
+     "read_p": 0
+    },
+    {
+     "title": "On the Part Played by Philosophy in the Progress of Man",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_091_seneca_64kb.mp3",
+     "duration": "36:05",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       901,
+       937
+      ]
+     },
+     "read": 486,
+     "read_p": 0
+    },
+    {
+     "title": "On the Lesson to be Drawn from the Burning of Lyons",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_092_seneca_64kb.mp3",
+     "duration": "16:30",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       938,
+       956
+      ]
+     },
+     "read": 505,
+     "read_p": 0
+    },
+    {
+     "title": "On the Happy Life",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_093_seneca_64kb.mp3",
+     "duration": "25:55",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       957,
+       982
+      ]
+     },
+     "read": 512,
+     "read_p": 0
+    },
+    {
+     "title": "On the Quality, as Contrasted with the Length, of Life",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_094_seneca_64kb.mp3",
+     "duration": "9:10",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       983,
+       992
+      ]
+     },
+     "read": 522,
+     "read_p": 0
+    },
+    {
+     "title": "On the Value of Advice",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_095_seneca_64kb.mp3",
+     "duration": "48:10",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       993,
+       1040
+      ]
+     },
+     "read": 528,
+     "read_p": 0
+    },
+    {
+     "title": "On the Usefulness of Basic Principles",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_096_seneca_64kb.mp3",
+     "duration": "45:20",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1041,
+       1087
+      ]
+     },
+     "read": 549,
+     "read_p": 0
+    },
+    {
+     "title": "On Facing Hardships",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_097_seneca_64kb.mp3",
+     "duration": "3:40",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1088,
+       1089
+      ]
+     },
+     "read": 569,
+     "read_p": 0
+    },
+    {
+     "title": "On the Degeneracy of the Age",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_098_seneca_64kb.mp3",
+     "duration": "10:20",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1090,
+       1100
+      ]
+     },
+     "read": 571,
+     "read_p": 0
+    },
+    {
+     "title": "On the Fickleness of Fortune",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_099_seneca_64kb.mp3",
+     "duration": "11:50",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1101,
+       1110
+      ]
+     },
+     "read": 576,
+     "read_p": 0
+    },
+    {
+     "title": "On Consolation of the Bereaved",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_100_seneca_64kb.mp3",
+     "duration": "21:25",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1111,
+       1132
+      ]
+     },
+     "read": 582,
+     "read_p": 0
+    },
+    {
+     "title": "On the Writings of Fabianus",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_101_seneca_64kb.mp3",
+     "duration": "9:05",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1133,
+       1143
+      ]
+     },
+     "read": 589,
+     "read_p": 0
+    },
+    {
+     "title": "On the Futility of Planning Ahead",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_102_seneca_64kb.mp3",
+     "duration": "10:30",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1144,
+       1155
+      ]
+     },
+     "read": 595,
+     "read_p": 0
+    },
+    {
+     "title": "On the Intimations of Our Immortality",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_103_seneca_64kb.mp3",
+     "duration": "20:20",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1156,
+       1175
+      ]
+     },
+     "read": 602,
+     "read_p": 0
+    },
+    {
+     "title": "On the Dangers of Association with Our Fellow-Men",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_104_seneca_64kb.mp3",
+     "duration": "3:33",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1176,
+       1177
+      ]
+     },
+     "read": 612,
+     "read_p": 0
+    },
+    {
+     "title": "On Care of Health and Peace of Mind",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_105_seneca_64kb.mp3",
+     "duration": "23:40",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1178,
+       1201
+      ]
+     },
+     "read": 614,
+     "read_p": 0
+    },
+    {
+     "title": "On Facing the World with Confidence",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_106_seneca_64kb.mp3",
+     "duration": "5:30",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1202,
+       1205
+      ]
+     },
+     "read": 625,
+     "read_p": 0
+    },
+    {
+     "title": "On the Corporeality of Virtue",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_107_seneca_64kb.mp3",
+     "duration": "6:00",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1206,
+       1210
+      ]
+     },
+     "read": 628,
+     "read_p": 0
+    },
+    {
+     "title": "On Obedience to the Universal Will",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_108_seneca_64kb.mp3",
+     "duration": "7:45",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1211,
+       1218
+      ]
+     },
+     "read": 630,
+     "read_p": 0
+    },
+    {
+     "title": "On the Approaches to Philosophy",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_109_seneca_64kb.mp3",
+     "duration": "25:15",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1219,
+       1242
+      ]
+     },
+     "read": 637,
+     "read_p": 0
+    },
+    {
+     "title": "On the Fellowship of Wise Men",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_110_seneca_64kb.mp3",
+     "duration": "10:40",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1243,
+       1252
+      ]
+     },
+     "read": 650,
+     "read_p": 0
+    },
+    {
+     "title": "On True and False Riches",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_111_seneca_64kb.mp3",
+     "duration": "14:25",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1253,
+       1265
+      ]
+     },
+     "read": 655,
+     "read_p": 0
+    },
+    {
+     "title": "On the Vanity of Mental Gymnastics",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_112_seneca_64kb.mp3",
+     "duration": "3:15",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1266,
+       1268
+      ]
+     },
+     "read": 659,
+     "read_p": 0
+    },
+    {
+     "title": "On Reforming Hardened Sinners",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_113_seneca_64kb.mp3",
+     "duration": "2:22",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1269,
+       1270
+      ]
+     },
+     "read": 661,
+     "read_p": 0
+    },
+    {
+     "title": "On the Vitality of the Soul and Its Attributes",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_114_seneca_64kb.mp3",
+     "duration": "19:20",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1271,
+       1289
+      ]
+     },
+     "read": 663,
+     "read_p": 0
+    },
+    {
+     "title": "On Style as a Mirror of Character",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_115_seneca_64kb.mp3",
+     "duration": "19:50",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1290,
+       1307
+      ]
+     },
+     "read": 672,
+     "read_p": 0
+    },
+    {
+     "title": "On the Superficial Blessings",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_116_seneca_64kb.mp3",
+     "duration": "13:40",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1308,
+       1320
+      ]
+     },
+     "read": 681,
+     "read_p": 0
+    },
+    {
+     "title": "On Self-Control",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_117_seneca_64kb.mp3",
+     "duration": "6:20",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1321,
+       1326
+      ]
+     },
+     "read": 690,
+     "read_p": 0
+    },
+    {
+     "title": "On Real Ethics as Superior to Syllogistic Subtleties",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_118_seneca_64kb.mp3",
+     "duration": "24:55",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1327,
+       1351
+      ]
+     },
+     "read": 693,
+     "read_p": 0
+    },
+    {
+     "title": "On the Vanity of Place-Seeking",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_119_seneca_64kb.mp3",
+     "duration": "11:09",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1352,
+       1362
+      ]
+     },
+     "read": 705,
+     "read_p": 0
+    },
+    {
+     "title": "On Nature as Our Best Provider",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_120_seneca_64kb.mp3",
+     "duration": "10:15",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1363,
+       1372
+      ]
+     },
+     "read": 711,
+     "read_p": 0
+    },
+    {
+     "title": "More About Virtue",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_121_seneca_64kb.mp3",
+     "duration": "16:40",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1373,
+       1389
+      ]
+     },
+     "read": 717,
+     "read_p": 0
+    },
+    {
+     "title": "On Instinct in Animals",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_122_seneca_64kb.mp3",
+     "duration": "15:20",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1390,
+       1403
+      ]
+     },
+     "read": 724,
+     "read_p": 0
+    },
+    {
+     "title": "On Darkness as a Veil for Wickedness",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_123_seneca_64kb.mp3",
+     "duration": "12:45",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1404,
+       1416
+      ]
+     },
+     "read": 732,
+     "read_p": 0
+    },
+    {
+     "title": "On the Conflict between Pleasure and Virtue",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_124_seneca_64kb.mp3",
+     "duration": "11:55",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1417,
+       1429
+      ]
+     },
+     "read": 738,
+     "read_p": 0
+    },
+    {
+     "title": "On the True Good as Attained by Reason",
+     "url": "https://www.archive.org/download/lucilius_epistulae_2003_librivox/lucilius_125_seneca_64kb.mp3",
+     "duration": "16:30",
+     "reader": "John Van Stan",
+     "match": {
+      "cards": [
+       1430,
+       1443
+      ]
+     },
+     "read": 745,
+     "read_p": 0
+    }
+   ],
+   "rights": "LibriVox recordings are in the public domain in the USA. archive.org rights: Public Domain Mark / CC0 on archive.org",
+   "rights_detail": {
+    "ia_item": "lucilius_epistulae_2003_librivox",
+    "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "statement": "Public Domain Mark / CC0 on archive.org"
+   },
+   "note": "",
+   "recordings": [
+    {
+     "id": 14722,
+     "url": "https://librivox.org/moral-letters-to-lucilius-epistulae-morales-ad-lucilium-by-lucius-annaeus-seneca/",
+     "title": "Moral letters to Lucilius (Epistulae morales ad Lucilium)",
+     "rights": "http://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
+  },
+  "seneca-dialogues": {
+   "librivox_id": 18903,
+   "title": "Minor Dialogues (incl. On the Shortness of Life, On Anger, On the Happy Life)",
+   "author": "Seneca",
+   "translator": "Aubrey Stewart",
+   "url": "https://librivox.org/on-the-shortness-of-life-by-lucius-annaeus-seneca/",
+   "readers": "Naduplants",
+   "sections": [
+    {
+     "title": "I",
+     "url": "https://www.archive.org/download/shortness_of_life_2305_librivox/shortness_01_seneca_64kb.mp3",
+     "duration": "3:20",
+     "reader": "Naduplants",
+     "match": {
+      "cards": [
+       645,
+       646
+      ]
+     },
+     "read": 205,
+     "read_p": 0
+    },
+    {
+     "title": "II",
+     "url": "https://www.archive.org/download/shortness_of_life_2305_librivox/shortness_02_seneca_64kb.mp3",
+     "duration": "5:59",
+     "reader": "Naduplants",
+     "match": {
+      "cards": [
+       647,
+       651
+      ]
+     },
+     "read": 206,
+     "read_p": 0
+    },
+    {
+     "title": "III",
+     "url": "https://www.archive.org/download/shortness_of_life_2305_librivox/shortness_03_seneca_64kb.mp3",
+     "duration": "5:26",
+     "reader": "Naduplants",
+     "match": {
+      "cards": [
+       652,
+       655
+      ]
+     },
+     "read": 207,
+     "read_p": 0
+    },
+    {
+     "title": "IV",
+     "url": "https://www.archive.org/download/shortness_of_life_2305_librivox/shortness_04_seneca_64kb.mp3",
+     "duration": "5:10",
+     "reader": "Naduplants",
+     "match": {
+      "cards": [
+       656,
+       658
+      ]
+     },
+     "read": 208,
+     "read_p": 0
+    },
+    {
+     "title": "V",
+     "url": "https://www.archive.org/download/shortness_of_life_2305_librivox/shortness_05_seneca_64kb.mp3",
+     "duration": "2:12",
+     "reader": "Naduplants",
+     "match": {
+      "cards": [
+       659,
+       659
+      ]
+     },
+     "read": 209,
+     "read_p": 0
+    },
+    {
+     "title": "VI",
+     "url": "https://www.archive.org/download/shortness_of_life_2305_librivox/shortness_06_seneca_64kb.mp3",
+     "duration": "3:34",
+     "reader": "Naduplants",
+     "match": {
+      "cards": [
+       660,
+       662
+      ]
+     },
+     "read": 210,
+     "read_p": 0
+    },
+    {
+     "title": "VII",
+     "url": "https://www.archive.org/download/shortness_of_life_2305_librivox/shortness_07_seneca_64kb.mp3",
+     "duration": "8:20",
+     "reader": "Naduplants",
+     "match": {
+      "cards": [
+       663,
+       668
+      ]
+     },
+     "read": 211,
+     "read_p": 0
+    },
+    {
+     "title": "VIII",
+     "url": "https://www.archive.org/download/shortness_of_life_2305_librivox/shortness_08_seneca_64kb.mp3",
+     "duration": "4:20",
+     "reader": "Naduplants",
+     "match": {
+      "cards": [
+       669,
+       671
+      ]
+     },
+     "read": 212,
+     "read_p": 0
+    },
+    {
+     "title": "IX",
+     "url": "https://www.archive.org/download/shortness_of_life_2305_librivox/shortness_09_seneca_64kb.mp3",
+     "duration": "4:09",
+     "reader": "Naduplants",
+     "match": {
+      "cards": [
+       672,
+       674
+      ]
+     },
+     "read": 213,
+     "read_p": 0
+    },
+    {
+     "title": "X",
+     "url": "https://www.archive.org/download/shortness_of_life_2305_librivox/shortness_10_seneca_64kb.mp3",
+     "duration": "5:29",
+     "reader": "Naduplants",
+     "match": {
+      "cards": [
+       675,
+       678
+      ]
+     },
+     "read": 214,
+     "read_p": 0
+    },
+    {
+     "title": "XI",
+     "url": "https://www.archive.org/download/shortness_of_life_2305_librivox/shortness_11_seneca_64kb.mp3",
+     "duration": "2:31",
+     "reader": "Naduplants",
+     "match": {
+      "cards": [
+       679,
+       680
+      ]
+     },
+     "read": 215,
+     "read_p": 0
+    },
+    {
+     "title": "XII",
+     "url": "https://www.archive.org/download/shortness_of_life_2305_librivox/shortness_12_seneca_64kb.mp3",
+     "duration": "7:49",
+     "reader": "Naduplants",
+     "match": {
+      "cards": [
+       681,
+       686
+      ]
+     },
+     "read": 216,
+     "read_p": 0
+    },
+    {
+     "title": "XIII",
+     "url": "https://www.archive.org/download/shortness_of_life_2305_librivox/shortness_13_seneca_64kb.mp3",
+     "duration": "7:39",
+     "reader": "Naduplants",
+     "match": {
+      "cards": [
+       687,
+       692
+      ]
+     },
+     "read": 217,
+     "read_p": 0
+    },
+    {
+     "title": "XIV",
+     "url": "https://www.archive.org/download/shortness_of_life_2305_librivox/shortness_14_seneca_64kb.mp3",
+     "duration": "4:52",
+     "reader": "Naduplants",
+     "match": {
+      "cards": [
+       693,
+       696
+      ]
+     },
+     "read": 218,
+     "read_p": 0
+    },
+    {
+     "title": "XV",
+     "url": "https://www.archive.org/download/shortness_of_life_2305_librivox/shortness_15_seneca_64kb.mp3",
+     "duration": "4:10",
+     "reader": "Naduplants",
+     "match": {
+      "cards": [
+       697,
+       699
+      ]
+     },
+     "read": 219,
+     "read_p": 0
+    },
+    {
+     "title": "XVI",
+     "url": "https://www.archive.org/download/shortness_of_life_2305_librivox/shortness_16_seneca_64kb.mp3",
+     "duration": "3:42",
+     "reader": "Naduplants",
+     "match": {
+      "cards": [
+       700,
+       702
+      ]
+     },
+     "read": 220,
+     "read_p": 0
+    },
+    {
+     "title": "XVII",
+     "url": "https://www.archive.org/download/shortness_of_life_2305_librivox/shortness_17_seneca_64kb.mp3",
+     "duration": "5:49",
+     "reader": "Naduplants",
+     "match": {
+      "cards": [
+       703,
+       706
+      ]
+     },
+     "read": 221,
+     "read_p": 0
+    },
+    {
+     "title": "XVIII",
+     "url": "https://www.archive.org/download/shortness_of_life_2305_librivox/shortness_18_seneca_64kb.mp3",
+     "duration": "5:06",
+     "reader": "Naduplants",
+     "match": {
+      "cards": [
+       707,
+       710
+      ]
+     },
+     "read": 222,
+     "read_p": 0
+    },
+    {
+     "title": "XIX",
+     "url": "https://www.archive.org/download/shortness_of_life_2305_librivox/shortness_19_seneca_64kb.mp3",
+     "duration": "3:09",
+     "reader": "Naduplants",
+     "match": {
+      "cards": [
+       711,
+       712
+      ]
+     },
+     "read": 223,
+     "read_p": 0
+    },
+    {
+     "title": "XX",
+     "url": "https://www.archive.org/download/shortness_of_life_2305_librivox/shortness_20_seneca_64kb.mp3",
+     "duration": "5:09",
+     "reader": "Naduplants",
+     "match": {
+      "cards": [
+       713,
+       717
+      ]
+     },
+     "read": 224,
+     "read_p": 0
+    }
+   ],
+   "rights": "LibriVox recordings are in the public domain in the USA. archive.org rights: No license field on the archive.org item; it is in the official LibriVox collection, and LibriVox dedicates all its recordings to the public domain (librivox.org/pages/public-domain).",
+   "rights_detail": {
+    "ia_item": "shortness_of_life_2305_librivox",
+    "license_url": "",
+    "statement": "No license field on the archive.org item; it is in the official LibriVox collection, and LibriVox dedicates all its recordings to the public domain (librivox.org/pages/public-domain)."
+   },
+   "note": "This recording covers On the Shortness of Life only.",
+   "recordings": [
+    {
+     "id": 18903,
+     "url": "https://librivox.org/on-the-shortness-of-life-by-lucius-annaeus-seneca/",
+     "title": "On the Shortness of Life",
+     "rights": "No license field on the archive.org item; it is in the official LibriVox collection, and LibriVox dedicates all its recordings to the public domain (librivox.org/pages/public-domain)."
+    }
+   ]
+  },
+  "epictetus-discourses": {
+   "librivox_id": 16717,
+   "title": "The Discourses of Epictetus",
+   "author": "Epictetus",
+   "translator": "George Long",
+   "url": "https://librivox.org/discourses-of-epictetus-by-epictetus/",
+   "readers": "Christine Rottger",
+   "sections": [
+    {
+     "title": "Introduction and Preface",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_00_epictetus_64kb.mp3",
+     "duration": "14:49",
+     "reader": "Christine Rottger",
+     "note": "not part of the text in this library (e.g. an introduction)"
+    },
+    {
+     "title": "Book I      I. Of the Things Which Are in Our Power, and Not in Our Power",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_01_epictetus_64kb.mp3",
+     "duration": "8:50",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       0,
+       8
+      ]
+     },
+     "read": 0,
+     "read_p": 0
+    },
+    {
+     "title": "II. How a Man on Every Occasion Can Maintain His Proper Character",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_02_epictetus_64kb.mp3",
+     "duration": "9:20",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       9,
+       17
+      ]
+     },
+     "read": 1,
+     "read_p": 0
+    },
+    {
+     "title": "III. How a Man Should Proceed from the Principles of God Being the Father of All Men to the Rest",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_03_epictetus_64kb.mp3",
+     "duration": "2:47",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       18,
+       19
+      ]
+     },
+     "read": 2,
+     "read_p": 0
+    },
+    {
+     "title": "IV. Of Progress or Improvement",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_04_epictetus_64kb.mp3",
+     "duration": "9:10",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       20,
+       27
+      ]
+     },
+     "read": 3,
+     "read_p": 0
+    },
+    {
+     "title": "V. Against the Academics",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_05_epictetus_64kb.mp3",
+     "duration": "3:01",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       28,
+       29
+      ]
+     },
+     "read": 4,
+     "read_p": 0
+    },
+    {
+     "title": "VI. Of Providence",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_06_epictetus_64kb.mp3",
+     "duration": "11:00",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       30,
+       39
+      ]
+     },
+     "read": 5,
+     "read_p": 0
+    },
+    {
+     "title": "VII. Of the Use of Sophistical Arguments and Hypothetical and the Like",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_07_epictetus_64kb.mp3",
+     "duration": "9:07",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       40,
+       47
+      ]
+     },
+     "read": 6,
+     "read_p": 0
+    },
+    {
+     "title": "VIII. That the Faculties Are Not Safe to the Uninstructed",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_08_epictetus_64kb.mp3",
+     "duration": "4:19",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       48,
+       50
+      ]
+     },
+     "read": 7,
+     "read_p": 0
+    },
+    {
+     "title": "IX. How from the Fact That We Are Akin to God a Man May Proceed to the Consequences",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_09_epictetus_64kb.mp3",
+     "duration": "9:59",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       51,
+       59
+      ]
+     },
+     "read": 8,
+     "read_p": 0
+    },
+    {
+     "title": "X. Against Those Who Eagerly Seek Preferment at Rome",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_10_epictetus_64kb.mp3",
+     "duration": "4:09",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       60,
+       63
+      ]
+     },
+     "read": 9,
+     "read_p": 0
+    },
+    {
+     "title": "XI. Of Natural Affection",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_11_epictetus_64kb.mp3",
+     "duration": "10:58",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       64,
+       74
+      ]
+     },
+     "read": 10,
+     "read_p": 0
+    },
+    {
+     "title": "XII. Of Contentment",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_12_epictetus_64kb.mp3",
+     "duration": "9:26",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       75,
+       84
+      ]
+     },
+     "read": 11,
+     "read_p": 0
+    },
+    {
+     "title": "XIII. How Everything May Be Done Acceptably to the Gods",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_13_epictetus_64kb.mp3",
+     "duration": "2:09",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       85,
+       86
+      ]
+     },
+     "read": 12,
+     "read_p": 0
+    },
+    {
+     "title": "XIV. That the Deity Oversees All Things",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_14_epictetus_64kb.mp3",
+     "duration": "5:15",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       87,
+       91
+      ]
+     },
+     "read": 13,
+     "read_p": 0
+    },
+    {
+     "title": "XV. What Philosophy Promises",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_15_epictetus_64kb.mp3",
+     "duration": "2:38",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       92,
+       93
+      ]
+     },
+     "read": 14,
+     "read_p": 0
+    },
+    {
+     "title": "XVI. Of Providence",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_16_epictetus_64kb.mp3",
+     "duration": "5:17",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       94,
+       98
+      ]
+     },
+     "read": 15,
+     "read_p": 0
+    },
+    {
+     "title": "XVII. That the Logical Art is Necessary",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_17_epictetus_64kb.mp3",
+     "duration": "7:30",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       99,
+       105
+      ]
+     },
+     "read": 16,
+     "read_p": 0
+    },
+    {
+     "title": "XVIII. That We Ought Not to Be Angry with the Errors (Faults) of Others",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_18_epictetus_64kb.mp3",
+     "duration": "7:19",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       106,
+       112
+      ]
+     },
+     "read": 17,
+     "read_p": 0
+    },
+    {
+     "title": "XIX. How We Should Behave to Tyrants",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_19_epictetus_64kb.mp3",
+     "duration": "7:54",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       113,
+       120
+      ]
+     },
+     "read": 18,
+     "read_p": 0
+    },
+    {
+     "title": "XX. About Reason, How I Contemplates Itself",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_20_epictetus_64kb.mp3",
+     "duration": "5:06",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       121,
+       124
+      ]
+     },
+     "read": 19,
+     "read_p": 0
+    },
+    {
+     "title": "XXI. Against Those Who Wish to Be Admired",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_21_epictetus_64kb.mp3",
+     "duration": "1:20",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       125,
+       125
+      ]
+     },
+     "read": 20,
+     "read_p": 0
+    },
+    {
+     "title": "XXII. On Precognition",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_22_epictetus_64kb.mp3",
+     "duration": "5:52",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       126,
+       131
+      ]
+     },
+     "read": 21,
+     "read_p": 0
+    },
+    {
+     "title": "XXIII. Against Epicurus",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_23_epictetus_64kb.mp3",
+     "duration": "2:30",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       132,
+       133
+      ]
+     },
+     "read": 22,
+     "read_p": 0
+    },
+    {
+     "title": "XXIV. How We Should Struggle with Circumstances",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_24_epictetus_64kb.mp3",
+     "duration": "5:13",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       134,
+       138
+      ]
+     },
+     "read": 23,
+     "read_p": 0
+    },
+    {
+     "title": "XXV. On the Same",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_25_epictetus_64kb.mp3",
+     "duration": "8:13",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       139,
+       146
+      ]
+     },
+     "read": 24,
+     "read_p": 0
+    },
+    {
+     "title": "XXVI. What is the Law of Life",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_26_epictetus_64kb.mp3",
+     "duration": "5:24",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       147,
+       151
+      ]
+     },
+     "read": 25,
+     "read_p": 0
+    },
+    {
+     "title": "XXVII.  In How Many Ways Appearances Exist, and What Aids We Should Provide Against Them",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_27_epictetus_64kb.mp3",
+     "duration": "6:13",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       152,
+       157
+      ]
+     },
+     "read": 26,
+     "read_p": 0
+    },
+    {
+     "title": "XXVIII. That We Ought Not to Be Angry with Men; and What are the Small and the Great Things Among Men",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_28_epictetus_64kb.mp3",
+     "duration": "9:27",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       158,
+       167
+      ]
+     },
+     "read": 27,
+     "read_p": 0
+    },
+    {
+     "title": "XXIX. On Constancy (Or Firmness)",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_29_epictetus_64kb.mp3",
+     "duration": "18:06",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       168,
+       188
+      ]
+     },
+     "read": 28,
+     "read_p": 0
+    },
+    {
+     "title": "XXX. What We Ought to Have Ready in Difficult Circumstances",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_30_epictetus_64kb.mp3",
+     "duration": "2:23",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       189,
+       190
+      ]
+     },
+     "read": 29,
+     "read_p": 0
+    },
+    {
+     "title": "Book II I. That Confidence (Courage) is Not Inconsistent with Caution",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_31_epictetus_64kb.mp3",
+     "duration": "12:15",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       191,
+       202
+      ]
+     },
+     "read": 30,
+     "read_p": 0
+    },
+    {
+     "title": "II. Of Tranquility (Freedom from Perturbation)",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_32_epictetus_64kb.mp3",
+     "duration": "6:09",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       203,
+       208
+      ]
+     },
+     "read": 31,
+     "read_p": 0
+    },
+    {
+     "title": "III. To Those Who Recommend Persons to Philosophers",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_33_epictetus_64kb.mp3",
+     "duration": "2:08",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       209,
+       210
+      ]
+     },
+     "read": 32,
+     "read_p": 0
+    },
+    {
+     "title": "IV. Against a Person Who Had Once Been Detected in Adultery",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_34_epictetus_64kb.mp3",
+     "duration": "3:54",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       211,
+       213
+      ]
+     },
+     "read": 33,
+     "read_p": 0
+    },
+    {
+     "title": "V. How Magnanimity Is Consistent with Care",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_35_epictetus_64kb.mp3",
+     "duration": "8:45",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       214,
+       222
+      ]
+     },
+     "read": 34,
+     "read_p": 0
+    },
+    {
+     "title": "VI. Of Indifference",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_36_epictetus_64kb.mp3",
+     "duration": "6:51",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       223,
+       228
+      ]
+     },
+     "read": 35,
+     "read_p": 0
+    },
+    {
+     "title": "VII. How We Ought to Use Divination",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_37_epictetus_64kb.mp3",
+     "duration": "4:10",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       229,
+       232
+      ]
+     },
+     "read": 36,
+     "read_p": 0
+    },
+    {
+     "title": "VIII. What Is the Nature ('H Ουσία) Of the Good",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_38_epictetus_64kb.mp3",
+     "duration": "9:06",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       233,
+       240
+      ]
+     },
+     "read": 37,
+     "read_p": 0
+    },
+    {
+     "title": "IX. That When We Cannot Fulfil That Which the Character of a Man Promises, We Assume the Character of a Philosopher",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_39_epictetus_64kb.mp3",
+     "duration": "7:08",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       241,
+       246
+      ]
+     },
+     "read": 38,
+     "read_p": 0
+    },
+    {
+     "title": "X. How We May Discover the Duties of Life from Names",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_40_epictetus_64kb.mp3",
+     "duration": "8:40",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       247,
+       254
+      ]
+     },
+     "read": 39,
+     "read_p": 0
+    },
+    {
+     "title": "XI. What the Beginning of Philosophy Is",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_41_epictetus_64kb.mp3",
+     "duration": "7:11",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       255,
+       261
+      ]
+     },
+     "read": 40,
+     "read_p": 0
+    },
+    {
+     "title": "XII. Of Disputation or Discussion",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_42_epictetus_64kb.mp3",
+     "duration": "6:51",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       262,
+       268
+      ]
+     },
+     "read": 41,
+     "read_p": 0
+    },
+    {
+     "title": "XIII. On Anxiety (Solicitude)",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_43_epictetus_64kb.mp3",
+     "duration": "8:22",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       269,
+       276
+      ]
+     },
+     "read": 42,
+     "read_p": 0
+    },
+    {
+     "title": "XIV. To Naso",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_44_epictetus_64kb.mp3",
+     "duration": "8:41",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       277,
+       284
+      ]
+     },
+     "read": 43,
+     "read_p": 0
+    },
+    {
+     "title": "XV. To or Against Those Who Obstinately Persist in What They Have Determined",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_45_epictetus_64kb.mp3",
+     "duration": "5:57",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       285,
+       289
+      ]
+     },
+     "read": 44,
+     "read_p": 0
+    },
+    {
+     "title": "XVI. That We Do Not Strive to Use Our Opinions About Good and Evil",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_46_epictetus_64kb.mp3",
+     "duration": "14:57",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       290,
+       303
+      ]
+     },
+     "read": 45,
+     "read_p": 0
+    },
+    {
+     "title": "XVII. How We Must Adapt Preconceptions to Particular Cases",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_47_epictetus_64kb.mp3",
+     "duration": "12:04",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       304,
+       315
+      ]
+     },
+     "read": 46,
+     "read_p": 0
+    },
+    {
+     "title": "XVIII. How We Should Struggle Against Appearances",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_48_epictetus_64kb.mp3",
+     "duration": "8:15",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       316,
+       323
+      ]
+     },
+     "read": 47,
+     "read_p": 0
+    },
+    {
+     "title": "XIX. Against Those Who Embrace Philosophical Opinions Only in Words",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_49_epictetus_64kb.mp3",
+     "duration": "11:10",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       324,
+       335
+      ]
+     },
+     "read": 48,
+     "read_p": 0
+    },
+    {
+     "title": "XX. Against the Epicureans and the Academics",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_50_epictetus_64kb.mp3",
+     "duration": "12:31",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       336,
+       348
+      ]
+     },
+     "read": 49,
+     "read_p": 0
+    },
+    {
+     "title": "XXI.  Of Inconsistency",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_51_epictetus_64kb.mp3",
+     "duration": "7:14",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       349,
+       355
+      ]
+     },
+     "read": 50,
+     "read_p": 0
+    },
+    {
+     "title": "XXII. On Friendship",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_52_epictetus_64kb.mp3",
+     "duration": "12:43",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       356,
+       367
+      ]
+     },
+     "read": 51,
+     "read_p": 0
+    },
+    {
+     "title": "XXIII. On the Power of Speaking",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_53_epictetus_64kb.mp3",
+     "duration": "14:44",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       368,
+       384
+      ]
+     },
+     "read": 52,
+     "read_p": 0
+    },
+    {
+     "title": "XXIV. To (Or Against) a Person Who Was One of Those Who Were Not Valued (Esteemed by Him)",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_54_epictetus_64kb.mp3",
+     "duration": "9:28",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       385,
+       393
+      ]
+     },
+     "read": 53,
+     "read_p": 0
+    },
+    {
+     "title": "XXV. That Logic is Necessary",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_55_epictetus_64kb.mp3",
+     "duration": "1:05",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       394,
+       394
+      ]
+     },
+     "read": 54,
+     "read_p": 0
+    },
+    {
+     "title": "XXVI. What Is the Property of Error",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_56_epictetus_64kb.mp3",
+     "duration": "2:51",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       395,
+       397
+      ]
+     },
+     "read": 55,
+     "read_p": 0
+    },
+    {
+     "title": "Book III I. Of Finery in Dress",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_57_epictetus_64kb.mp3",
+     "duration": "13:59",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       398,
+       412
+      ]
+     },
+     "read": 56,
+     "read_p": 0
+    },
+    {
+     "title": "II. In What a Man Ought to Be Exercised Who Has Made Proficiency and That We Neglect the Chief Things",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_58_epictetus_64kb.mp3",
+     "duration": "6:31",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       413,
+       419
+      ]
+     },
+     "read": 57,
+     "read_p": 0
+    },
+    {
+     "title": "III. What Is the Matter on Which a Good Man Should be Employed, and in What We Ought Chiefly to Practice Ourselves",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_59_epictetus_64kb.mp3",
+     "duration": "7:14",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       420,
+       427
+      ]
+     },
+     "read": 58,
+     "read_p": 0
+    },
+    {
+     "title": "IV. Against a Person Who Showed His Partisanship in an Unseemly Way in a Theatre",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_60_epictetus_64kb.mp3",
+     "duration": "4:07",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       428,
+       431
+      ]
+     },
+     "read": 59,
+     "read_p": 0
+    },
+    {
+     "title": "V. Against Those Who on Account of Sickness Go Away Home",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_61_epictetus_64kb.mp3",
+     "duration": "5:30",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       432,
+       437
+      ]
+     },
+     "read": 60,
+     "read_p": 0
+    },
+    {
+     "title": "VI. Miscellaneous",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_62_epictetus_64kb.mp3",
+     "duration": "3:27",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       438,
+       440
+      ]
+     },
+     "read": 61,
+     "read_p": 0
+    },
+    {
+     "title": "VII. To the Administrator of the Free Cities Who Was an Epicurean",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_63_epictetus_64kb.mp3",
+     "duration": "10:33",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       441,
+       450
+      ]
+     },
+     "read": 62,
+     "read_p": 0
+    },
+    {
+     "title": "VIII. How We Must Exercise Ourselves Against Appearances (Φαντασίασ)",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_64_epictetus_64kb.mp3",
+     "duration": "2:59",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       451,
+       453
+      ]
+     },
+     "read": 63,
+     "read_p": 0
+    },
+    {
+     "title": "IX. To A Certain Rhetorician Who Was Going Up to Rome on a Suit",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_65_epictetus_64kb.mp3",
+     "duration": "7:28",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       454,
+       460
+      ]
+     },
+     "read": 64,
+     "read_p": 0
+    },
+    {
+     "title": "X. In What Manner We Ought to Bear Sickness",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_66_epictetus_64kb.mp3",
+     "duration": "6:42",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       461,
+       467
+      ]
+     },
+     "read": 65,
+     "read_p": 0
+    },
+    {
+     "title": "XI. Certain Misceallaneous Matters",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_67_epictetus_64kb.mp3",
+     "duration": "1:39",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       468,
+       469
+      ]
+     },
+     "read": 66,
+     "read_p": 0
+    },
+    {
+     "title": "XII. About Exercise",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_68_epictetus_64kb.mp3",
+     "duration": "6:15",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       470,
+       474
+      ]
+     },
+     "read": 67,
+     "read_p": 0
+    },
+    {
+     "title": "XIII. What Solitude Is, and What Kind of Person a Solitary Man Is",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_69_epictetus_64kb.mp3",
+     "duration": "8:03",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       475,
+       481
+      ]
+     },
+     "read": 68,
+     "read_p": 0
+    },
+    {
+     "title": "XIV. Certain Miscellaneous Matters",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_70_epictetus_64kb.mp3",
+     "duration": "3:21",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       482,
+       484
+      ]
+     },
+     "read": 69,
+     "read_p": 0
+    },
+    {
+     "title": "XV. That We Ought to Proceed with Circumspection to Everything",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_71_epictetus_64kb.mp3",
+     "duration": "5:08",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       485,
+       488
+      ]
+     },
+     "read": 70,
+     "read_p": 0
+    },
+    {
+     "title": "XVI. That We Ought with Caution to Enter into Familiar Intercourse with Men",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_72_epictetus_64kb.mp3",
+     "duration": "4:34",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       489,
+       493
+      ]
+     },
+     "read": 71,
+     "read_p": 0
+    },
+    {
+     "title": "XVII. On Providence",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_73_epictetus_64kb.mp3",
+     "duration": "2:36",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       494,
+       495
+      ]
+     },
+     "read": 72,
+     "read_p": 0
+    },
+    {
+     "title": "XVIII. That We Ought Not to Be Disturbed by Any News",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_74_epictetus_64kb.mp3",
+     "duration": "2:46",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       496,
+       498
+      ]
+     },
+     "read": 73,
+     "read_p": 0
+    },
+    {
+     "title": "XIX. What is the Condition of a Common Kind of Man and of a Philosopher",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_75_epictetus_64kb.mp3",
+     "duration": "2:12",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       499,
+       500
+      ]
+     },
+     "read": 74,
+     "read_p": 0
+    },
+    {
+     "title": "XX. That We Can Derive Advantage from All External Things",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_76_epictetus_64kb.mp3",
+     "duration": "5:38",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       501,
+       505
+      ]
+     },
+     "read": 75,
+     "read_p": 0
+    },
+    {
+     "title": "XXI. Against Those Who Readily Come to the Profession of Sophists",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_77_epictetus_64kb.mp3",
+     "duration": "7:22",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       506,
+       512
+      ]
+     },
+     "read": 76,
+     "read_p": 0
+    },
+    {
+     "title": "XXII. About Cynism",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_78_epictetus_64kb.mp3",
+     "duration": "32:54",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       513,
+       548
+      ]
+     },
+     "read": 77,
+     "read_p": 0
+    },
+    {
+     "title": "XXIII. To Those Who Read and Discuss for the Sake of Ostentation",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_79_epictetus_64kb.mp3",
+     "duration": "13:07",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       549,
+       561
+      ]
+     },
+     "read": 78,
+     "read_p": 0
+    },
+    {
+     "title": "XXIV. That We Ought Not to Be Moved by a Desire of Those Things Which Are Not in Our Power",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_80_epictetus_64kb.mp3",
+     "duration": "38:46",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       562,
+       599
+      ]
+     },
+     "read": 79,
+     "read_p": 0
+    },
+    {
+     "title": "XXV. To Those Who Fall Off (Desist) from Their Purpose",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_81_epictetus_64kb.mp3",
+     "duration": "3:44",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       600,
+       603
+      ]
+     },
+     "read": 80,
+     "read_p": 0
+    },
+    {
+     "title": "XXVI. To Those Who Fear Want",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_82_epictetus_64kb.mp3",
+     "duration": "13:16",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       604,
+       616
+      ]
+     },
+     "read": 81,
+     "read_p": 0
+    },
+    {
+     "title": "Book IV I. About Freedom",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_83_epictetus_64kb.mp3",
+     "duration": "58:32",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       617,
+       676
+      ]
+     },
+     "read": 82,
+     "read_p": 0
+    },
+    {
+     "title": "II. On Familiar Intimacy",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_84_epictetus_64kb.mp3",
+     "duration": "3:37",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       677,
+       679
+      ]
+     },
+     "read": 83,
+     "read_p": 0
+    },
+    {
+     "title": "III. What Things We Should Exchange for Other Things",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_85_epictetus_64kb.mp3",
+     "duration": "4:03",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       680,
+       682
+      ]
+     },
+     "read": 84,
+     "read_p": 0
+    },
+    {
+     "title": "IV. To Those Who Are Desirous of Passing Life in Tranquility",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_86_epictetus_64kb.mp3",
+     "duration": "18:07",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       683,
+       702
+      ]
+     },
+     "read": 85,
+     "read_p": 0
+    },
+    {
+     "title": "V. Against the Quarrelsome and Ferocious",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_87_epictetus_64kb.mp3",
+     "duration": "13:16",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       703,
+       715
+      ]
+     },
+     "read": 86,
+     "read_p": 0
+    },
+    {
+     "title": "VI. Against Those Who Lament Over Being Pitied",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_88_epictetus_64kb.mp3",
+     "duration": "14:02",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       716,
+       729
+      ]
+     },
+     "read": 87,
+     "read_p": 0
+    },
+    {
+     "title": "VII. On Freedom From Fear",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_89_epictetus_64kb.mp3",
+     "duration": "15:16",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       730,
+       744
+      ]
+     },
+     "read": 88,
+     "read_p": 0
+    },
+    {
+     "title": "VIII. Against Those Who Hastily Rush Into the Use of the Philosophic Dress",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_90_epictetus_64kb.mp3",
+     "duration": "14:54",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       745,
+       760
+      ]
+     },
+     "read": 89,
+     "read_p": 0
+    },
+    {
+     "title": "IX. To a Person Who Had Been Changed to a Character of Shamelessness",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_91_epictetus_64kb.mp3",
+     "duration": "6:21",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       761,
+       766
+      ]
+     },
+     "read": 90,
+     "read_p": 0
+    },
+    {
+     "title": "X. What Things We Ought to Despise, and What Things We Ought to Value",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_92_epictetus_64kb.mp3",
+     "duration": "12:29",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       767,
+       777
+      ]
+     },
+     "read": 91,
+     "read_p": 0
+    },
+    {
+     "title": "XI. About Purity (Cleanliness)",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_93_epictetus_64kb.mp3",
+     "duration": "13:06",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       778,
+       789
+      ]
+     },
+     "read": 92,
+     "read_p": 0
+    },
+    {
+     "title": "XII. On Attention",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_94_epictetus_64kb.mp3",
+     "duration": "7:18",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       790,
+       795
+      ]
+     },
+     "read": 93,
+     "read_p": 0
+    },
+    {
+     "title": "XIII. Against or to Those Who Readily Tell Their Own Affairs",
+     "url": "https://www.archive.org/download/discourses_of_epictetus_2211_librivox/discourses_95_epictetus_64kb.mp3",
+     "duration": "8:22",
+     "reader": "Christine Rottger",
+     "match": {
+      "cards": [
+       796,
+       803
+      ]
+     },
+     "read": 94,
+     "read_p": 0
+    }
+   ],
+   "rights": "LibriVox recordings are in the public domain in the USA. archive.org rights: No license field on the archive.org item; it is in the official LibriVox collection, and LibriVox dedicates all its recordings to the public domain (librivox.org/pages/public-domain).",
+   "rights_detail": {
+    "ia_item": "discourses_of_epictetus_2211_librivox",
+    "license_url": "",
+    "statement": "No license field on the archive.org item; it is in the official LibriVox collection, and LibriVox dedicates all its recordings to the public domain (librivox.org/pages/public-domain)."
+   },
+   "note": "",
+   "recordings": [
+    {
+     "id": 16717,
+     "url": "https://librivox.org/discourses-of-epictetus-by-epictetus/",
+     "title": "Discourses of Epictetus",
+     "rights": "No license field on the archive.org item; it is in the official LibriVox collection, and LibriVox dedicates all its recordings to the public domain (librivox.org/pages/public-domain)."
+    }
+   ]
+  },
+  "cicero-on-duties": {
+   "librivox_id": 9450,
+   "title": "On Duties (De Officiis)",
+   "author": "Cicero",
+   "translator": "Walter Miller",
+   "url": "https://librivox.org/on-duties-by-marcus-tullius-cicero/",
+   "readers": "Geoffrey Edwards",
+   "sections": [
+    {
+     "title": "Book I Sections I-XIII (Text 3)",
+     "url": "https://www.archive.org/download/onduties_1503_librivox/onduties_01_cicero_64kb.mp3",
+     "duration": "42:39",
+     "reader": "Geoffrey Edwards",
+     "match": {
+      "cards": [
+       0,
+       48
+      ]
+     },
+     "read": 0,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book I Sections XIV-XXVI (Text 47)",
+     "url": "https://www.archive.org/download/onduties_1503_librivox/onduties_02_cicero_64kb.mp3",
+     "duration": "46:12",
+     "reader": "Geoffrey Edwards",
+     "match": {
+      "cards": [
+       49,
+       102
+      ]
+     },
+     "read": 43,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book I Sections XXVII-XXXIV (Text 95)",
+     "url": "https://www.archive.org/download/onduties_1503_librivox/onduties_03_cicero_64kb.mp3",
+     "duration": "32:00",
+     "reader": "Geoffrey Edwards",
+     "match": {
+      "cards": [
+       103,
+       140
+      ]
+     },
+     "read": 91,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book I Sections XXXV-XLV (Text 129)",
+     "url": "https://www.archive.org/download/onduties_1503_librivox/onduties_04_cicero_64kb.mp3",
+     "duration": "35:47",
+     "reader": "Geoffrey Edwards",
+     "match": {
+      "cards": [
+       141,
+       182
+      ]
+     },
+     "read": 125,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book II Sections I-VIII (Text 169)",
+     "url": "https://www.archive.org/download/onduties_1503_librivox/onduties_05_cicero_64kb.mp3",
+     "duration": "30:17",
+     "reader": "Geoffrey Edwards",
+     "match": {
+      "cards": [
+       183,
+       214
+      ]
+     },
+     "read": 163,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book II Sections IX-XVII (Text 199)",
+     "url": "https://www.archive.org/download/onduties_1503_librivox/onduties_06_cicero_64kb.mp3",
+     "duration": "34:23",
+     "reader": "Geoffrey Edwards",
+     "match": {
+      "cards": [
+       215,
+       250
+      ]
+     },
+     "read": 188,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book II Sections XVIII-XXV (Text 233)",
+     "url": "https://www.archive.org/download/onduties_1503_librivox/onduties_07_cicero_64kb.mp3",
+     "duration": "31:28",
+     "reader": "Geoffrey Edwards",
+     "match": {
+      "cards": [
+       251,
+       284
+      ]
+     },
+     "read": 212,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book III Sections I-VII (Text 271)",
+     "url": "https://www.archive.org/download/onduties_1503_librivox/onduties_08_cicero_64kb.mp3",
+     "duration": "30:33",
+     "reader": "Geoffrey Edwards",
+     "match": {
+      "cards": [
+       285,
+       318
+      ]
+     },
+     "read": 238,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book III Sections VIII-XV (Text 303)",
+     "url": "https://www.archive.org/download/onduties_1503_librivox/onduties_09_cicero_64kb.mp3",
+     "duration": "32:04",
+     "reader": "Geoffrey Edwards",
+     "match": {
+      "cards": [
+       319,
+       355
+      ]
+     },
+     "read": 268,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book III Sections XVI-XXIII (Text 335)",
+     "url": "https://www.archive.org/download/onduties_1503_librivox/onduties_10_cicero_64kb.mp3",
+     "duration": "32:51",
+     "reader": "Geoffrey Edwards",
+     "match": {
+      "cards": [
+       356,
+       392
+      ]
+     },
+     "read": 294,
+     "read_p": 0,
+     "approx": true
+    },
+    {
+     "title": "Book   III Sections XXIV-XXXIII (Text 369)",
+     "url": "https://www.archive.org/download/onduties_1503_librivox/onduties_11_cicero_64kb.mp3",
+     "duration": "32:26",
+     "reader": "Geoffrey Edwards",
+     "match": {
+      "cards": [
+       393,
+       430
+      ]
+     },
+     "read": 321,
+     "read_p": 0,
+     "approx": true
+    }
+   ],
+   "rights": "LibriVox recordings are in the public domain in the USA. archive.org rights: Public Domain Mark / CC0 on archive.org",
+   "rights_detail": {
+    "ia_item": "onduties_1503_librivox",
+    "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "statement": "Public Domain Mark / CC0 on archive.org"
+   },
+   "note": "",
+   "recordings": [
+    {
+     "id": 9450,
+     "url": "https://librivox.org/on-duties-by-marcus-tullius-cicero/",
+     "title": "On Duties",
+     "rights": "http://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
+  }
+ },
+ "generated": "2026-11-30"
+}

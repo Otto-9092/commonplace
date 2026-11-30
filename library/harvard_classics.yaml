@@ -1,0 +1,235 @@
+# The Harvard Classics (P. F. Collier & Son, 1909-1910), ed. Charles W. Eliot.
+# Every printed volume is US public domain (published 1909-1910). `scan` = the Internet Archive
+# scan of that printed volume (University of Toronto copy where available) — the reference source.
+# Per work: `pg` = Project Gutenberg ebook used/proposed. `verified: true` = translator/edition was
+# checked against the ebook's own header. `work_id` = it is built into the app as cards.
+# `flag` = something you should know (translation differs from the 1909 one, not verified, not found).
+note: >-
+  Each volume links to a scan of the 1909–10 printing. Works marked "In library" are built as cards
+  from a Project Gutenberg text whose translator was checked. Others list the best source found so far.
+volumes:
+- volume: 1
+  title: "Franklin, Woolman, Penn"
+  contents:
+  - {title: "His Autobiography", author: Benjamin Franklin, pg: 148, verified: true, work_id: franklin-autobiography, note: "PG #148 is transcribed from the Harvard Classics edition itself"}
+  - {title: "The Journal of John Woolman", author: John Woolman, pg: 37311, flag: "PG edition (Everyman, 1910) — not checked against HC text"}
+  - {title: "Fruits of Solitude", author: William Penn, flag: "No separate Gutenberg text found — use the scan"}
+- volume: 2
+  title: "Plato, Epictetus, Marcus Aurelius"
+  contents:
+  - {title: "The Apology of Socrates", author: Plato, translator: Benjamin Jowett, translation_year: 1871, pg: 1656, verified: true, work_id: plato-apology}
+  - {title: "Crito", author: Plato, translator: Benjamin Jowett, translation_year: 1871, pg: 1657, verified: true, work_id: plato-crito}
+  - {title: "Phaedo", author: Plato, translator: Benjamin Jowett, translation_year: 1871, pg: 1658, verified: true, work_id: plato-phaedo}
+  - {title: "The Golden Sayings of Epictetus", author: Epictetus, translator: Hastings Crossley, translation_year: 1903, pg: 871, verified: true, work_id: epictetus-golden-sayings}
+  - {title: "The Meditations of Marcus Aurelius", author: Marcus Aurelius, translator: George Long, translation_year: 1862, pg: 15877, verified: true, work_id: marcus-aurelius-meditations}
+- volume: 3
+  title: "Bacon, Milton's Prose, Browne"
+  contents:
+  - {title: "Essays, Civil and Moral", author: Francis Bacon, pg: 575, work_id: bacon-essays}
+  - {title: "The New Atlantis", author: Francis Bacon, pg: 2434, work_id: bacon-new-atlantis}
+  - {title: "Areopagitica", author: John Milton, pg: 608, work_id: milton-areopagitica}
+  - {title: "Of Education", author: John Milton, flag: "No separate Gutenberg text found — use the scan"}
+  - {title: "Religio Medici", author: Sir Thomas Browne, pg: 586, work_id: browne-religio-medici}
+- volume: 4
+  title: "The Complete Poems in English of John Milton"
+  contents:
+  - {title: "Complete Poems", author: John Milton, pg: 1745, flag: "Verse — not yet split into cards"}
+- volume: 5
+  title: "Essays and English Traits"
+  contents:
+  - {title: "Essays, First Series", author: Ralph Waldo Emerson, pg: 2944, work_id: emerson-essays-1}
+  - {title: "Essays, Second Series", author: Ralph Waldo Emerson, pg: 2945, work_id: emerson-essays-2}
+  - {title: "English Traits", author: Ralph Waldo Emerson, pg: 39862}
+- volume: 6
+  title: "Poems and Songs of Robert Burns"
+  contents:
+  - {title: "Poems and Songs", author: Robert Burns, pg: 1279, flag: "Verse — not yet split into cards"}
+- volume: 7
+  title: "Confessions of St. Augustine; The Imitation of Christ"
+  contents:
+  - {title: "The Confessions", author: Saint Augustine, translator: Edward B. Pusey, translation_year: 1838, pg: 3296, work_id: augustine-confessions}
+  - {title: "The Imitation of Christ", author: Thomas à Kempis, translator: William Benham, pg: 1653, flag: "HC uses Benham's translation; PG #1653 translator not verified"}
+- volume: 8
+  title: "Nine Greek Dramas"
+  contents:
+  - {title: "Agamemnon; The Libation-Bearers; The Furies; Prometheus Bound", author: Aeschylus, translator: E. D. A. Morshead, flag: "Use scan; Gutenberg versions found are other translators"}
+  - {title: "Oedipus the King; Antigone", author: Sophocles, translator: E. H. Plumptre, flag: "Use scan; PG #31 is a different translation (Storr, 1912)"}
+  - {title: "Hippolytus; The Bacchae", author: Euripides, translator: Gilbert Murray, translation_year: 1902, pg: 8418}
+  - {title: "The Frogs", author: Aristophanes, translator: B. B. Rogers, pg: 7998, flag: "Translator of PG #7998 not verified"}
+- volume: 9
+  title: "Letters and Treatises of Cicero and Pliny"
+  contents:
+  - {title: "On Friendship; On Old Age", author: Cicero, translator: E. S. Shuckburgh, pg: 2808, verified: true, work_id: cicero-friendship-old-age}
+  - {title: "Letters of Cicero", author: Cicero, translator: E. S. Shuckburgh, pg: 2812, flag: "Selection differs from HC"}
+  - {title: "Letters of Pliny the Younger", author: Pliny the Younger, translator: "William Melmoth, rev. F. C. T. Bosanquet", pg: 2811}
+- volume: 10
+  title: "Wealth of Nations"
+  contents:
+  - {title: "An Inquiry into the Nature and Causes of the Wealth of Nations", author: Adam Smith, pg: 3300}
+- volume: 11
+  title: "The Origin of Species"
+  contents:
+  - {title: "On the Origin of Species", author: Charles Darwin, pg: 2009, flag: "PG #2009 is the 6th edition (1872); confirm against HC printing"}
+- volume: 12
+  title: "Plutarch's Lives"
+  contents:
+  - {title: "Lives (Themistocles, Pericles, Aristides, Alcibiades, Coriolanus, Demosthenes, Cicero, Caesar, Antony)", author: Plutarch, translator: "John Dryden, rev. Arthur Hugh Clough", pg: 674, work_id: plutarch-lives, note: "Full Dryden/Clough Lives — the HC selection is a subset"}
+- volume: 13
+  title: "Aeneid"
+  contents:
+  - {title: "The Aeneid", author: Virgil, translator: John Dryden, translation_year: 1697, pg: 228, flag: "Verse — not yet split into cards; translator of PG #228 not verified"}
+- volume: 14
+  title: "Don Quixote, Part 1"
+  contents:
+  - {title: "Don Quixote, Part I", author: Miguel de Cervantes, translator: Thomas Shelton, translation_year: 1612, flag: "HC uses Shelton; Gutenberg has Ormsby (#996) and Jarvis — use the scan for Shelton"}
+- volume: 15
+  title: "The Pilgrim's Progress; Lives of Donne and Herbert"
+  contents:
+  - {title: "The Pilgrim's Progress", author: John Bunyan, pg: 131}
+  - {title: "Lives of John Donne and George Herbert", author: Izaak Walton, pg: 13139}
+- volume: 16
+  title: "Stories from the Thousand and One Nights"
+  contents:
+  - {title: "The Thousand and One Nights (selection)", translator: "Edward William Lane, rev. Stanley Lane-Poole", pg: 34206, flag: "PG #34206 is Vol. I of Lane; HC is a selection"}
+- volume: 17
+  title: "Folk-Lore and Fable"
+  contents:
+  - {title: "Fables", author: Aesop, translator: George Fyler Townsend, pg: 21}
+  - {title: "Household Tales", author: Jacob and Wilhelm Grimm, flag: "HC translation not matched on Gutenberg — use the scan"}
+  - {title: "Tales", author: Hans Christian Andersen, flag: "HC translation not matched on Gutenberg — use the scan"}
+- volume: 18
+  title: "Modern English Drama"
+  contents:
+  - {title: "All for Love", author: John Dryden, pg: 2062}
+  - {title: "The School for Scandal", author: Richard Brinsley Sheridan, pg: 1929}
+  - {title: "She Stoops to Conquer", author: Oliver Goldsmith, pg: 383}
+  - {title: "The Cenci", author: Percy Bysshe Shelley, flag: "Use scan or Shelley's collected works"}
+  - {title: "A Blot in the 'Scutcheon", author: Robert Browning, pg: 2880}
+  - {title: "Manfred", author: Lord Byron, flag: "Use scan or Byron's collected works"}
+- volume: 19
+  title: "Faust, Egmont, etc.; Doctor Faustus"
+  contents:
+  - {title: "Faust, Part I", author: Goethe, translator: Anna Swanwick, flag: "Translator of Gutenberg Fausts not verified — use the scan"}
+  - {title: "Egmont", author: Goethe, translator: Anna Swanwick, pg: 1945, flag: "Translator not verified"}
+  - {title: "Doctor Faustus", author: Christopher Marlowe, pg: 779}
+- volume: 20
+  title: "The Divine Comedy"
+  contents:
+  - {title: "The Divine Comedy", author: Dante Alighieri, translator: Henry Wadsworth Longfellow, translation_year: 1867, pg: 1001, note: "Inferno #1001, Purgatorio #1002, Paradiso #1003", flag: "Verse — not yet split into cards"}
+- volume: 21
+  title: "I Promessi Sposi"
+  contents:
+  - {title: "The Betrothed", author: Alessandro Manzoni, pg: 35155, flag: "Translator not verified against HC"}
+- volume: 22
+  title: "The Odyssey of Homer"
+  contents:
+  - {title: "The Odyssey", author: Homer, translator: "S. H. Butcher and Andrew Lang", translation_year: 1879, pg: 1728, work_id: homer-odyssey}
+- volume: 23
+  title: "Two Years Before the Mast"
+  contents:
+  - {title: "Two Years Before the Mast", author: Richard Henry Dana Jr., pg: 2055}
+- volume: 24
+  title: "On Taste, On the Sublime and Beautiful, Reflections on the French Revolution, A Letter to a Noble Lord"
+  contents:
+  - {title: "Burke's essays and Reflections", author: Edmund Burke, flag: "Gutenberg editions not matched — use the scan"}
+- volume: 25
+  title: "Autobiography and Essay on Liberty (Mill); Characteristics, Inaugural Address, Essay on Scott (Carlyle)"
+  contents:
+  - {title: "Autobiography", author: John Stuart Mill, pg: 10378}
+  - {title: "On Liberty", author: John Stuart Mill, pg: 34901}
+  - {title: "Characteristics; Inaugural Address; Essay on Scott", author: Thomas Carlyle, flag: "Use the scan"}
+- volume: 26
+  title: "Continental Drama"
+  contents:
+  - {title: "Life Is a Dream", author: Calderón, translator: Denis Florence MacCarthy, pg: 6363}
+  - {title: "Polyeucte", author: Corneille, pg: 2543}
+  - {title: "Phaedra", author: Racine, translator: Robert Bruce Boswell, pg: 1977}
+  - {title: "Tartuffe", author: Molière, translator: Curtis Hidden Page, flag: "PG #28488 translator not verified"}
+  - {title: "Minna von Barnhelm", author: Lessing, translator: Ernest Bell, pg: 2663}
+  - {title: "William Tell", author: Schiller, translator: Theodore Martin, flag: "Not found on Gutenberg — use the scan"}
+- volume: 27
+  title: "English Essays: Sidney to Macaulay"
+  contents: [{title: "Anthology (Sidney, Ben Jonson, Cowley, Dryden, Swift, Addison, Steele, Johnson, Hume, Burke, Lamb, Hazlitt, Shelley, De Quincey, Carlyle, Macaulay…)", flag: "Anthology — use the scan"}]
+- volume: 28
+  title: "Essays: English and American"
+  contents: [{title: "Essays English and American (Thackeray, Ruskin, Arnold, Bagehot, Huxley, Emerson, Lowell, Poe…)", pg: 21962, note: "PG #21962 is the Harvard Classics Vol. 28 itself"}]
+- volume: 29
+  title: "The Voyage of the Beagle"
+  contents: [{title: "The Voyage of the Beagle", author: Charles Darwin, pg: 944}]
+- volume: 30
+  title: "Scientific Papers (Physics, Chemistry, Astronomy, Geology)"
+  contents: [{title: "Faraday, Helmholtz, Kelvin, Newcomb, Geikie", flag: "Anthology — use the scan"}]
+- volume: 31
+  title: "The Autobiography of Benvenuto Cellini"
+  contents: [{title: "Autobiography", author: Benvenuto Cellini, translator: John Addington Symonds, translation_year: 1888, pg: 4028}]
+- volume: 32
+  title: "Literary and Philosophical Essays (French, German, Italian)"
+  contents: [{title: "Montaigne, Sainte-Beuve, Renan, Lessing, Schiller, Kant, Mazzini", flag: "Anthology — use the scan"}]
+- volume: 33
+  title: "Voyages and Travels: Ancient and Modern"
+  contents: [{title: "Herodotus (Egypt, Scythia), Tacitus (Germany), Drake, Raleigh, Vespucci…", flag: "Anthology — use the scan"}]
+- volume: 34
+  title: "French and English Philosophers"
+  contents:
+  - {title: "Discourse on Method", author: René Descartes, translator: John Veitch, pg: 59}
+  - {title: "Letters on the English", author: Voltaire, flag: "Use the scan"}
+  - {title: "On the Inequality among Mankind; Profession of Faith of a Savoyard Vicar", author: Jean-Jacques Rousseau, flag: "Use the scan"}
+  - {title: "Of Man, Being the First Part of Leviathan", author: Thomas Hobbes, pg: 3207}
+- volume: 35
+  title: "Chronicle and Romance (Froissart, Malory, Holinshed)"
+  contents: [{title: "Chronicle and Romance", pg: 13674, note: "PG #13674 is the Harvard Classics Vol. 35 itself"}]
+- volume: 36
+  title: "Machiavelli, More, Luther"
+  contents:
+  - {title: "The Prince", author: Niccolò Machiavelli, translator: N. H. Thomson, flag: "PG #1232 is Marriott's translation (1908), not HC's Thomson"}
+  - {title: "Life of Sir Thomas More", author: William Roper, flag: "Use the scan"}
+  - {title: "Utopia", author: Thomas More, pg: 2130}
+  - {title: "Ninety-Five Theses; Address to the German Nobility; Concerning Christian Liberty", author: Martin Luther, flag: "Use the scan"}
+- volume: 37
+  title: "Locke, Berkeley, Hume"
+  contents:
+  - {title: "Some Thoughts Concerning Education", author: John Locke, flag: "Use the scan"}
+  - {title: "Three Dialogues between Hylas and Philonous", author: George Berkeley, pg: 4724}
+  - {title: "An Enquiry Concerning Human Understanding", author: David Hume, pg: 9662}
+- volume: 38
+  title: "Scientific Papers (Physiology, Medicine, Surgery, Geology)"
+  contents: [{title: "Harvey, Jenner, Lister, Pasteur, Holmes, Lyell…", pg: 5694, note: "PG #5694 is the Harvard Classics Vol. 38 itself"}]
+- volume: 39
+  title: "Prefaces and Prologues to Famous Books"
+  contents: [{title: "Anthology", flag: "Use the scan"}]
+- volume: 40
+  title: "English Poetry I: Chaucer to Gray"
+  contents: [{title: "Anthology", flag: "Verse anthology — use the scan"}]
+- volume: 41
+  title: "English Poetry II: Collins to Fitzgerald"
+  contents: [{title: "Anthology", flag: "Verse anthology — use the scan"}]
+- volume: 42
+  title: "English Poetry III: Tennyson to Whitman"
+  contents: [{title: "Anthology", flag: "Verse anthology — use the scan"}]
+- volume: 43
+  title: "American Historical Documents, 1000-1904"
+  contents: [{title: "Anthology (Declaration of Independence, Constitution, Washington's Farewell, Lincoln's addresses…)", flag: "Use the scan"}]
+- volume: 44
+  title: "Sacred Writings, Volume 1"
+  contents: [{title: "Confucian (Analects), Hebrew (Job, Psalms, Ecclesiastes), Christian (Luke, Acts)", flag: "Use the scan"}]
+- volume: 45
+  title: "Sacred Writings, Volume 2"
+  contents: [{title: "Christian (Corinthians, hymns), Buddhist, Hindu (Bhagavad-Gita, Arnold), Mohammedan (Koran selections)", flag: "Use the scan"}]
+- volume: 46
+  title: "Elizabethan Drama I"
+  contents: [{title: "Marlowe's Edward II; Shakespeare's Hamlet, King Lear, Macbeth, The Tempest", flag: "Use the scan"}]
+- volume: 47
+  title: "Elizabethan Drama II"
+  contents: [{title: "Dekker, Jonson, Beaumont & Fletcher, Webster, Massinger", flag: "Use the scan"}]
+- volume: 48
+  title: "Thoughts and Minor Works (Pascal)"
+  contents: [{title: "Thoughts; Minor Works", author: Blaise Pascal, translator: W. F. Trotter, flag: "Gutenberg Trotter edition not verified yet"}]
+- volume: 49
+  title: "Epic and Saga"
+  contents: [{title: "Beowulf; Song of Roland; Destruction of Dá Derga's Hostel; Story of the Volsungs; Story of the Volsungs and Niblungs", pg: 14019, note: "PG #14019 is the Harvard Classics Vol. 49 itself"}]
+- volume: 50
+  title: "Introduction, Reader's Guide, Indexes"
+  contents: [{title: "Reader's guide and indexes (reference)", flag: "Reference volume — link only"}]
+- volume: 51
+  title: "Lectures"
+  contents: [{title: "Sixty lectures introducing the Shelf", flag: "Use the scan"}]

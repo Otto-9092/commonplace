@@ -1,0 +1,22 @@
+# Theme keywords. Edit freely, then run:  python pipeline/build.py
+# A card gets a theme if any of its keywords appear (most hits first, max 4 themes per card).
+# "word*" = any ending (grie* -> grief, grieve, grieving). Plain words match exactly.
+
+death: [death, deaths, die, dies, dying, died, dead, mortal*, grave, tomb, perish*, funeral]
+anger: [anger, angry, angered, wrath, rage, irrita*, resent*, vexed, vexation, passion, passions, fury, furious]
+duty: [duty, duties, obligation*, dutiful, responsib*, "my post", "his post", "your post", "the part assigned"]
+control: ["in our power", "in my power", "not in our power", "within our power", "up to us", "assent", "choice", "freedom", "slave", "slavery", "impression*", "appearances", "opinion", "opinions", "judgement", "judgment"]
+time: [time, "short life", shortness, brief, fleeting, "present moment", future, moment, leisure, delay*, procrastin*, "long life", "length of life"]
+friendship: [friend, friends, friendship, companion*, affection, beloved, kindness, kindly]
+adversity: [adversity, misfortune*, hardship*, suffer*, pain, pains, trouble*, calamit*, poverty, exile, sickness, disease, endure, endurance]
+virtue: [virtue, virtues, virtuous, justice, temperance, courage, wisdom, goodness]
+nature: [nature, natural, universe, cosmos, providence, reason, rational]
+leadership: [leader*, command*, generals, govern*, ruler*, statesm*, authority, king, kings, consul*, magistrat*, counsel*]
+war: [war, wars, battle*, army, armies, soldier*, fleet, siege, enemy, enemies, victory, defeat*, troops, legion*, fight*, campaign*]
+character: [character, honour, honor, honest*, integrity, ambition, ambitious, vanity, pride, humility, modest*, temper, habit*]
+empire: [empire, emperor*, imperial, dominion, conquest, conquer*, provinces, province, rome, roman, romans, persia*, republic, tyran*, liberty]
+fear: [fear, fears, afraid, terror, dread, anxiety, anxious, coward*]
+wealth: [wealth, rich, riches, money, gold, poverty, possessions, luxury, poor]
+soul: [soul, souls, immortal*, "ruling faculty", "governing part"]
+god: [god, gods, divine, deity, heaven, piety, pious, prayer, providence]
+philosophy: [philosoph*, truth, knowledge, ignorance, learn*, teacher*, argument]

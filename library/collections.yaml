@@ -1,0 +1,15 @@
+# Collections shown in the Library. "weight" = how often the Feed draws from it.
+- id: stoics
+  name: The Stoics
+  description: Marcus Aurelius, Epictetus, Seneca, and Cicero where he touches Stoic ideas.
+  weight: 3
+  featured: true
+- id: harvard
+  name: The Harvard Classics
+  description: The Five Foot Shelf of Books (1909–1910), edited by Charles W. Eliot.
+  weight: 1.5
+- id: history
+  name: History
+  description: Classic history and statecraft. Themes — leadership, war, character, empire.
+  weight: 1.5
+  themes: [leadership, war, character, empire]

@@ -1,0 +1,2389 @@
+{
+ "generated": "2026-11-30T05:17:37+00:00",
+ "collections": [
+  {
+   "id": "stoics",
+   "name": "The Stoics",
+   "description": "Marcus Aurelius, Epictetus, Seneca, and Cicero where he touches Stoic ideas.",
+   "weight": 3,
+   "featured": true,
+   "works": [
+    "epictetus-golden-sayings",
+    "marcus-aurelius-meditations",
+    "cicero-friendship-old-age",
+    "seneca-letters",
+    "seneca-dialogues",
+    "epictetus-discourses",
+    "epictetus-enchiridion",
+    "cicero-on-duties"
+   ]
+  },
+  {
+   "id": "harvard",
+   "name": "The Harvard Classics",
+   "description": "The Five Foot Shelf of Books (1909–1910), edited by Charles W. Eliot.",
+   "weight": 1.5,
+   "works": [
+    "plato-apology",
+    "plato-crito",
+    "plato-phaedo",
+    "epictetus-golden-sayings",
+    "marcus-aurelius-meditations",
+    "bacon-essays",
+    "milton-areopagitica",
+    "browne-religio-medici",
+    "emerson-essays-1",
+    "augustine-confessions",
+    "cicero-friendship-old-age",
+    "plutarch-lives",
+    "franklin-autobiography"
+   ]
+  },
+  {
+   "id": "history",
+   "name": "History",
+   "description": "Classic history and statecraft. Themes — leadership, war, character, empire.",
+   "weight": 1.5,
+   "themes": [
+    "leadership",
+    "war",
+    "character",
+    "empire"
+   ],
+   "works": [
+    "plutarch-lives",
+    "herodotus-histories",
+    "thucydides-war",
+    "xenophon-memorabilia",
+    "livy-rome-1-8",
+    "tacitus-annals",
+    "suetonius-caesars",
+    "gibbon-decline-fall-1",
+    "franklin-autobiography",
+    "federalist-papers",
+    "lincoln-speeches",
+    "cicero-on-duties"
+   ]
+  }
+ ],
+ "works": [
+  {
+   "id": "plato-apology",
+   "title": "Apology",
+   "author": "Plato",
+   "translator": "Benjamin Jowett",
+   "translation_year": 1871,
+   "translation_note": "Jowett's Dialogues of Plato, 1st ed. 1871 (3rd ed. 1892). Every edition is pre-1930.",
+   "original_date": "",
+   "source": {
+    "type": "gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1656",
+    "pg": 1656
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Translation first published 1871; author d. 347 BC",
+    "label": "Public domain"
+   },
+   "collections": [
+    "harvard"
+   ],
+   "harvard_volume": 2,
+   "cards": 80,
+   "words": 11383,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "plato-crito",
+   "title": "Crito",
+   "author": "Plato",
+   "translator": "Benjamin Jowett",
+   "translation_year": 1871,
+   "translation_note": "Jowett's Dialogues of Plato, 1st ed. 1871 (3rd ed. 1892). Every edition is pre-1930.",
+   "original_date": "",
+   "source": {
+    "type": "gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1657",
+    "pg": 1657
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Translation first published 1871; author d. 347 BC",
+    "label": "Public domain"
+   },
+   "collections": [
+    "harvard"
+   ],
+   "harvard_volume": 2,
+   "cards": 39,
+   "words": 5347,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "plato-phaedo",
+   "title": "Phaedo",
+   "author": "Plato",
+   "translator": "Benjamin Jowett",
+   "translation_year": 1871,
+   "translation_note": "Jowett's Dialogues of Plato, 1st ed. 1871 (3rd ed. 1892). Every edition is pre-1930.",
+   "original_date": "",
+   "source": {
+    "type": "gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1658",
+    "pg": 1658
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Translation first published 1871; author d. 347 BC",
+    "label": "Public domain"
+   },
+   "collections": [
+    "harvard"
+   ],
+   "harvard_volume": 2,
+   "cards": 221,
+   "words": 27292,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "epictetus-golden-sayings",
+   "title": "The Golden Sayings of Epictetus",
+   "author": "Epictetus",
+   "translator": "Hastings Crossley",
+   "translation_year": 1903,
+   "translation_note": "Crossley, The Golden Sayings of Epictetus (Macmillan, 1903); reprinted in Harvard Classics vol. 2 (1909).",
+   "original_date": "",
+   "source": {
+    "type": "gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/871",
+    "pg": 871
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Translation published 1903; author d. c. AD 135",
+    "label": "Public domain"
+   },
+   "collections": [
+    "harvard",
+    "stoics"
+   ],
+   "harvard_volume": 2,
+   "cards": 235,
+   "words": 23187,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "marcus-aurelius-meditations",
+   "title": "The Meditations (Thoughts) of Marcus Aurelius",
+   "author": "Marcus Aurelius",
+   "translator": "George Long",
+   "translation_year": 1862,
+   "translation_note": "Long, The Thoughts of the Emperor M. Aurelius Antoninus (1862); this is the text in Harvard Classics vol. 2 (1909).",
+   "original_date": "",
+   "source": {
+    "type": "gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/15877",
+    "pg": 15877
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Translation published 1862; author d. AD 180",
+    "label": "Public domain"
+   },
+   "collections": [
+    "harvard",
+    "stoics"
+   ],
+   "harvard_volume": 2,
+   "cards": 535,
+   "words": 46066,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "bacon-essays",
+   "title": "Essays, Civil and Moral",
+   "author": "Francis Bacon",
+   "translator": "none (written in English)",
+   "translation_year": 1625,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/575",
+    "pg": 575
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Published 1597–1625",
+    "label": "Public domain"
+   },
+   "collections": [
+    "harvard"
+   ],
+   "harvard_volume": 3,
+   "cards": 371,
+   "words": 52088,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "milton-areopagitica",
+   "title": "Areopagitica",
+   "author": "John Milton",
+   "translator": "none (written in English)",
+   "translation_year": 1644,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/608",
+    "pg": 608
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Published 1644",
+    "label": "Public domain"
+   },
+   "collections": [
+    "harvard"
+   ],
+   "harvard_volume": 3,
+   "cards": 123,
+   "words": 17948,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "browne-religio-medici",
+   "title": "Religio Medici",
+   "author": "Sir Thomas Browne",
+   "translator": "none (written in English)",
+   "translation_year": 1643,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/586",
+    "pg": 586
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Published 1643",
+    "label": "Public domain"
+   },
+   "collections": [
+    "harvard"
+   ],
+   "harvard_volume": 3,
+   "cards": 217,
+   "words": 31570,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "emerson-essays-1",
+   "title": "Essays, First Series",
+   "author": "Ralph Waldo Emerson",
+   "translator": "none (written in English)",
+   "translation_year": 1841,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2944",
+    "pg": 2944
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Published 1841",
+    "label": "Public domain"
+   },
+   "collections": [
+    "harvard"
+   ],
+   "harvard_volume": 5,
+   "cards": 535,
+   "words": 74051,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "augustine-confessions",
+   "title": "The Confessions",
+   "author": "Saint Augustine",
+   "translator": "Edward Bouverie Pusey",
+   "translation_year": 1838,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/3296",
+    "pg": 3296
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Translation published 1838; author d. AD 430",
+    "label": "Public domain"
+   },
+   "collections": [
+    "harvard"
+   ],
+   "harvard_volume": 7,
+   "cards": 782,
+   "words": 111772,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "cicero-friendship-old-age",
+   "title": "On Friendship and On Old Age",
+   "author": "Cicero",
+   "translator": "E. S. Shuckburgh",
+   "translation_year": 1900,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2808",
+    "pg": 2808
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Translation published c. 1900; author d. 43 BC",
+    "label": "Public domain"
+   },
+   "collections": [
+    "harvard",
+    "stoics"
+   ],
+   "harvard_volume": 9,
+   "cards": 203,
+   "words": 28419,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "plutarch-lives",
+   "title": "Plutarch's Lives",
+   "author": "Plutarch",
+   "translator": "John Dryden, revised by Arthur Hugh Clough",
+   "translation_year": 1864,
+   "translation_note": "Dryden's translation (1683–86), revised by Clough (1859–64). PG #674's header doesn't name the translator; identified from the text.",
+   "original_date": "",
+   "source": {
+    "type": "gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/674",
+    "pg": 674
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Translation published 1683–1864; author d. c. AD 120",
+    "label": "Public domain"
+   },
+   "collections": [
+    "history",
+    "harvard"
+   ],
+   "harvard_volume": 12,
+   "cards": 5106,
+   "words": 740161,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "herodotus-histories",
+   "title": "The History of Herodotus",
+   "author": "Herodotus",
+   "translator": "George Rawlinson",
+   "translation_year": 1858,
+   "translation_note": "Rawlinson (1858–60); Wikisource transcribes the 1910 Everyman reprint.",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/The_History_of_Herodotus_(Rawlinson)"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Translation published 1858–60; author d. c. 425 BC",
+    "label": "Public domain"
+   },
+   "collections": [
+    "history"
+   ],
+   "harvard_volume": null,
+   "cards": 1939,
+   "words": 267926,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "thucydides-war",
+   "title": "History of the Peloponnesian War",
+   "author": "Thucydides",
+   "translator": "Richard Crawley",
+   "translation_year": 1874,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/7142",
+    "pg": 7142
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Translation published 1874; author d. c. 400 BC",
+    "label": "Public domain"
+   },
+   "collections": [
+    "history"
+   ],
+   "harvard_volume": null,
+   "cards": 1419,
+   "words": 204120,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "xenophon-memorabilia",
+   "title": "The Memorabilia (Recollections of Socrates)",
+   "author": "Xenophon",
+   "translator": "H. G. Dakyns",
+   "translation_year": 1897,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1177",
+    "pg": 1177
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Translation published 1897; author d. c. 354 BC",
+    "label": "Public domain"
+   },
+   "collections": [
+    "history"
+   ],
+   "harvard_volume": null,
+   "cards": 587,
+   "words": 68705,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "livy-rome-1-8",
+   "title": "The History of Rome, Books 1–8",
+   "author": "Livy",
+   "translator": "D. Spillan",
+   "translation_year": 1853,
+   "translation_note": "Bohn's Classical Library, London, 1853 (title page: MDCCCLIII).",
+   "original_date": "",
+   "source": {
+    "type": "gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/19725",
+    "pg": 19725
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Translation published 1853; author d. AD 17",
+    "label": "Public domain"
+   },
+   "collections": [
+    "history"
+   ],
+   "harvard_volume": null,
+   "cards": 1482,
+   "words": 225293,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "tacitus-annals",
+   "title": "The Annals",
+   "author": "Tacitus",
+   "translator": "Alfred John Church and William Jackson Brodribb",
+   "translation_year": 1876,
+   "translation_note": "Wikisource text is marked “based on” Church & Brodribb (1876) and isn't backed by a scan — see the rights report.",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Translation published 1876; author d. c. AD 120. Wikisource transcription not scan-verified.",
+    "label": "Public domain"
+   },
+   "collections": [
+    "history"
+   ],
+   "harvard_volume": null,
+   "cards": 1001,
+   "words": 158001,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "suetonius-caesars",
+   "title": "The Lives of the Twelve Caesars",
+   "author": "Suetonius",
+   "translator": "Alexander Thomson, revised by T. Forester",
+   "translation_year": 1889,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/6400",
+    "pg": 6400
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Translation published 1796, revised 1889; author d. c. AD 122",
+    "label": "Public domain"
+   },
+   "collections": [
+    "history"
+   ],
+   "harvard_volume": null,
+   "cards": 1258,
+   "words": 179349,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "gibbon-decline-fall-1",
+   "title": "The History of the Decline and Fall of the Roman Empire, Vol. 1",
+   "author": "Edward Gibbon",
+   "translator": "none (written in English)",
+   "translation_year": 1776,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/731",
+    "pg": 731
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Published 1776; author d. 1794",
+    "label": "Public domain"
+   },
+   "collections": [
+    "history"
+   ],
+   "harvard_volume": null,
+   "cards": 1196,
+   "words": 172916,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "franklin-autobiography",
+   "title": "Autobiography",
+   "author": "Benjamin Franklin",
+   "translator": "none (written in English)",
+   "translation_year": 1791,
+   "translation_note": "PG #148 is transcribed from the Harvard Classics edition (vol. 1, 1909).",
+   "original_date": "",
+   "source": {
+    "type": "gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/148",
+    "pg": 148
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Written 1771–1790; this edition 1909",
+    "label": "Public domain"
+   },
+   "collections": [
+    "history",
+    "harvard"
+   ],
+   "harvard_volume": 1,
+   "cards": 469,
+   "words": 64496,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "federalist-papers",
+   "title": "The Federalist Papers",
+   "author": "Alexander Hamilton, James Madison, John Jay",
+   "translator": "none (written in English)",
+   "translation_year": 1788,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1404",
+    "pg": 1404
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Published 1787–1788",
+    "label": "Public domain"
+   },
+   "collections": [
+    "history"
+   ],
+   "harvard_volume": null,
+   "cards": 1397,
+   "words": 190674,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "lincoln-speeches",
+   "title": "Speeches and Letters, 1832–1865",
+   "author": "Abraham Lincoln",
+   "translator": "none (written in English)",
+   "translation_year": 1907,
+   "translation_note": "Everyman's Library edition, ed. Merwin Roe (1907).",
+   "original_date": "",
+   "source": {
+    "type": "gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/14721",
+    "pg": 14721
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Speeches 1832–1865; this edition 1907",
+    "label": "Public domain"
+   },
+   "collections": [
+    "history"
+   ],
+   "harvard_volume": null,
+   "cards": 591,
+   "words": 81868,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "seneca-letters",
+   "title": "Moral Letters to Lucilius",
+   "author": "Seneca",
+   "translator": "Richard Mott Gummere",
+   "translation_year": 1917,
+   "translation_note": "Loeb Classical Library, 3 vols.: 1917 (Letters 1–65), 1920 (66–92), 1925 (93–124). All before 1930.",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Translation published 1917–1925 (before 1930); author d. AD 65",
+    "label": "Public domain"
+   },
+   "collections": [
+    "stoics"
+   ],
+   "harvard_volume": null,
+   "cards": 1444,
+   "words": 209273,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "seneca-dialogues",
+   "title": "Minor Dialogues (incl. On the Shortness of Life, On Anger, On the Happy Life)",
+   "author": "Seneca",
+   "translator": "Aubrey Stewart",
+   "translation_year": 1889,
+   "translation_note": "Bohn's Classical Library (George Bell & Sons, London, 1889).",
+   "original_date": "",
+   "source": {
+    "type": "gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/64576",
+    "pg": 64576
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Translation published 1889; author d. AD 65",
+    "label": "Public domain"
+   },
+   "collections": [
+    "stoics"
+   ],
+   "harvard_volume": null,
+   "cards": 944,
+   "words": 144308,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "epictetus-discourses",
+   "title": "The Discourses of Epictetus",
+   "author": "Epictetus",
+   "translator": "George Long",
+   "translation_year": 1877,
+   "translation_note": "Long, The Discourses of Epictetus; with the Encheiridion and Fragments (1877).",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/The_Discourses_of_Epictetus;_with_the_Encheiridion_and_Fragments"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Translation published 1877; author d. c. AD 135",
+    "label": "Public domain"
+   },
+   "collections": [
+    "stoics"
+   ],
+   "harvard_volume": null,
+   "cards": 804,
+   "words": 117514,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "epictetus-enchiridion",
+   "title": "The Enchiridion (Manual)",
+   "author": "Epictetus",
+   "translator": "George Long",
+   "translation_year": 1877,
+   "translation_note": "From Long's Discourses of Epictetus; with the Encheiridion and Fragments (1877).",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/The_Discourses_of_Epictetus;_with_the_Encheiridion_and_Fragments"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Translation published 1877; author d. c. AD 135",
+    "label": "Public domain"
+   },
+   "collections": [
+    "stoics"
+   ],
+   "harvard_volume": null,
+   "cards": 69,
+   "words": 8154,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "cicero-on-duties",
+   "title": "On Duties (De Officiis)",
+   "author": "Cicero",
+   "translator": "Walter Miller",
+   "translation_year": 1913,
+   "translation_note": "Loeb Classical Library, 1913. The Gutenberg file is bilingual; only the English is used.",
+   "original_date": "",
+   "source": {
+    "type": "gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/47001",
+    "pg": 47001
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Translation published 1913; author d. 43 BC",
+    "label": "Public domain"
+   },
+   "collections": [
+    "stoics",
+    "history"
+   ],
+   "harvard_volume": null,
+   "cards": 431,
+   "words": 58223,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "leadership",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  }
+ ],
+ "themes": [
+  "death",
+  "anger",
+  "duty",
+  "control",
+  "time",
+  "friendship",
+  "adversity",
+  "virtue",
+  "nature",
+  "leadership",
+  "war",
+  "character",
+  "empire",
+  "fear",
+  "wealth",
+  "soul",
+  "god",
+  "philosophy"
+ ],
+ "harvard_classics": {
+  "note": "Each volume links to a scan of the 1909–10 printing. Works marked \"In library\" are built as cards from a Project Gutenberg text whose translator was checked. Others list the best source found so far.",
+  "volumes": [
+   {
+    "volume": 1,
+    "title": "Franklin, Woolman, Penn",
+    "contents": [
+     {
+      "title": "His Autobiography",
+      "author": "Benjamin Franklin",
+      "pg": 148,
+      "verified": true,
+      "work_id": "franklin-autobiography",
+      "note": "PG #148 is transcribed from the Harvard Classics edition itself",
+      "source": "https://www.gutenberg.org/ebooks/148",
+      "source_label": "Project Gutenberg #148 (translator checked)"
+     },
+     {
+      "title": "The Journal of John Woolman",
+      "author": "John Woolman",
+      "pg": 37311,
+      "flag": "PG edition (Everyman, 1910) — not checked against HC text",
+      "source": "https://www.gutenberg.org/ebooks/37311",
+      "source_label": "Project Gutenberg #37311"
+     },
+     {
+      "title": "Fruits of Solitude",
+      "author": "William Penn",
+      "flag": "No separate Gutenberg text found — use the scan",
+      "source": "https://archive.org/details/harvardclassics01elio",
+      "source_label": "Scan of the 1909–10 volume"
+     }
+    ],
+    "scan": "harvardclassics01elio"
+   },
+   {
+    "volume": 2,
+    "title": "Plato, Epictetus, Marcus Aurelius",
+    "contents": [
+     {
+      "title": "The Apology of Socrates",
+      "author": "Plato",
+      "translator": "Benjamin Jowett",
+      "translation_year": 1871,
+      "pg": 1656,
+      "verified": true,
+      "work_id": "plato-apology",
+      "source": "https://www.gutenberg.org/ebooks/1656",
+      "source_label": "Project Gutenberg #1656 (translator checked)"
+     },
+     {
+      "title": "Crito",
+      "author": "Plato",
+      "translator": "Benjamin Jowett",
+      "translation_year": 1871,
+      "pg": 1657,
+      "verified": true,
+      "work_id": "plato-crito",
+      "source": "https://www.gutenberg.org/ebooks/1657",
+      "source_label": "Project Gutenberg #1657 (translator checked)"
+     },
+     {
+      "title": "Phaedo",
+      "author": "Plato",
+      "translator": "Benjamin Jowett",
+      "translation_year": 1871,
+      "pg": 1658,
+      "verified": true,
+      "work_id": "plato-phaedo",
+      "source": "https://www.gutenberg.org/ebooks/1658",
+      "source_label": "Project Gutenberg #1658 (translator checked)"
+     },
+     {
+      "title": "The Golden Sayings of Epictetus",
+      "author": "Epictetus",
+      "translator": "Hastings Crossley",
+      "translation_year": 1903,
+      "pg": 871,
+      "verified": true,
+      "work_id": "epictetus-golden-sayings",
+      "source": "https://www.gutenberg.org/ebooks/871",
+      "source_label": "Project Gutenberg #871 (translator checked)"
+     },
+     {
+      "title": "The Meditations of Marcus Aurelius",
+      "author": "Marcus Aurelius",
+      "translator": "George Long",
+      "translation_year": 1862,
+      "pg": 15877,
+      "verified": true,
+      "work_id": "marcus-aurelius-meditations",
+      "source": "https://www.gutenberg.org/ebooks/15877",
+      "source_label": "Project Gutenberg #15877 (translator checked)"
+     }
+    ],
+    "scan": "harvardclassics002elio"
+   },
+   {
+    "volume": 3,
+    "title": "Bacon, Milton's Prose, Browne",
+    "contents": [
+     {
+      "title": "Essays, Civil and Moral",
+      "author": "Francis Bacon",
+      "pg": 575,
+      "work_id": "bacon-essays",
+      "source": "https://www.gutenberg.org/ebooks/575",
+      "source_label": "Project Gutenberg #575"
+     },
+     {
+      "title": "The New Atlantis",
+      "author": "Francis Bacon",
+      "pg": 2434,
+      "source": "https://www.gutenberg.org/ebooks/2434",
+      "source_label": "Project Gutenberg #2434",
+      "planned_id": "bacon-new-atlantis"
+     },
+     {
+      "title": "Areopagitica",
+      "author": "John Milton",
+      "pg": 608,
+      "work_id": "milton-areopagitica",
+      "source": "https://www.gutenberg.org/ebooks/608",
+      "source_label": "Project Gutenberg #608"
+     },
+     {
+      "title": "Of Education",
+      "author": "John Milton",
+      "flag": "No separate Gutenberg text found — use the scan",
+      "source": "https://archive.org/details/harvardclassics03eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     },
+     {
+      "title": "Religio Medici",
+      "author": "Sir Thomas Browne",
+      "pg": 586,
+      "work_id": "browne-religio-medici",
+      "source": "https://www.gutenberg.org/ebooks/586",
+      "source_label": "Project Gutenberg #586"
+     }
+    ],
+    "scan": "harvardclassics03eliouoft"
+   },
+   {
+    "volume": 4,
+    "title": "The Complete Poems in English of John Milton",
+    "contents": [
+     {
+      "title": "Complete Poems",
+      "author": "John Milton",
+      "pg": 1745,
+      "flag": "Verse — not yet split into cards",
+      "source": "https://www.gutenberg.org/ebooks/1745",
+      "source_label": "Project Gutenberg #1745"
+     }
+    ],
+    "scan": "harvardclassics04eliouoft"
+   },
+   {
+    "volume": 5,
+    "title": "Essays and English Traits",
+    "contents": [
+     {
+      "title": "Essays, First Series",
+      "author": "Ralph Waldo Emerson",
+      "pg": 2944,
+      "work_id": "emerson-essays-1",
+      "source": "https://www.gutenberg.org/ebooks/2944",
+      "source_label": "Project Gutenberg #2944"
+     },
+     {
+      "title": "Essays, Second Series",
+      "author": "Ralph Waldo Emerson",
+      "pg": 2945,
+      "source": "https://www.gutenberg.org/ebooks/2945",
+      "source_label": "Project Gutenberg #2945",
+      "planned_id": "emerson-essays-2"
+     },
+     {
+      "title": "English Traits",
+      "author": "Ralph Waldo Emerson",
+      "pg": 39862,
+      "source": "https://www.gutenberg.org/ebooks/39862",
+      "source_label": "Project Gutenberg #39862"
+     }
+    ],
+    "scan": "harvardclassics05eliouoft"
+   },
+   {
+    "volume": 6,
+    "title": "Poems and Songs of Robert Burns",
+    "contents": [
+     {
+      "title": "Poems and Songs",
+      "author": "Robert Burns",
+      "pg": 1279,
+      "flag": "Verse — not yet split into cards",
+      "source": "https://www.gutenberg.org/ebooks/1279",
+      "source_label": "Project Gutenberg #1279"
+     }
+    ],
+    "scan": "harvardclassics06eliouoft"
+   },
+   {
+    "volume": 7,
+    "title": "Confessions of St. Augustine; The Imitation of Christ",
+    "contents": [
+     {
+      "title": "The Confessions",
+      "author": "Saint Augustine",
+      "translator": "Edward B. Pusey",
+      "translation_year": 1838,
+      "pg": 3296,
+      "work_id": "augustine-confessions",
+      "source": "https://www.gutenberg.org/ebooks/3296",
+      "source_label": "Project Gutenberg #3296"
+     },
+     {
+      "title": "The Imitation of Christ",
+      "author": "Thomas à Kempis",
+      "translator": "William Benham",
+      "pg": 1653,
+      "flag": "HC uses Benham's translation; PG #1653 translator not verified",
+      "source": "https://www.gutenberg.org/ebooks/1653",
+      "source_label": "Project Gutenberg #1653"
+     }
+    ],
+    "scan": "harvardclassics07eliouoft"
+   },
+   {
+    "volume": 8,
+    "title": "Nine Greek Dramas",
+    "contents": [
+     {
+      "title": "Agamemnon; The Libation-Bearers; The Furies; Prometheus Bound",
+      "author": "Aeschylus",
+      "translator": "E. D. A. Morshead",
+      "flag": "Use scan; Gutenberg versions found are other translators",
+      "source": "https://archive.org/details/harvardclassics08eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     },
+     {
+      "title": "Oedipus the King; Antigone",
+      "author": "Sophocles",
+      "translator": "E. H. Plumptre",
+      "flag": "Use scan; PG #31 is a different translation (Storr, 1912)",
+      "source": "https://archive.org/details/harvardclassics08eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     },
+     {
+      "title": "Hippolytus; The Bacchae",
+      "author": "Euripides",
+      "translator": "Gilbert Murray",
+      "translation_year": 1902,
+      "pg": 8418,
+      "source": "https://www.gutenberg.org/ebooks/8418",
+      "source_label": "Project Gutenberg #8418"
+     },
+     {
+      "title": "The Frogs",
+      "author": "Aristophanes",
+      "translator": "B. B. Rogers",
+      "pg": 7998,
+      "flag": "Translator of PG #7998 not verified",
+      "source": "https://www.gutenberg.org/ebooks/7998",
+      "source_label": "Project Gutenberg #7998"
+     }
+    ],
+    "scan": "harvardclassics08eliouoft"
+   },
+   {
+    "volume": 9,
+    "title": "Letters and Treatises of Cicero and Pliny",
+    "contents": [
+     {
+      "title": "On Friendship; On Old Age",
+      "author": "Cicero",
+      "translator": "E. S. Shuckburgh",
+      "pg": 2808,
+      "verified": true,
+      "work_id": "cicero-friendship-old-age",
+      "source": "https://www.gutenberg.org/ebooks/2808",
+      "source_label": "Project Gutenberg #2808 (translator checked)"
+     },
+     {
+      "title": "Letters of Cicero",
+      "author": "Cicero",
+      "translator": "E. S. Shuckburgh",
+      "pg": 2812,
+      "flag": "Selection differs from HC",
+      "source": "https://www.gutenberg.org/ebooks/2812",
+      "source_label": "Project Gutenberg #2812"
+     },
+     {
+      "title": "Letters of Pliny the Younger",
+      "author": "Pliny the Younger",
+      "translator": "William Melmoth, rev. F. C. T. Bosanquet",
+      "pg": 2811,
+      "source": "https://www.gutenberg.org/ebooks/2811",
+      "source_label": "Project Gutenberg #2811"
+     }
+    ],
+    "scan": "harvardclassics09eliouoft"
+   },
+   {
+    "volume": 10,
+    "title": "Wealth of Nations",
+    "contents": [
+     {
+      "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "author": "Adam Smith",
+      "pg": 3300,
+      "source": "https://www.gutenberg.org/ebooks/3300",
+      "source_label": "Project Gutenberg #3300"
+     }
+    ],
+    "scan": "harvardclassics10eliouoft"
+   },
+   {
+    "volume": 11,
+    "title": "The Origin of Species",
+    "contents": [
+     {
+      "title": "On the Origin of Species",
+      "author": "Charles Darwin",
+      "pg": 2009,
+      "flag": "PG #2009 is the 6th edition (1872); confirm against HC printing",
+      "source": "https://www.gutenberg.org/ebooks/2009",
+      "source_label": "Project Gutenberg #2009"
+     }
+    ],
+    "scan": "harvardclassics11eliouoft"
+   },
+   {
+    "volume": 12,
+    "title": "Plutarch's Lives",
+    "contents": [
+     {
+      "title": "Lives (Themistocles, Pericles, Aristides, Alcibiades, Coriolanus, Demosthenes, Cicero, Caesar, Antony)",
+      "author": "Plutarch",
+      "translator": "John Dryden, rev. Arthur Hugh Clough",
+      "pg": 674,
+      "work_id": "plutarch-lives",
+      "note": "Full Dryden/Clough Lives — the HC selection is a subset",
+      "source": "https://www.gutenberg.org/ebooks/674",
+      "source_label": "Project Gutenberg #674"
+     }
+    ],
+    "scan": "harvardclassics12eliouoft"
+   },
+   {
+    "volume": 13,
+    "title": "Aeneid",
+    "contents": [
+     {
+      "title": "The Aeneid",
+      "author": "Virgil",
+      "translator": "John Dryden",
+      "translation_year": 1697,
+      "pg": 228,
+      "flag": "Verse — not yet split into cards; translator of PG #228 not verified",
+      "source": "https://www.gutenberg.org/ebooks/228",
+      "source_label": "Project Gutenberg #228"
+     }
+    ],
+    "scan": "harvardclassics13eliouoft"
+   },
+   {
+    "volume": 14,
+    "title": "Don Quixote, Part 1",
+    "contents": [
+     {
+      "title": "Don Quixote, Part I",
+      "author": "Miguel de Cervantes",
+      "translator": "Thomas Shelton",
+      "translation_year": 1612,
+      "flag": "HC uses Shelton; Gutenberg has Ormsby (#996) and Jarvis — use the scan for Shelton",
+      "source": "https://archive.org/details/harvardclassics14eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     }
+    ],
+    "scan": "harvardclassics14eliouoft"
+   },
+   {
+    "volume": 15,
+    "title": "The Pilgrim's Progress; Lives of Donne and Herbert",
+    "contents": [
+     {
+      "title": "The Pilgrim's Progress",
+      "author": "John Bunyan",
+      "pg": 131,
+      "source": "https://www.gutenberg.org/ebooks/131",
+      "source_label": "Project Gutenberg #131"
+     },
+     {
+      "title": "Lives of John Donne and George Herbert",
+      "author": "Izaak Walton",
+      "pg": 13139,
+      "source": "https://www.gutenberg.org/ebooks/13139",
+      "source_label": "Project Gutenberg #13139"
+     }
+    ],
+    "scan": "harvardclassics15eliouoft"
+   },
+   {
+    "volume": 16,
+    "title": "Stories from the Thousand and One Nights",
+    "contents": [
+     {
+      "title": "The Thousand and One Nights (selection)",
+      "translator": "Edward William Lane, rev. Stanley Lane-Poole",
+      "pg": 34206,
+      "flag": "PG #34206 is Vol. I of Lane; HC is a selection",
+      "source": "https://www.gutenberg.org/ebooks/34206",
+      "source_label": "Project Gutenberg #34206"
+     }
+    ],
+    "scan": "harvardclassics16eliouoft"
+   },
+   {
+    "volume": 17,
+    "title": "Folk-Lore and Fable",
+    "contents": [
+     {
+      "title": "Fables",
+      "author": "Aesop",
+      "translator": "George Fyler Townsend",
+      "pg": 21,
+      "source": "https://www.gutenberg.org/ebooks/21",
+      "source_label": "Project Gutenberg #21"
+     },
+     {
+      "title": "Household Tales",
+      "author": "Jacob and Wilhelm Grimm",
+      "flag": "HC translation not matched on Gutenberg — use the scan",
+      "source": "https://archive.org/details/harvardclassics17eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     },
+     {
+      "title": "Tales",
+      "author": "Hans Christian Andersen",
+      "flag": "HC translation not matched on Gutenberg — use the scan",
+      "source": "https://archive.org/details/harvardclassics17eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     }
+    ],
+    "scan": "harvardclassics17eliouoft"
+   },
+   {
+    "volume": 18,
+    "title": "Modern English Drama",
+    "contents": [
+     {
+      "title": "All for Love",
+      "author": "John Dryden",
+      "pg": 2062,
+      "source": "https://www.gutenberg.org/ebooks/2062",
+      "source_label": "Project Gutenberg #2062"
+     },
+     {
+      "title": "The School for Scandal",
+      "author": "Richard Brinsley Sheridan",
+      "pg": 1929,
+      "source": "https://www.gutenberg.org/ebooks/1929",
+      "source_label": "Project Gutenberg #1929"
+     },
+     {
+      "title": "She Stoops to Conquer",
+      "author": "Oliver Goldsmith",
+      "pg": 383,
+      "source": "https://www.gutenberg.org/ebooks/383",
+      "source_label": "Project Gutenberg #383"
+     },
+     {
+      "title": "The Cenci",
+      "author": "Percy Bysshe Shelley",
+      "flag": "Use scan or Shelley's collected works",
+      "source": "https://archive.org/details/harvardclassics18eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     },
+     {
+      "title": "A Blot in the 'Scutcheon",
+      "author": "Robert Browning",
+      "pg": 2880,
+      "source": "https://www.gutenberg.org/ebooks/2880",
+      "source_label": "Project Gutenberg #2880"
+     },
+     {
+      "title": "Manfred",
+      "author": "Lord Byron",
+      "flag": "Use scan or Byron's collected works",
+      "source": "https://archive.org/details/harvardclassics18eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     }
+    ],
+    "scan": "harvardclassics18eliouoft"
+   },
+   {
+    "volume": 19,
+    "title": "Faust, Egmont, etc.; Doctor Faustus",
+    "contents": [
+     {
+      "title": "Faust, Part I",
+      "author": "Goethe",
+      "translator": "Anna Swanwick",
+      "flag": "Translator of Gutenberg Fausts not verified — use the scan",
+      "source": "https://archive.org/details/harvardclassics19eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     },
+     {
+      "title": "Egmont",
+      "author": "Goethe",
+      "translator": "Anna Swanwick",
+      "pg": 1945,
+      "flag": "Translator not verified",
+      "source": "https://www.gutenberg.org/ebooks/1945",
+      "source_label": "Project Gutenberg #1945"
+     },
+     {
+      "title": "Doctor Faustus",
+      "author": "Christopher Marlowe",
+      "pg": 779,
+      "source": "https://www.gutenberg.org/ebooks/779",
+      "source_label": "Project Gutenberg #779"
+     }
+    ],
+    "scan": "harvardclassics19eliouoft"
+   },
+   {
+    "volume": 20,
+    "title": "The Divine Comedy",
+    "contents": [
+     {
+      "title": "The Divine Comedy",
+      "author": "Dante Alighieri",
+      "translator": "Henry Wadsworth Longfellow",
+      "translation_year": 1867,
+      "pg": 1001,
+      "note": "Inferno #1001, Purgatorio #1002, Paradiso #1003",
+      "flag": "Verse — not yet split into cards",
+      "source": "https://www.gutenberg.org/ebooks/1001",
+      "source_label": "Project Gutenberg #1001"
+     }
+    ],
+    "scan": "harvardclassics20eliouoft"
+   },
+   {
+    "volume": 21,
+    "title": "I Promessi Sposi",
+    "contents": [
+     {
+      "title": "The Betrothed",
+      "author": "Alessandro Manzoni",
+      "pg": 35155,
+      "flag": "Translator not verified against HC",
+      "source": "https://www.gutenberg.org/ebooks/35155",
+      "source_label": "Project Gutenberg #35155"
+     }
+    ],
+    "scan": "harvardclassics021elio"
+   },
+   {
+    "volume": 22,
+    "title": "The Odyssey of Homer",
+    "contents": [
+     {
+      "title": "The Odyssey",
+      "author": "Homer",
+      "translator": "S. H. Butcher and Andrew Lang",
+      "translation_year": 1879,
+      "pg": 1728,
+      "source": "https://www.gutenberg.org/ebooks/1728",
+      "source_label": "Project Gutenberg #1728",
+      "planned_id": "homer-odyssey"
+     }
+    ],
+    "scan": "hravardclassics22eliouoft"
+   },
+   {
+    "volume": 23,
+    "title": "Two Years Before the Mast",
+    "contents": [
+     {
+      "title": "Two Years Before the Mast",
+      "author": "Richard Henry Dana Jr.",
+      "pg": 2055,
+      "source": "https://www.gutenberg.org/ebooks/2055",
+      "source_label": "Project Gutenberg #2055"
+     }
+    ],
+    "scan": "harvardclassics23eliouoft"
+   },
+   {
+    "volume": 24,
+    "title": "On Taste, On the Sublime and Beautiful, Reflections on the French Revolution, A Letter to a Noble Lord",
+    "contents": [
+     {
+      "title": "Burke's essays and Reflections",
+      "author": "Edmund Burke",
+      "flag": "Gutenberg editions not matched — use the scan",
+      "source": "https://archive.org/details/harvardclassics24eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     }
+    ],
+    "scan": "harvardclassics24eliouoft"
+   },
+   {
+    "volume": 25,
+    "title": "Autobiography and Essay on Liberty (Mill); Characteristics, Inaugural Address, Essay on Scott (Carlyle)",
+    "contents": [
+     {
+      "title": "Autobiography",
+      "author": "John Stuart Mill",
+      "pg": 10378,
+      "source": "https://www.gutenberg.org/ebooks/10378",
+      "source_label": "Project Gutenberg #10378"
+     },
+     {
+      "title": "On Liberty",
+      "author": "John Stuart Mill",
+      "pg": 34901,
+      "source": "https://www.gutenberg.org/ebooks/34901",
+      "source_label": "Project Gutenberg #34901"
+     },
+     {
+      "title": "Characteristics; Inaugural Address; Essay on Scott",
+      "author": "Thomas Carlyle",
+      "flag": "Use the scan",
+      "source": "https://archive.org/details/harvardclassics25eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     }
+    ],
+    "scan": "harvardclassics25eliouoft"
+   },
+   {
+    "volume": 26,
+    "title": "Continental Drama",
+    "contents": [
+     {
+      "title": "Life Is a Dream",
+      "author": "Calderón",
+      "translator": "Denis Florence MacCarthy",
+      "pg": 6363,
+      "source": "https://www.gutenberg.org/ebooks/6363",
+      "source_label": "Project Gutenberg #6363"
+     },
+     {
+      "title": "Polyeucte",
+      "author": "Corneille",
+      "pg": 2543,
+      "source": "https://www.gutenberg.org/ebooks/2543",
+      "source_label": "Project Gutenberg #2543"
+     },
+     {
+      "title": "Phaedra",
+      "author": "Racine",
+      "translator": "Robert Bruce Boswell",
+      "pg": 1977,
+      "source": "https://www.gutenberg.org/ebooks/1977",
+      "source_label": "Project Gutenberg #1977"
+     },
+     {
+      "title": "Tartuffe",
+      "author": "Molière",
+      "translator": "Curtis Hidden Page",
+      "flag": "PG #28488 translator not verified",
+      "source": "https://archive.org/details/harvardclassics26eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     },
+     {
+      "title": "Minna von Barnhelm",
+      "author": "Lessing",
+      "translator": "Ernest Bell",
+      "pg": 2663,
+      "source": "https://www.gutenberg.org/ebooks/2663",
+      "source_label": "Project Gutenberg #2663"
+     },
+     {
+      "title": "William Tell",
+      "author": "Schiller",
+      "translator": "Theodore Martin",
+      "flag": "Not found on Gutenberg — use the scan",
+      "source": "https://archive.org/details/harvardclassics26eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     }
+    ],
+    "scan": "harvardclassics26eliouoft"
+   },
+   {
+    "volume": 27,
+    "title": "English Essays: Sidney to Macaulay",
+    "contents": [
+     {
+      "title": "Anthology (Sidney, Ben Jonson, Cowley, Dryden, Swift, Addison, Steele, Johnson, Hume, Burke, Lamb, Hazlitt, Shelley, De Quincey, Carlyle, Macaulay…)",
+      "flag": "Anthology — use the scan",
+      "source": "https://archive.org/details/harvardclassics27eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     }
+    ],
+    "scan": "harvardclassics27eliouoft"
+   },
+   {
+    "volume": 28,
+    "title": "Essays: English and American",
+    "contents": [
+     {
+      "title": "Essays English and American (Thackeray, Ruskin, Arnold, Bagehot, Huxley, Emerson, Lowell, Poe…)",
+      "pg": 21962,
+      "note": "PG #21962 is the Harvard Classics Vol. 28 itself",
+      "source": "https://www.gutenberg.org/ebooks/21962",
+      "source_label": "Project Gutenberg #21962"
+     }
+    ],
+    "scan": "harvardclassics28eliouoft"
+   },
+   {
+    "volume": 29,
+    "title": "The Voyage of the Beagle",
+    "contents": [
+     {
+      "title": "The Voyage of the Beagle",
+      "author": "Charles Darwin",
+      "pg": 944,
+      "source": "https://www.gutenberg.org/ebooks/944",
+      "source_label": "Project Gutenberg #944"
+     }
+    ],
+    "scan": "harvardclassics29eliouoft"
+   },
+   {
+    "volume": 30,
+    "title": "Scientific Papers (Physics, Chemistry, Astronomy, Geology)",
+    "contents": [
+     {
+      "title": "Faraday, Helmholtz, Kelvin, Newcomb, Geikie",
+      "flag": "Anthology — use the scan",
+      "source": "https://archive.org/details/harvardclassics30eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     }
+    ],
+    "scan": "harvardclassics30eliouoft"
+   },
+   {
+    "volume": 31,
+    "title": "The Autobiography of Benvenuto Cellini",
+    "contents": [
+     {
+      "title": "Autobiography",
+      "author": "Benvenuto Cellini",
+      "translator": "John Addington Symonds",
+      "translation_year": 1888,
+      "pg": 4028,
+      "source": "https://www.gutenberg.org/ebooks/4028",
+      "source_label": "Project Gutenberg #4028"
+     }
+    ],
+    "scan": "harvardclassics31eliouoft"
+   },
+   {
+    "volume": 32,
+    "title": "Literary and Philosophical Essays (French, German, Italian)",
+    "contents": [
+     {
+      "title": "Montaigne, Sainte-Beuve, Renan, Lessing, Schiller, Kant, Mazzini",
+      "flag": "Anthology — use the scan",
+      "source": "https://archive.org/details/harvardclassics32eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     }
+    ],
+    "scan": "harvardclassics32eliouoft"
+   },
+   {
+    "volume": 33,
+    "title": "Voyages and Travels: Ancient and Modern",
+    "contents": [
+     {
+      "title": "Herodotus (Egypt, Scythia), Tacitus (Germany), Drake, Raleigh, Vespucci…",
+      "flag": "Anthology — use the scan",
+      "source": "https://archive.org/details/harvardclasssics33eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     }
+    ],
+    "scan": "harvardclasssics33eliouoft"
+   },
+   {
+    "volume": 34,
+    "title": "French and English Philosophers",
+    "contents": [
+     {
+      "title": "Discourse on Method",
+      "author": "René Descartes",
+      "translator": "John Veitch",
+      "pg": 59,
+      "source": "https://www.gutenberg.org/ebooks/59",
+      "source_label": "Project Gutenberg #59"
+     },
+     {
+      "title": "Letters on the English",
+      "author": "Voltaire",
+      "flag": "Use the scan",
+      "source": "https://archive.org/details/frenchandenglish00unknuoft",
+      "source_label": "Scan of the 1909–10 volume"
+     },
+     {
+      "title": "On the Inequality among Mankind; Profession of Faith of a Savoyard Vicar",
+      "author": "Jean-Jacques Rousseau",
+      "flag": "Use the scan",
+      "source": "https://archive.org/details/frenchandenglish00unknuoft",
+      "source_label": "Scan of the 1909–10 volume"
+     },
+     {
+      "title": "Of Man, Being the First Part of Leviathan",
+      "author": "Thomas Hobbes",
+      "pg": 3207,
+      "source": "https://www.gutenberg.org/ebooks/3207",
+      "source_label": "Project Gutenberg #3207"
+     }
+    ],
+    "scan": "frenchandenglish00unknuoft"
+   },
+   {
+    "volume": 35,
+    "title": "Chronicle and Romance (Froissart, Malory, Holinshed)",
+    "contents": [
+     {
+      "title": "Chronicle and Romance",
+      "pg": 13674,
+      "note": "PG #13674 is the Harvard Classics Vol. 35 itself",
+      "source": "https://www.gutenberg.org/ebooks/13674",
+      "source_label": "Project Gutenberg #13674"
+     }
+    ],
+    "scan": "harvardclassics35eliouoft"
+   },
+   {
+    "volume": 36,
+    "title": "Machiavelli, More, Luther",
+    "contents": [
+     {
+      "title": "The Prince",
+      "author": "Niccolò Machiavelli",
+      "translator": "N. H. Thomson",
+      "flag": "PG #1232 is Marriott's translation (1908), not HC's Thomson",
+      "source": "https://archive.org/details/harvardclassics36eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     },
+     {
+      "title": "Life of Sir Thomas More",
+      "author": "William Roper",
+      "flag": "Use the scan",
+      "source": "https://archive.org/details/harvardclassics36eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     },
+     {
+      "title": "Utopia",
+      "author": "Thomas More",
+      "pg": 2130,
+      "source": "https://www.gutenberg.org/ebooks/2130",
+      "source_label": "Project Gutenberg #2130"
+     },
+     {
+      "title": "Ninety-Five Theses; Address to the German Nobility; Concerning Christian Liberty",
+      "author": "Martin Luther",
+      "flag": "Use the scan",
+      "source": "https://archive.org/details/harvardclassics36eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     }
+    ],
+    "scan": "harvardclassics36eliouoft"
+   },
+   {
+    "volume": 37,
+    "title": "Locke, Berkeley, Hume",
+    "contents": [
+     {
+      "title": "Some Thoughts Concerning Education",
+      "author": "John Locke",
+      "flag": "Use the scan",
+      "source": "https://archive.org/details/harvardclassics37eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     },
+     {
+      "title": "Three Dialogues between Hylas and Philonous",
+      "author": "George Berkeley",
+      "pg": 4724,
+      "source": "https://www.gutenberg.org/ebooks/4724",
+      "source_label": "Project Gutenberg #4724"
+     },
+     {
+      "title": "An Enquiry Concerning Human Understanding",
+      "author": "David Hume",
+      "pg": 9662,
+      "source": "https://www.gutenberg.org/ebooks/9662",
+      "source_label": "Project Gutenberg #9662"
+     }
+    ],
+    "scan": "harvardclassics37eliouoft"
+   },
+   {
+    "volume": 38,
+    "title": "Scientific Papers (Physiology, Medicine, Surgery, Geology)",
+    "contents": [
+     {
+      "title": "Harvey, Jenner, Lister, Pasteur, Holmes, Lyell…",
+      "pg": 5694,
+      "note": "PG #5694 is the Harvard Classics Vol. 38 itself",
+      "source": "https://www.gutenberg.org/ebooks/5694",
+      "source_label": "Project Gutenberg #5694"
+     }
+    ],
+    "scan": "harvardclassics38eliouoft"
+   },
+   {
+    "volume": 39,
+    "title": "Prefaces and Prologues to Famous Books",
+    "contents": [
+     {
+      "title": "Anthology",
+      "flag": "Use the scan",
+      "source": "https://archive.org/details/harvardclassics39eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     }
+    ],
+    "scan": "harvardclassics39eliouoft"
+   },
+   {
+    "volume": 40,
+    "title": "English Poetry I: Chaucer to Gray",
+    "contents": [
+     {
+      "title": "Anthology",
+      "flag": "Verse anthology — use the scan",
+      "source": "https://archive.org/details/harvardclassics40eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     }
+    ],
+    "scan": "harvardclassics40eliouoft"
+   },
+   {
+    "volume": 41,
+    "title": "English Poetry II: Collins to Fitzgerald",
+    "contents": [
+     {
+      "title": "Anthology",
+      "flag": "Verse anthology — use the scan",
+      "source": "https://archive.org/details/harvardclassics41eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     }
+    ],
+    "scan": "harvardclassics41eliouoft"
+   },
+   {
+    "volume": 42,
+    "title": "English Poetry III: Tennyson to Whitman",
+    "contents": [
+     {
+      "title": "Anthology",
+      "flag": "Verse anthology — use the scan",
+      "source": "https://archive.org/details/harvardclassics42eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     }
+    ],
+    "scan": "harvardclassics42eliouoft"
+   },
+   {
+    "volume": 43,
+    "title": "American Historical Documents, 1000-1904",
+    "contents": [
+     {
+      "title": "Anthology (Declaration of Independence, Constitution, Washington's Farewell, Lincoln's addresses…)",
+      "flag": "Use the scan",
+      "source": "https://archive.org/details/harvardclassics43eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     }
+    ],
+    "scan": "harvardclassics43eliouoft"
+   },
+   {
+    "volume": 44,
+    "title": "Sacred Writings, Volume 1",
+    "contents": [
+     {
+      "title": "Confucian (Analects), Hebrew (Job, Psalms, Ecclesiastes), Christian (Luke, Acts)",
+      "flag": "Use the scan",
+      "source": "https://archive.org/details/harvardclassics44eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     }
+    ],
+    "scan": "harvardclassics44eliouoft"
+   },
+   {
+    "volume": 45,
+    "title": "Sacred Writings, Volume 2",
+    "contents": [
+     {
+      "title": "Christian (Corinthians, hymns), Buddhist, Hindu (Bhagavad-Gita, Arnold), Mohammedan (Koran selections)",
+      "flag": "Use the scan",
+      "source": "https://archive.org/details/harvardclassics45eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     }
+    ],
+    "scan": "harvardclassics45eliouoft"
+   },
+   {
+    "volume": 46,
+    "title": "Elizabethan Drama I",
+    "contents": [
+     {
+      "title": "Marlowe's Edward II; Shakespeare's Hamlet, King Lear, Macbeth, The Tempest",
+      "flag": "Use the scan",
+      "source": "https://archive.org/details/harvardclassics46eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     }
+    ],
+    "scan": "harvardclassics46eliouoft"
+   },
+   {
+    "volume": 47,
+    "title": "Elizabethan Drama II",
+    "contents": [
+     {
+      "title": "Dekker, Jonson, Beaumont & Fletcher, Webster, Massinger",
+      "flag": "Use the scan",
+      "source": "https://archive.org/details/harvardclassics47eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     }
+    ],
+    "scan": "harvardclassics47eliouoft"
+   },
+   {
+    "volume": 48,
+    "title": "Thoughts and Minor Works (Pascal)",
+    "contents": [
+     {
+      "title": "Thoughts; Minor Works",
+      "author": "Blaise Pascal",
+      "translator": "W. F. Trotter",
+      "flag": "Gutenberg Trotter edition not verified yet",
+      "source": "https://archive.org/details/harvardclassics48eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     }
+    ],
+    "scan": "harvardclassics48eliouoft"
+   },
+   {
+    "volume": 49,
+    "title": "Epic and Saga",
+    "contents": [
+     {
+      "title": "Beowulf; Song of Roland; Destruction of Dá Derga's Hostel; Story of the Volsungs; Story of the Volsungs and Niblungs",
+      "pg": 14019,
+      "note": "PG #14019 is the Harvard Classics Vol. 49 itself",
+      "source": "https://www.gutenberg.org/ebooks/14019",
+      "source_label": "Project Gutenberg #14019"
+     }
+    ],
+    "scan": "harvardclassics49eliouoft"
+   },
+   {
+    "volume": 50,
+    "title": "Introduction, Reader's Guide, Indexes",
+    "contents": [
+     {
+      "title": "Reader's guide and indexes (reference)",
+      "flag": "Reference volume — link only",
+      "source": "https://archive.org/details/harvardclassics50eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     }
+    ],
+    "scan": "harvardclassics50eliouoft"
+   },
+   {
+    "volume": 51,
+    "title": "Lectures",
+    "contents": [
+     {
+      "title": "Sixty lectures introducing the Shelf",
+      "flag": "Use the scan",
+      "source": "https://archive.org/details/harvardclassics51eliouoft",
+      "source_label": "Scan of the 1909–10 volume"
+     }
+    ],
+    "scan": "harvardclassics51eliouoft"
+   }
+  ]
+ }
+}

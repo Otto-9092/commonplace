@@ -1,0 +1,87 @@
+# Every work in the library. One entry = one book/text.
+# Required: id, title, author, translator (or "none (written in English)"), translation_year,
+#           source, rights, collections.
+# See README.md -> "Add a new book" for every field.
+#
+# rights.status: public_domain | cc (give rights.license e.g. "CC BY-SA 4.0") | link_only
+# US rule used here: published before 1930 = public domain. BOTH the original AND the
+# translation must qualify.
+
+defaults: &plato
+  author: Plato
+  translator: Benjamin Jowett
+  translation_year: 1871
+  translation_note: "Jowett's Dialogues of Plato, 1st ed. 1871 (3rd ed. 1892). Every edition is pre-1930."
+  rights: {status: public_domain, basis: "Translation first published 1871; author d. 347 BC"}
+  collections: [harvard]
+  harvard_volume: 2
+  mode: dialogue
+  footnotes: {indented_blocks: true}
+
+works:
+
+# ------------------------------------------------ Harvard Classics, Volume 2
+- id: plato-apology
+  <<: *plato
+  title: Apology
+  source: {type: gutenberg, id: 1656}
+  start: {regex: '^APOLOGY$', occurrence: 1}
+  mode: paragraphs
+  librivox: {id: 1268, map: fraction}   # Jowett; read by Fr. Richard Zeile
+
+- id: plato-crito
+  <<: *plato
+  title: Crito
+  source: {type: gutenberg, id: 1657}
+  start: {regex: '^SCENE:.*$', occurrence: 1}
+
+- id: plato-phaedo
+  <<: *plato
+  title: Phaedo
+  source: {type: gutenberg, id: 1658}
+  start: {regex: '^PLACE OF THE NARRATION.*$', occurrence: 1}
+  librivox: {id: 4421, map: fraction}   # Jowett; read by Bob Neufeld
+
+- id: epictetus-golden-sayings
+  title: The Golden Sayings of Epictetus
+  author: Epictetus
+  translator: Hastings Crossley
+  translation_year: 1903
+  translation_note: "Crossley, The Golden Sayings of Epictetus (Macmillan, 1903); reprinted in Harvard Classics vol. 2 (1909)."
+  rights: {status: public_domain, basis: "Translation published 1903; author d. c. AD 135"}
+  collections: [harvard, stoics]
+  harvard_volume: 2
+  source: {type: gutenberg, id: 871}
+  start: {regex: '^\s+The Hymn of Cleanthes$', occurrence: 1}   # last line of the (indented) contents list
+  mode: sections
+  section_regex: '^(?P<num>[IVXLC]+)$'
+  part_regex: '^\((APPENDIX [AB])\)$'
+  initial_part: "Golden Sayings"
+  heading_regex: '^(Fragments Attributed to Epictetus|The Hymn of Cleanthes)$'
+  librivox:
+    id: 1358            # Crossley; "Aphorisms 1 - 21" etc. = section numbers
+    map: numrange
+    parts_for_range: {"176-181": ["APPENDIX A", "APPENDIX B"]}
+
+- id: marcus-aurelius-meditations
+  title: The Meditations (Thoughts) of Marcus Aurelius
+  author: Marcus Aurelius
+  translator: George Long
+  translation_year: 1862
+  translation_note: "Long, The Thoughts of the Emperor M. Aurelius Antoninus (1862); this is the text in Harvard Classics vol. 2 (1909)."
+  rights: {status: public_domain, basis: "Translation published 1862; author d. AD 180"}
+  collections: [harvard, stoics]
+  harvard_volume: 2
+  source: {type: gutenberg, id: 15877}
+  start: {regex: '^MARCUS AURELIUS ANTONIUS\.$', occurrence: 1}  # skips Long's biography & essay
+  end: {regex: '^INDEXES\.$'}
+  mode: sections
+  part_regex: '^([IVX]+)\.$'
+  part_label: "Book {}"
+  section_regex: '^(?P<num>\d+)\.\s'
+  unnumbered_first: true
+  footnotes: {indented_blocks: true}
+  librivox:
+    id: 1095            # George Long translation ("Chapter 1" = Book I)
+    map: books
+    skip: ['^Introduction$', 'Antoninus$', 'Philosophy of']

@@ -1,0 +1,7 @@
+# Podcast RSS feeds (Tier B / C). Most of the time just paste a feed URL in the app's Listen tab.
+# Put a feed here ONLY if the app says "This feed's server blocks in-browser reading" —
+# then run `python pipeline/feeds.py` (or let the GitHub Action do it) and redeploy.
+# Example:
+# feeds:
+#   - url: https://example.com/podcast/feed.xml
+feeds: []

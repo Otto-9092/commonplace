@@ -1,0 +1,90 @@
+# The Stoics (featured collection). Marcus Aurelius and the Golden Sayings live in works.yaml (HC vol. 2).
+# Rule: before adding another Stoic author, confirm a translation published before 1930 exists.
+works:
+
+- id: seneca-letters
+  title: Moral Letters to Lucilius
+  author: Seneca
+  translator: Richard Mott Gummere
+  translation_year: 1917
+  translation_note: "Loeb Classical Library, 3 vols.: 1917 (Letters 1–65), 1920 (66–92), 1925 (93–124). All before 1930."
+  rights: {status: public_domain, basis: "Translation published 1917–1925 (before 1930); author d. AD 65"}
+  collections: [stoics]
+  source: {type: wikisource, page: "Moral letters to Lucilius", subpages: 'Letter_\d+$'}
+  section_regex: '^(?P<num>\d+)\.\s'
+  strip_inline_numbers: true
+  mode: sections
+  part_fix: {'^Letter (\d+)\.\s*(.*)$': 'Letter \1 · \2'}
+  librivox: {id: 14722, map: ordered, skip: ['^Introduction$']}      # Gummere, all 124 letters
+
+- id: seneca-dialogues
+  title: Minor Dialogues (incl. On the Shortness of Life, On Anger, On the Happy Life)
+  author: Seneca
+  translator: Aubrey Stewart
+  translation_year: 1889
+  translation_note: "Bohn's Classical Library (George Bell & Sons, London, 1889)."
+  rights: {status: public_domain, basis: "Translation published 1889; author d. AD 65"}
+  collections: [stoics]
+  source: {type: gutenberg, id: 64576}
+  start: {regex: '^THE FIRST BOOK OF THE DIALOGUES', occurrence: 1, keep: true}
+  end: {regex: '^THE END\.$'}
+  part_regex: '^THE \w+ BOOK OF THE DIALOGUES? OF L\. ANNAEUS SENECA,.*$'
+  part_title_next: true
+  section_regex: '^(?P<num>[IVXL]+)\.\s'
+  mode: sections
+  footnotes: {indented_blocks: true, margin_blocks: true, drop_regex: ['\{\d+\}']}
+  part_fix:
+    '^Why, When a Providence.*': 'Of Providence'
+    '^That the Wise Man Can Neither.*': 'On the Firmness of the Wise Man'
+    '^Of Consolation, Book 1$': 'Of Consolation, to Marcia'
+    '^Of Consolation, Book 2$': 'Of Consolation, to Helvia'
+    '^Of Consolation, Book 3$': 'Of Consolation, to Polybius'
+    '^Of a Happy Life$': 'Of the Happy Life'
+  librivox: {id: 18903, map: numbered_in_part, part: 'Of the Shortness of Life', note: 'This recording covers On the Shortness of Life only.'}
+
+
+- id: epictetus-discourses
+  title: The Discourses of Epictetus
+  author: Epictetus
+  translator: George Long
+  translation_year: 1877
+  translation_note: "Long, The Discourses of Epictetus; with the Encheiridion and Fragments (1877)."
+  rights: {status: public_domain, basis: "Translation published 1877; author d. c. AD 135"}
+  collections: [stoics]
+  source: {type: wikisource, page: "The Discourses of Epictetus; with the Encheiridion and Fragments", subpages: '^Book_\d/Chapter_\d+$'}
+  chapter_title: true
+  heading_titles: false
+  mode: paragraphs
+  librivox: {id: 16717, map: ordered, skip: ['Introduction and Preface']}   # Long, 95 chapters
+
+- id: epictetus-enchiridion
+  title: The Enchiridion (Manual)
+  author: Epictetus
+  translator: George Long
+  translation_year: 1877
+  translation_note: "From Long's Discourses of Epictetus; with the Encheiridion and Fragments (1877)."
+  rights: {status: public_domain, basis: "Translation published 1877; author d. c. AD 135"}
+  collections: [stoics]
+  source: {type: wikisource, page: "The Discourses of Epictetus; with the Encheiridion and Fragments", subpages: '^The_Encheiridion_or_Manual$'}
+  section_regex: '^(?P<num>[IVXL]+)\.$'
+  mode: sections
+  part_fix: {'^.*$': 'Enchiridion'}
+
+- id: cicero-on-duties
+  title: On Duties (De Officiis)
+  author: Cicero
+  translator: Walter Miller
+  translation_year: 1913
+  translation_note: "Loeb Classical Library, 1913. The Gutenberg file is bilingual; only the English is used."
+  rights: {status: public_domain, basis: "Translation published 1913; author d. 43 BC"}
+  collections: [stoics, history]
+  source: {type: gutenberg, id: 47001}
+  start: {regex: '^BOOK I$', occurrence: 1, keep: true}
+  end: {regex: '^INDEX$'}
+  english_only: true
+  part_regex: '^(BOOK [IVX]+)$'
+  section_regex: '^\*(?P<num>\d+)\*\s*(?:[IVXL]+\.\s+)?'
+  heading_regex: '^#([^#]{3,90})#$'
+  heading_titles: true   # the Loeb sidenotes make good card titles
+  mode: sections
+  librivox: {id: 9450, map: part_split, title_regex: 'Book\s+(?P<part>[IVX]+)', part_label: 'Book {}', roman: true}

@@ -1,0 +1,165 @@
+# History collection — classic history and statecraft, pre-1930 translations.
+# Themes for this collection: leadership, war, character, empire (see collections.yaml).
+works:
+
+- id: plutarch-lives
+  title: Plutarch's Lives
+  author: Plutarch
+  translator: "John Dryden, revised by Arthur Hugh Clough"
+  translation_year: 1864
+  translation_note: "Dryden's translation (1683–86), revised by Clough (1859–64). PG #674's header doesn't name the translator; identified from the text."
+  rights: {status: public_domain, basis: "Translation published 1683–1864; author d. c. AD 120"}
+  collections: [history, harvard]
+  harvard_volume: 12
+  source: {type: gutenberg, id: 674}
+  start: {regex: '^THESEUS$', occurrence: 2, keep: true}     # 1st = contents list
+  part_regex: '^([A-Z][A-Z .,''’-]{3,60})$'                  # each Life starts with the name in capitals
+  mode: paragraphs
+
+- id: herodotus-histories
+  title: The History of Herodotus
+  author: Herodotus
+  translator: George Rawlinson
+  translation_year: 1858
+  translation_note: "Rawlinson (1858–60); Wikisource transcribes the 1910 Everyman reprint."
+  rights: {status: public_domain, basis: "Translation published 1858–60; author d. c. 425 BC"}
+  collections: [history]
+  source: {type: wikisource, page: "The History of Herodotus (Rawlinson)", subpages: '^Book_\d$'}
+  section_regex: '^(?P<num>\d+)\.\s'
+  mode: sections
+
+- id: thucydides-war
+  title: History of the Peloponnesian War
+  author: Thucydides
+  translator: Richard Crawley
+  translation_year: 1874
+  rights: {status: public_domain, basis: "Translation published 1874; author d. c. 400 BC"}
+  collections: [history]
+  source: {type: gutenberg, id: 7142}
+  start: {regex: '^BOOK I$', occurrence: 1, keep: true}
+  end: {regex: '^THE END'}
+  part_regex: '^(CHAPTER [IVXL]+)$'
+  part_subtitle_next: true          # "CHAPTER I" + "The State of Greece from the earliest Times…"
+  mode: paragraphs
+
+- id: xenophon-memorabilia
+  title: The Memorabilia (Recollections of Socrates)
+  author: Xenophon
+  translator: H. G. Dakyns
+  translation_year: 1897
+  rights: {status: public_domain, basis: "Translation published 1897; author d. c. 354 BC"}
+  collections: [history]
+  source: {type: gutenberg, id: 1177}
+  start: {regex: '^BOOK I$', occurrence: 1, keep: true}
+  end: {regex: '^THE END'}
+  part_regex: '^(BOOK [IVX]+)$'
+  section_regex: '^(?P<num>[IVXL]+)$'
+  footnotes: {indented_blocks: true, margin_blocks: true, drop_regex: ['\s?\(\d+\)']}
+  mode: paragraphs
+
+- id: livy-rome-1-8
+  title: The History of Rome, Books 1–8
+  author: Livy
+  translator: "D. Spillan"
+  translation_year: 1853
+  translation_note: "Bohn's Classical Library, London, 1853 (title page: MDCCCLIII)."
+  rights: {status: public_domain, basis: "Translation published 1853; author d. AD 17"}
+  collections: [history]
+  source: {type: gutenberg, id: 19725}
+  start: {regex: '^BOOK I\.$', occurrence: 1, keep: true}
+  end: {regex: '^END OF VOL'}
+  part_regex: '^(BOOK [IVX]+)\.?$'
+  section_regex: '^(?:CHAPTER\s+)?(?P<num>\d+|I)\.(?:\s+|$)'   # "CHAPTER I." then numbered paragraphs "2. …"
+  mode: sections
+
+- id: tacitus-annals
+  title: The Annals
+  author: Tacitus
+  translator: Alfred John Church and William Jackson Brodribb
+  translation_year: 1876
+  translation_note: "Wikisource text is marked “based on” Church & Brodribb (1876) and isn't backed by a scan — see the rights report."
+  rights: {status: public_domain, basis: "Translation published 1876; author d. c. AD 120. Wikisource transcription not scan-verified."}
+  collections: [history]
+  source: {type: wikisource, page: "The Annals (Tacitus)", subpages: '^Book_\d+$'}
+  section_regex: '^(?P<num>\d+)$'
+  mode: sections
+  librivox:   # Church & Brodribb, in three LibriVox volumes (Books 1–3, 4–6, 11–16)
+  - {id: 2332, map: part_split, title_regex: 'Book\s+0?(?P<part>\d+)', part_label: 'Book {}'}
+  - {id: 1924, map: part_split, title_regex: 'Book\s+0?(?P<part>\d+)', part_label: 'Book {}'}
+  - {id: 2536, map: part_split, title_regex: 'Book\s+0?(?P<part>\d+)', part_label: 'Book {}'}
+
+- id: suetonius-caesars
+  title: The Lives of the Twelve Caesars
+  author: Suetonius
+  translator: "Alexander Thomson, revised by T. Forester"
+  translation_year: 1889
+  rights: {status: public_domain, basis: "Translation published 1796, revised 1889; author d. c. AD 122"}
+  collections: [history]
+  source: {type: gutenberg, id: 6400}
+  start: {regex: '^THE TWELVE CAESARS\.$', occurrence: 1}
+  end: {regex: '^LIVES OF EMINENT GRAMMARIANS'}          # keep the twelve Lives only
+  part_regex: '^([A-Z][A-Z .]{4,60})\.$'                  # "TIBERIUS NERO CAESAR."
+  part_fix: {'^Caius Julius Casar$': 'Caius Julius Caesar'}
+  mode: paragraphs
+
+- id: gibbon-decline-fall-1
+  title: The History of the Decline and Fall of the Roman Empire, Vol. 1
+  author: Edward Gibbon
+  translator: "none (written in English)"
+  translation_year: 1776
+  rights: {status: public_domain, basis: "Published 1776; author d. 1794"}
+  collections: [history]
+  source: {type: gutenberg, id: 731}
+  start: {regex: '^ {6}Chapter I: ', occurrence: 1, keep: true}   # skips contents & prefaces
+  part_regex: '^(Chapter [IVXL]+: .+?)\s*\.?\s*—\s*Part [IVX]+\.$'
+  footnotes:
+    indented_blocks: false
+    return_notes: {reset: '^ {6}Chapter [IVXL]+: '}   # "481 (return) [ note ]" blocks + bare ids in the text, per chapter
+  librivox: {id: 688, map: part_split, title_regex: 'Chapter (?P<part>[IVXL]+):', part_label: 'Chapter {}', roman: true, skip: ['Introduction and Prefaces']}
+  mode: paragraphs
+
+- id: franklin-autobiography
+  title: Autobiography
+  author: Benjamin Franklin
+  translator: "none (written in English)"
+  translation_year: 1791
+  translation_note: "PG #148 is transcribed from the Harvard Classics edition (vol. 1, 1909)."
+  rights: {status: public_domain, basis: "Written 1771–1790; this edition 1909"}
+  collections: [history, harvard]
+  harvard_volume: 1
+  source: {type: gutenberg, id: 148}
+  start: {regex: '^HIS AUTOBIOGRAPHY$', occurrence: 1}
+  end: {regex: "^CHIEF EVENTS IN FRANKLIN'S LIFE"}
+  librivox: {id: 12556, map: fraction, skip: ['^Introduction$', '^Appendix$']}
+  mode: paragraphs
+
+- id: federalist-papers
+  title: The Federalist Papers
+  author: "Alexander Hamilton, James Madison, John Jay"
+  translator: "none (written in English)"
+  translation_year: 1788
+  rights: {status: public_domain, basis: "Published 1787–1788"}
+  collections: [history]
+  source: {type: gutenberg, id: 1404}
+  start: {regex: '^FEDERALIST No\. 1$', occurrence: 1, keep: true}
+  part_regex: '^(FEDERALIST No\. \d+)$'
+  part_label: '{}'
+  part_subtitle_next: true                                   # "General Introduction"
+  part_fix: {'^FEDERALIST': 'Federalist'}
+  librivox: {id: 670, map: ordered}                         # 85 papers, one recording part each
+  skip_regex: '^(For the Independent Journal|From the New York Packet|From the Daily Advertiser|From McLEAN|MADISON|HAMILTON|JAY|PUBLIUS|HAMILTON AND MADISON|HAMILTON OR MADISON).*'
+  mode: paragraphs
+
+- id: lincoln-speeches
+  title: Speeches and Letters, 1832–1865
+  author: Abraham Lincoln
+  translator: "none (written in English)"
+  translation_year: 1907
+  translation_note: "Everyman's Library edition, ed. Merwin Roe (1907)."
+  rights: {status: public_domain, basis: "Speeches 1832–1865; this edition 1907"}
+  collections: [history]
+  source: {type: gutenberg, id: 14721}
+  start: {regex: "^LINCOLN'S SPEECHES AND LETTERS$", occurrence: 1}
+  end: {regex: '^ANECDOTES$'}                                # the anecdotes are about Lincoln, not by him
+  part_regex: '^_([^_]{6,300})_$'                           # each speech/letter title is an italic paragraph
+  mode: paragraphs

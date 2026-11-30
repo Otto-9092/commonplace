@@ -1,0 +1,24 @@
+# Tier A — U.S. federal / public-domain recordings. Add loc.gov item URLs here, then run
+#   python pipeline/federal_audio.py
+# Each item is checked: kept only if its own rights statement says no known restrictions / public domain.
+# Source: Library of Congress, "American Leaders Speak: Recordings from World War I" (Nation's Forum, 1918-1920).
+items:
+- {url: "https://www.loc.gov/item/2016655166/", themes: [war, leadership]}   # There is no rank in sacrifice
+- {url: "https://www.loc.gov/item/2004650679/", themes: [war]}               # The Navy is ready
+- {url: "https://www.loc.gov/item/2016655167/", themes: [war]}               # At the front
+- {url: "https://www.loc.gov/item/2016655158/", themes: [duty]}              # Summons to duty
+- {url: "https://www.loc.gov/item/2016655154/", themes: [character]}         # Citizenship
+- {url: "https://www.loc.gov/item/2005650061/", themes: [leadership]}        # Liberty under the law
+- {url: "https://www.loc.gov/item/2004650676/", themes: [leadership, war]}   # At Valley Forge
+- {url: "https://www.loc.gov/item/2004650675/", themes: [war]}               # The nation in arms
+- {url: "https://www.loc.gov/item/00585649/", themes: [character, duty]}     # Loyalty
+- {url: "https://www.loc.gov/item/2004650680/", themes: [empire]}            # American rights
+- {url: "https://www.loc.gov/item/2004650661/", themes: [war, character]}    # The American soldier
+- {url: "https://www.loc.gov/item/2004650544/", themes: [leadership]}        # League of Nations
+# Library of Congress / American Folklife Center field recordings made by LOC staff (federal work):
+- {url: "https://www.loc.gov/item/afc1941004_sr01/", themes: [war, character]}   # Man-on-the-Street, Washington, Dec 8 1941
+- {url: "https://www.loc.gov/item/afc1941004_sr04/", themes: [war, character]}   # Man-on-the-Street, Bloomington, Dec 10 1941
+- {url: "https://www.loc.gov/item/afc1942003_sr13/", themes: [war, leadership]}  # "Dear Mr. President," New York, 1942
+- {url: "https://www.loc.gov/item/afc1942003_sr61/", themes: [war, leadership]}  # "Dear Mr. President," Minneapolis, 1942
+- {url: "https://www.loc.gov/item/afccal000100/", themes: [leadership]}           # Speech by Eleanor Roosevelt, 1941
+- {url: "https://www.loc.gov/item/jukebox-132172/", themes: [leadership]}         # President Taft on prosperity, 1912

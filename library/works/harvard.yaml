@@ -1,0 +1,86 @@
+# Harvard Classics works beyond vol. 2 (Franklin & Plutarch live in history.yaml).
+# start/end "auto" = skip front matter automatically; check the first cards after building.
+_caps: &caps
+  start: auto
+  end: auto
+  part_regex: '^([A-Z][A-Z ,;:’''.\-]{2,70})$'
+  mode: paragraphs
+  footnotes: {indented_blocks: true, margin_blocks: true, drop_regex: ['\{\d+\}']}
+
+works:
+- id: bacon-essays
+  <<: *caps
+  title: Essays, Civil and Moral
+  author: Francis Bacon
+  translator: "none (written in English)"
+  translation_year: 1625
+  rights: {status: public_domain, basis: "Published 1597–1625"}
+  collections: [harvard]
+  harvard_volume: 3
+  source: {type: gutenberg, id: 575}
+  start: {regex: '^Of Truth$', occurrence: 1, keep: true}
+  end: {regex: '^A Glossary Of Archaic Words'}
+  part_regex: '^(Of [A-Z][^.]{2,60})$'          # each essay title: "Of Truth", "Of Death"…
+
+- id: milton-areopagitica
+  <<: *caps
+  title: Areopagitica
+  author: John Milton
+  translator: "none (written in English)"
+  translation_year: 1644
+  rights: {status: public_domain, basis: "Published 1644"}
+  collections: [harvard]
+  harvard_volume: 3
+  source: {type: gutenberg, id: 608}
+
+- id: browne-religio-medici
+  <<: *caps
+  title: Religio Medici
+  author: Sir Thomas Browne
+  translator: "none (written in English)"
+  translation_year: 1643
+  rights: {status: public_domain, basis: "Published 1643"}
+  collections: [harvard]
+  harvard_volume: 3
+  source: {type: gutenberg, id: 586}
+  start: {regex: '^RELIGIO MEDICI\.$', occurrence: 2, keep: true}   # skips the 1869 editor's introduction
+  end: {regex: '^HYDRIOTAPHIA\.$'}                                  # HC vol. 3 prints Religio Medici only
+  part_regex: '^(RELIGIO MEDICI|PART THE SECOND)\.$'
+
+- id: emerson-essays-1
+  <<: *caps
+  title: Essays, First Series
+  author: Ralph Waldo Emerson
+  translator: "none (written in English)"
+  translation_year: 1841
+  rights: {status: public_domain, basis: "Published 1841"}
+  collections: [harvard]
+  harvard_volume: 5
+  source: {type: gutenberg, id: 2944}
+  end: {regex: '^Next Volume'}
+
+- id: augustine-confessions
+  <<: *caps
+  title: The Confessions
+  author: Saint Augustine
+  translator: Edward Bouverie Pusey
+  translation_year: 1838
+  rights: {status: public_domain, basis: "Translation published 1838; author d. AD 430"}
+  collections: [harvard]
+  harvard_volume: 7
+  source: {type: gutenberg, id: 3296}
+  start: {regex: '^BOOK I$', occurrence: 1, keep: true}
+  part_regex: '^(BOOK [IVX]+)$'
+
+- id: cicero-friendship-old-age
+  <<: *caps
+  title: On Friendship and On Old Age
+  author: Cicero
+  translator: E. S. Shuckburgh
+  translation_year: 1900
+  rights: {status: public_domain, basis: "Translation published c. 1900; author d. 43 BC"}
+  collections: [harvard, stoics]
+  harvard_volume: 9
+  source: {type: gutenberg, id: 2808}
+  start: {regex: '^ON FRIENDSHIP$', occurrence: 1, keep: true}       # skips the editor's introductory note
+  part_regex: '^(ON FRIENDSHIP|ON OLD AGE)$'
