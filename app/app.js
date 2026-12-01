@@ -24,7 +24,7 @@ const DEFAULT_STATE = {
   positions: {},      // workId -> section index you were reading
   feeds: [],          // [{ url, title, description, link, image, fetchedAt, items: [...] }]
   daily: null,        // { date, id }
-  settings: { theme: "auto", textSize: 20, rate: 1, voice: "", feedTheme: "" },
+  settings: { theme: "auto", textSize: 20, rate: 1, voice: "", accent: "", feedTheme: "" },
 };
 function loadState() {
   try {
@@ -275,7 +275,9 @@ const tts = {
     const voice = speechSynthesis.getVoices().find(v => v.name === state.settings.voice);
     chunks.forEach((c, i) => {
       const u = new SpeechSynthesisUtterance(c.trim());
-      u.rate = state.settings.rate || 1; if (voice) u.voice = voice;
+      u.rate = state.settings.rate || 1;
+      if (voice) { u.voice = voice; u.lang = voice.lang; }
+      else if (state.settings.accent) u.lang = state.settings.accent;   // "Phone default" in the chosen accent
       if (i === chunks.length - 1) u.onend = () => { if (this.current === card.id) { this.current = null; refreshCard(card.id); } };
       speechSynthesis.speak(u);
     });
@@ -832,7 +834,14 @@ async function settingsView() {
     <p class="passage" style="margin-top:6px">You have power over your mind — not outside events.</p>
     <label for="vc">Read-aloud voice</label>
     <select id="vc"><option value="">Phone default</option>${voices.map(v => `<option value="${esc(v.name)}" ${v.name === s.voice ? "selected" : ""}>${esc(vlabel(v))}</option>`).join("")}</select>
+    <label for="acc">Accent (used with “Phone default”)</label>
+    <select id="acc">${[["", "Phone's choice"], ["en-GB", "British"], ["en-US", "American"], ["en-AU", "Australian"], ["en-IE", "Irish"], ["en-ZA", "South African"], ["en-IN", "Indian"]]
+      .map(([k, l]) => `<option value="${k}" ${s.accent === k ? "selected" : ""}>${l}</option>`).join("")}</select>
     <div class="btn-row"><button class="btn" id="vtest">Test voice</button></div>
+    <details><summary class="small">Voices this phone gives the app (${"speechSynthesis" in window ? speechSynthesis.getVoices().length : 0})</summary>
+      <p class="small muted">Only voices on this list can be used here. Apple doesn't give websites every voice you download (Siri voices and some Premium voices are held back).</p>
+      <ul class="small">${("speechSynthesis" in window ? speechSynthesis.getVoices() : []).map(v => `<li>${esc(v.name)} · ${esc(v.lang)}${v.localService ? "" : " · online"}</li>`).join("") || "<li>None reported yet: reopen this screen.</li>"}</ul>
+    </details>
     <p class="small muted">Want better voices? iPhone: Settings → Accessibility → Spoken Content → Voices → English, and download a “Premium” or “Enhanced” voice (free, on Wi-Fi). Android: Settings → Text-to-speech → Google → Install voice data. Then reopen this screen.</p>
     <label for="rt">Read-aloud speed: <span id="rtv">${s.rate}</span>×</label>
     <input type="range" id="rt" min="0.6" max="1.6" step="0.1" value="${s.rate}">
@@ -850,12 +859,13 @@ async function settingsView() {
   $("#ts").oninput = e => { s.textSize = Number(e.target.value); $("#tsv").textContent = s.textSize; applySettings(); save(); };
   $("#rt").oninput = e => { s.rate = Number(e.target.value); $("#rtv").textContent = s.rate; save(); };
   $("#vc").onchange = e => { s.voice = e.target.value; save(); };
+  $("#acc").onchange = e => { s.accent = e.target.value; save(); };
   $("#vtest").onclick = () => {
     if (!("speechSynthesis" in window)) return toast("Read-aloud isn't supported on this browser");
     speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance("You have power over your mind, not outside events. Realize this, and you will find strength.");
     const v = speechSynthesis.getVoices().find(x => x.name === s.voice);
-    if (v) u.voice = v;
+    if (v) { u.voice = v; u.lang = v.lang; } else if (s.accent) u.lang = s.accent;
     u.rate = s.rate || 1;
     speechSynthesis.speak(u);
   };
