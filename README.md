@@ -18,6 +18,7 @@ reader/
     works.yaml             Harvard Classics vol. 2 (start here to see the format)
     works/stoics.yaml      Stoics collection
     works/history.yaml     History collection
+    works/speeches.yaml    Government: Great Speeches (stance: for / against-overreach / both)
     harvard_classics.yaml  all 51 volumes, with the best source found for each work
     hc_scans.json          Internet Archive scan of each printed 1909–10 volume
     hc_ocr.yaml            how each volume's OCR text is split into works (edit, then regenerate)

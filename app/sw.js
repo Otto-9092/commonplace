@@ -6,7 +6,7 @@
  *  - Audio and podcast feeds (other websites) are never cached — they stream from their owners.
  * Bump VERSION when you change app files so phones pick up the new shell.
  */
-const VERSION = "v5";
+const VERSION = "v6";
 const SHELL = `shell-${VERSION}`;
 const DATA = "data-v2";
 const SHELL_FILES = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-180.png", "data/catalog.json"];

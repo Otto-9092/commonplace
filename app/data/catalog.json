@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T19:32:55+00:00",
+ "generated": "2026-12-01T04:22:26+00:00",
  "collections": [
   {
    "id": "stoics",
@@ -316,6 +316,45 @@
     "federalist-papers",
     "lincoln-speeches",
     "cicero-on-duties"
+   ]
+  },
+  {
+   "id": "government",
+   "name": "Government: Great Speeches",
+   "description": "Famous speeches on what government is for, and what happens when it grows too heavy-handed. Balanced on purpose: the case for government, warnings against overreach, and speeches that weigh both.",
+   "weight": 1,
+   "group_by": "stance",
+   "themes": [
+    "government",
+    "liberty",
+    "leadership",
+    "duty"
+   ],
+   "works": [
+    "speech-webster-reply-to-hayne",
+    "speech-lincoln-gettysburg",
+    "speech-tr-new-nationalism",
+    "speech-wilson-first-inaugural",
+    "speech-fdr-first-inaugural",
+    "speech-fdr-four-freedoms",
+    "speech-jfk-inaugural",
+    "speech-lbj-great-society",
+    "speech-lbj-we-shall-overcome",
+    "speech-henry-liberty-or-death",
+    "speech-henry-against-constitution",
+    "speech-burke-conciliation",
+    "speech-jefferson-first-inaugural",
+    "speech-jackson-farewell",
+    "speech-anthony-right-to-vote",
+    "speech-cleveland-seed-bill-veto",
+    "speech-coolidge-inaugural",
+    "speech-eisenhower-farewell",
+    "speech-reagan-first-inaugural",
+    "speech-washington-farewell",
+    "speech-lincoln-lyceum",
+    "speech-douglass-fourth-of-july",
+    "speech-tr-citizenship-in-a-republic",
+    "speech-lincoln-second-inaugural"
    ]
   }
  ],
@@ -12217,6 +12256,1001 @@
    ]
   },
   {
+   "id": "speech-webster-reply-to-hayne",
+   "title": "Second Reply to Hayne (“Liberty and Union, now and for ever”)",
+   "author": "Daniel Webster",
+   "translator": "none (written in English)",
+   "translation_year": 1830,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/The_Great_Speeches_and_Orations_of_Daniel_Webster/The_Reply_to_Hayne"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Delivered and published 1830",
+    "label": "Public domain"
+   },
+   "collections": [
+    "government"
+   ],
+   "harvard_volume": null,
+   "stance": "for",
+   "cards": 225,
+   "words": 32165,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "government",
+    "leadership",
+    "liberty",
+    "nature",
+    "philosophy",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "speech-lincoln-gettysburg",
+   "title": "The Gettysburg Address",
+   "author": "Abraham Lincoln",
+   "translator": "none (written in English)",
+   "translation_year": 1863,
+   "translation_note": "The Bliss copy, Lincoln's last and only signed fair copy (1864).",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/Gettysburg_Address_(Bliss_copy)"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Work of the U.S. federal government (official address by a sitting president), 17 U.S.C. §105",
+    "label": "Public domain"
+   },
+   "collections": [
+    "government"
+   ],
+   "harvard_volume": null,
+   "stance": "for",
+   "cards": 2,
+   "words": 277,
+   "themes": [
+    "adversity",
+    "death",
+    "empire",
+    "leadership",
+    "liberty",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "speech-tr-new-nationalism",
+   "title": "The New Nationalism",
+   "author": "Theodore Roosevelt",
+   "translator": "none (written in English)",
+   "translation_year": 1910,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/New_Nationalism"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Delivered and published 1910 (before 1930)",
+    "label": "Public domain"
+   },
+   "collections": [
+    "government"
+   ],
+   "harvard_volume": null,
+   "stance": "for",
+   "cards": 46,
+   "words": 6576,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "government",
+    "leadership",
+    "liberty",
+    "nature",
+    "philosophy",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "speech-wilson-first-inaugural",
+   "title": "First Inaugural Address",
+   "author": "Woodrow Wilson",
+   "translator": "none (written in English)",
+   "translation_year": 1913,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/Woodrow_Wilson's_First_Inaugural_Address"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Work of the U.S. federal government (official address by a sitting president), 17 U.S.C. §105",
+    "label": "Public domain"
+   },
+   "collections": [
+    "government"
+   ],
+   "harvard_volume": null,
+   "stance": "for",
+   "cards": 13,
+   "words": 1699,
+   "themes": [
+    "adversity",
+    "character",
+    "death",
+    "duty",
+    "god",
+    "government",
+    "leadership",
+    "liberty",
+    "nature",
+    "philosophy",
+    "time",
+    "virtue",
+    "wealth"
+   ]
+  },
+  {
+   "id": "speech-fdr-first-inaugural",
+   "title": "First Inaugural Address (“The only thing we have to fear…”)",
+   "author": "Franklin D. Roosevelt",
+   "translator": "none (written in English)",
+   "translation_year": 1933,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/Franklin_D._Roosevelt's_First_Inaugural_Address"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Work of the U.S. federal government (official address by a sitting president), 17 U.S.C. §105",
+    "label": "Public domain"
+   },
+   "collections": [
+    "government"
+   ],
+   "harvard_volume": null,
+   "stance": "for",
+   "cards": 15,
+   "words": 1900,
+   "themes": [
+    "adversity",
+    "character",
+    "death",
+    "duty",
+    "fear",
+    "friendship",
+    "god",
+    "government",
+    "leadership",
+    "nature",
+    "philosophy",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "speech-fdr-four-freedoms",
+   "title": "The Four Freedoms (State of the Union, 1941)",
+   "author": "Franklin D. Roosevelt",
+   "translator": "none (written in English)",
+   "translation_year": 1941,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/Franklin_Delano_Roosevelt's_Eighth_State_of_the_Union_Address"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Work of the U.S. federal government (official address by a sitting president), 17 U.S.C. §105",
+    "label": "Public domain"
+   },
+   "collections": [
+    "government"
+   ],
+   "harvard_volume": null,
+   "stance": "for",
+   "cards": 32,
+   "words": 3292,
+   "themes": [
+    "adversity",
+    "character",
+    "control",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "government",
+    "leadership",
+    "liberty",
+    "philosophy",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "speech-jfk-inaugural",
+   "title": "Inaugural Address (“Ask not what your country can do for you…”)",
+   "author": "John F. Kennedy",
+   "translator": "none (written in English)",
+   "translation_year": 1961,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/John_F._Kennedy's_Inaugural_Address"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Work of the U.S. federal government (official address by a sitting president), 17 U.S.C. §105",
+    "label": "Public domain"
+   },
+   "collections": [
+    "government"
+   ],
+   "harvard_volume": null,
+   "stance": "for",
+   "cards": 13,
+   "words": 1355,
+   "themes": [
+    "adversity",
+    "control",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "government",
+    "leadership",
+    "liberty",
+    "time",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "speech-lbj-great-society",
+   "title": "The Great Society",
+   "author": "Lyndon B. Johnson",
+   "translator": "none (written in English)",
+   "translation_year": 1964,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/The_Great_Society_(Johnson)"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Work of the U.S. federal government (official address by a sitting president), 17 U.S.C. §105",
+    "label": "Public domain"
+   },
+   "collections": [
+    "government"
+   ],
+   "harvard_volume": null,
+   "stance": "for",
+   "cards": 17,
+   "words": 1818,
+   "themes": [
+    "adversity",
+    "death",
+    "fear",
+    "friendship",
+    "god",
+    "government",
+    "leadership",
+    "liberty",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "speech-lbj-we-shall-overcome",
+   "title": "“We Shall Overcome” (The American Promise)",
+   "author": "Lyndon B. Johnson",
+   "translator": "none (written in English)",
+   "translation_year": 1965,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/We_Shall_Overcome_(Johnson)"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Work of the U.S. federal government (official address by a sitting president), 17 U.S.C. §105",
+    "label": "Public domain"
+   },
+   "collections": [
+    "government"
+   ],
+   "harvard_volume": null,
+   "stance": "for",
+   "cards": 35,
+   "words": 3691,
+   "themes": [
+    "adversity",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "government",
+    "leadership",
+    "liberty",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "speech-henry-liberty-or-death",
+   "title": "“Give Me Liberty, or Give Me Death!”",
+   "author": "Patrick Henry",
+   "translator": "none (written in English)",
+   "translation_year": 1775,
+   "translation_note": "No transcript was made in 1775; this is the text as reconstructed by William Wirt in 1817 from witnesses, with Wirt's own narration woven in.",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/Sketches_of_the_Life_and_Character_of_Patrick_Henry/Chapter_4"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Delivered 1775; text published by William Wirt, 1817",
+    "label": "Public domain"
+   },
+   "collections": [
+    "government"
+   ],
+   "harvard_volume": null,
+   "stance": "against-overreach",
+   "cards": 7,
+   "words": 1046,
+   "themes": [
+    "adversity",
+    "control",
+    "empire",
+    "friendship",
+    "god",
+    "leadership",
+    "liberty",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "war"
+   ]
+  },
+  {
+   "id": "speech-henry-against-constitution",
+   "title": "Speech against the Constitution (“consolidated government”)",
+   "author": "Patrick Henry",
+   "translator": "none (written in English)",
+   "translation_year": 1788,
+   "translation_note": "From Elliot's Debates in the Several State Conventions (1836).",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/Henry's_speech_in_the_Virginia_Ratifying_Convention"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Delivered 1788; published 1836",
+    "label": "Public domain"
+   },
+   "collections": [
+    "government"
+   ],
+   "harvard_volume": null,
+   "stance": "against-overreach",
+   "cards": 58,
+   "words": 8683,
+   "themes": [
+    "adversity",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "government",
+    "leadership",
+    "liberty",
+    "nature",
+    "philosophy",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "speech-burke-conciliation",
+   "title": "On Conciliation with America",
+   "author": "Edmund Burke",
+   "translator": "none (written in English)",
+   "translation_year": 1775,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/Selected_English_Speeches/On_Conciliation_with_America"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Delivered and published 1775",
+    "label": "Public domain"
+   },
+   "collections": [
+    "government"
+   ],
+   "harvard_volume": null,
+   "stance": "against-overreach",
+   "cards": 78,
+   "words": 10651,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "government",
+    "leadership",
+    "liberty",
+    "nature",
+    "philosophy",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "speech-jefferson-first-inaugural",
+   "title": "First Inaugural Address (“a wise and frugal Government”)",
+   "author": "Thomas Jefferson",
+   "translator": "none (written in English)",
+   "translation_year": 1801,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/Thomas_Jefferson's_First_Inaugural_Address"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Work of the U.S. federal government (official address by a sitting president), 17 U.S.C. §105",
+    "label": "Public domain"
+   },
+   "collections": [
+    "government"
+   ],
+   "harvard_volume": null,
+   "stance": "against-overreach",
+   "cards": 13,
+   "words": 1718,
+   "themes": [
+    "adversity",
+    "character",
+    "control",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "government",
+    "leadership",
+    "liberty",
+    "nature",
+    "philosophy",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "speech-jackson-farewell",
+   "title": "Farewell Address",
+   "author": "Andrew Jackson",
+   "translator": "none (written in English)",
+   "translation_year": 1837,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/Andrew_Jackson's_Farewell_Address"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Work of the U.S. federal government (official address by a sitting president), 17 U.S.C. §105",
+    "label": "Public domain"
+   },
+   "collections": [
+    "government"
+   ],
+   "harvard_volume": null,
+   "stance": "against-overreach",
+   "cards": 58,
+   "words": 8234,
+   "themes": [
+    "adversity",
+    "character",
+    "control",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "government",
+    "leadership",
+    "liberty",
+    "nature",
+    "philosophy",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "speech-anthony-right-to-vote",
+   "title": "“Is It a Crime for a Citizen of the United States to Vote?” (On Women's Right to Vote)",
+   "author": "Susan B. Anthony",
+   "translator": "none (written in English)",
+   "translation_year": 1873,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/On_Women's_Rights_to_Vote"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Delivered and published 1873",
+    "label": "Public domain"
+   },
+   "collections": [
+    "government"
+   ],
+   "harvard_volume": null,
+   "stance": "against-overreach",
+   "cards": 4,
+   "words": 540,
+   "themes": [
+    "empire",
+    "government",
+    "leadership",
+    "liberty",
+    "virtue",
+    "wealth"
+   ]
+  },
+  {
+   "id": "speech-cleveland-seed-bill-veto",
+   "title": "Veto of the Texas Seed Bill (“the Government should not support the people”)",
+   "author": "Grover Cleveland",
+   "translator": "none (written in English)",
+   "translation_year": 1887,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/Cleveland's_Veto_of_the_Texas_Seed_Bill"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Work of the U.S. federal government (official address by a sitting president), 17 U.S.C. §105",
+    "label": "Public domain"
+   },
+   "collections": [
+    "government"
+   ],
+   "harvard_volume": null,
+   "stance": "against-overreach",
+   "cards": 5,
+   "words": 590,
+   "themes": [
+    "adversity",
+    "duty",
+    "government",
+    "leadership",
+    "philosophy",
+    "wealth"
+   ]
+  },
+  {
+   "id": "speech-coolidge-inaugural",
+   "title": "Inaugural Address (“economy… to save people”)",
+   "author": "Calvin Coolidge",
+   "translator": "none (written in English)",
+   "translation_year": 1925,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/Calvin_Coolidge's_Inaugural_Address"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Work of the U.S. federal government (official address by a sitting president), 17 U.S.C. §105",
+    "label": "Public domain"
+   },
+   "collections": [
+    "government"
+   ],
+   "harvard_volume": null,
+   "stance": "against-overreach",
+   "cards": 30,
+   "words": 4056,
+   "themes": [
+    "adversity",
+    "character",
+    "control",
+    "duty",
+    "empire",
+    "god",
+    "government",
+    "leadership",
+    "liberty",
+    "nature",
+    "philosophy",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "speech-eisenhower-farewell",
+   "title": "Farewell Address (the “military-industrial complex”)",
+   "author": "Dwight D. Eisenhower",
+   "translator": "none (written in English)",
+   "translation_year": 1961,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/Eisenhower's_farewell_address_(press_copy)"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Work of the U.S. federal government (official address by a sitting president), 17 U.S.C. §105",
+    "label": "Public domain"
+   },
+   "collections": [
+    "government"
+   ],
+   "harvard_volume": null,
+   "stance": "against-overreach",
+   "cards": 16,
+   "words": 1856,
+   "themes": [
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "government",
+    "leadership",
+    "liberty",
+    "philosophy",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "speech-reagan-first-inaugural",
+   "title": "First Inaugural Address (“government is not the solution to our problem”)",
+   "author": "Ronald Reagan",
+   "translator": "none (written in English)",
+   "translation_year": 1981,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/Ronald_Reagan's_First_Inaugural_Address"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Work of the U.S. federal government (official address by a sitting president), 17 U.S.C. §105",
+    "label": "Public domain"
+   },
+   "collections": [
+    "government"
+   ],
+   "harvard_volume": null,
+   "stance": "against-overreach",
+   "cards": 21,
+   "words": 2428,
+   "themes": [
+    "adversity",
+    "character",
+    "control",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "government",
+    "leadership",
+    "liberty",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "speech-washington-farewell",
+   "title": "Farewell Address",
+   "author": "George Washington",
+   "translator": "none (written in English)",
+   "translation_year": 1796,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/Washington's_Farewell_Address"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Work of the U.S. federal government (official address by a sitting president), 17 U.S.C. §105",
+    "label": "Public domain"
+   },
+   "collections": [
+    "government"
+   ],
+   "harvard_volume": null,
+   "stance": "both",
+   "cards": 47,
+   "words": 6094,
+   "themes": [
+    "anger",
+    "character",
+    "control",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "government",
+    "leadership",
+    "liberty",
+    "nature",
+    "philosophy",
+    "time",
+    "virtue",
+    "war"
+   ]
+  },
+  {
+   "id": "speech-lincoln-lyceum",
+   "title": "The Perpetuation of Our Political Institutions (Lyceum Address)",
+   "author": "Abraham Lincoln",
+   "translator": "none (written in English)",
+   "translation_year": 1838,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/Life_and_Works_of_Abraham_Lincoln/Volume_3/The_Perpetuation_of_Our_Political_Institutions"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Delivered and published 1838",
+    "label": "Public domain"
+   },
+   "collections": [
+    "government"
+   ],
+   "harvard_volume": null,
+   "stance": "both",
+   "cards": 24,
+   "words": 3559,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "empire",
+    "fear",
+    "friendship",
+    "government",
+    "leadership",
+    "liberty",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "speech-douglass-fourth-of-july",
+   "title": "What to the Slave Is the Fourth of July?",
+   "author": "Frederick Douglass",
+   "translator": "none (written in English)",
+   "translation_year": 1852,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/What_to_the_Slave_Is_the_Fourth_of_July%3F"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Delivered and published 1852",
+    "label": "Public domain"
+   },
+   "collections": [
+    "government"
+   ],
+   "harvard_volume": null,
+   "stance": "both",
+   "cards": 76,
+   "words": 10366,
+   "themes": [
+    "adversity",
+    "anger",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "god",
+    "government",
+    "leadership",
+    "liberty",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "speech-tr-citizenship-in-a-republic",
+   "title": "Citizenship in a Republic (“The Man in the Arena”)",
+   "author": "Theodore Roosevelt",
+   "translator": "none (written in English)",
+   "translation_year": 1910,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/Citizenship_in_a_Republic"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Delivered and published 1910 (before 1930)",
+    "label": "Public domain"
+   },
+   "collections": [
+    "government"
+   ],
+   "harvard_volume": null,
+   "stance": "both",
+   "cards": 60,
+   "words": 8778,
+   "themes": [
+    "adversity",
+    "character",
+    "control",
+    "death",
+    "duty",
+    "empire",
+    "fear",
+    "friendship",
+    "government",
+    "leadership",
+    "liberty",
+    "nature",
+    "philosophy",
+    "soul",
+    "time",
+    "virtue",
+    "war",
+    "wealth"
+   ]
+  },
+  {
+   "id": "speech-lincoln-second-inaugural",
+   "title": "Second Inaugural Address (“With malice toward none”)",
+   "author": "Abraham Lincoln",
+   "translator": "none (written in English)",
+   "translation_year": 1865,
+   "translation_note": "",
+   "original_date": "",
+   "source": {
+    "type": "wikisource",
+    "url": "https://en.wikisource.org/wiki/Abraham_Lincoln's_Second_Inaugural_Address"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Work of the U.S. federal government (official address by a sitting president), 17 U.S.C. §105",
+    "label": "Public domain"
+   },
+   "collections": [
+    "government"
+   ],
+   "harvard_volume": null,
+   "stance": "both",
+   "cards": 6,
+   "words": 704,
+   "themes": [
+    "death",
+    "god",
+    "government",
+    "leadership",
+    "time",
+    "war",
+    "wealth"
+   ]
+  },
+  {
    "id": "seneca-letters",
    "title": "Moral Letters to Lucilius",
    "author": "Seneca",
@@ -12458,7 +13492,9 @@
   "wealth",
   "soul",
   "god",
-  "philosophy"
+  "philosophy",
+  "government",
+  "liberty"
  ],
  "harvard_classics": {
   "note": "Every volume is in the library. Works with a checked Project Gutenberg / Wikisource text use that (proofread); everything else comes from the OCR of the 1909–10 printed volume (\"scan text\").",

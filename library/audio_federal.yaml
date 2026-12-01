@@ -22,3 +22,8 @@ items:
 - {url: "https://www.loc.gov/item/afc1942003_sr61/", themes: [war, leadership]}  # "Dear Mr. President," Minneapolis, 1942
 - {url: "https://www.loc.gov/item/afccal000100/", themes: [leadership]}           # Speech by Eleanor Roosevelt, 1941
 - {url: "https://www.loc.gov/item/jukebox-132172/", themes: [leadership]}         # President Taft on prosperity, 1912
+# Theodore Roosevelt, 1912 campaign recordings (Library of Congress), on the role of government:
+- {url: "https://www.loc.gov/item/99391599/", themes: [government, liberty]}     # The right of the people to rule
+- {url: "https://www.loc.gov/item/99391565/", themes: [government, leadership]}  # Progressive covenant with the people
+- {url: "https://www.loc.gov/item/99391604/", themes: [government]}              # Social and industrial justice
+- {url: "https://www.loc.gov/item/99391603/", themes: [government, wealth]}      # The farmer and the business man

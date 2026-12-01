@@ -45,15 +45,19 @@ def subpage_list(cfg: dict) -> list[str]:
     return out
 
 
-def page_blocks(page: str) -> tuple[str, list[str]]:
-    """Return (header label, [paragraph text, ...]) for one Wikisource page."""
+def page_blocks(page: str, keep_tables: bool = False) -> tuple[str, list[str]]:
+    """Return (header label, [paragraph text, ...]) for one Wikisource page.
+    Some pages lay the text out inside a table; if nothing is found, retry keeping tables."""
     soup = BeautifulSoup(fetch.wikisource_html(page), "lxml")
     label = ""
     h = soup.select_one(".header-section-text") or soup.select_one(".wst-header-section")
     if h:
         label = " ".join(h.get_text(" ", strip=True).split())
-    c = soup.select_one(".mw-parser-output")
+    # some pages have several .mw-parser-output blocks (an icon strip first); use the one with the text
+    c = max(soup.select(".mw-parser-output"), key=lambda e: len(e.get_text()))
     for sel in DROP:
+        if keep_tables and sel in ("table", ".__toc_table"):
+            continue
         for el in c.select(sel):
             el.decompose()
     blocks = []
@@ -73,6 +77,8 @@ def page_blocks(page: str) -> tuple[str, list[str]]:
         t = t.replace("​", "").strip()
         if t:
             blocks.append(t)
+    if not blocks and not keep_tables:
+        return page_blocks(page, keep_tables=True)
     return label, blocks
 
 
@@ -86,7 +92,15 @@ def sections(w: dict) -> list[tp.Section]:
     out: list[tp.Section] = []
     for pg in pages:
         label, blocks = page_blocks(pg)
-        part = label or pg.rsplit("/", 1)[-1]
+        # optional: keep only part of a page (a speech inside a biography chapter or a debate record)
+        if w.get("ws_start"):
+            i = next((k for k, b in enumerate(blocks) if re.search(w["ws_start"], b)), 0)
+            blocks = blocks[i:]
+        if w.get("ws_end"):
+            j = next((k for k, b in enumerate(blocks) if re.search(w["ws_end"], b)), None)
+            if j is not None:
+                blocks = blocks[:j + 1] if w.get("ws_end_inclusive") else blocks[:j]
+        part = w.get("part_label_fixed") or label or pg.rsplit("/", 1)[-1]
         cur = tp.Section(part=part, label="")
         if w.get("chapter_title"):
             # e.g. "CHAPTER II." then "how a man on every occasion can maintain his proper character."

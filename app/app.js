@@ -387,6 +387,12 @@ async function nextFeedCard(theme) {
     let works = col.works.map(workById).filter(Boolean);
     if (theme) works = works.filter(w => w.themes?.includes(theme));
     if (!works.length) continue;
+    if (col.group_by === "stance") {
+      // balanced: pick a side first (equal odds), then a speech from that side
+      const sides = [...new Set(works.map(w => w.stance))];
+      const side = sides[Math.floor(Math.random() * sides.length)];
+      works = works.filter(w => w.stance === side);
+    }
     const w = weightedPick(works, x => Math.sqrt(x.cards));     // bigger books a bit more often
     let cards = await cardsOf(w.id);
     if (theme) cards = cards.filter(c => c.tags.includes(theme));
@@ -434,6 +440,8 @@ async function feedView({ token }) {
 }
 
 /* ------------------------------------------------------------------ LIBRARY */
+const STANCE = { for: "The case for government", "against-overreach": "Warnings against overreach", both: "Weighing both" };
+
 function workRow(w) {
   const tr = w.translator && !/^none/i.test(w.translator) ? ` · tr. ${esc(w.translator)}` : "";
   return `<a class="row" href="#/work/${enc(w.id)}"><div class="grow"><div class="t">${esc(w.title)}</div>
@@ -466,12 +474,17 @@ async function collectionView({ params: [id] }) {
   const c = catalog.collections.find(x => x.id === id);
   setTitle(c.name);
   const ws = c.works.map(workById).filter(Boolean);
-  const byAuthor = {};
-  ws.forEach(w => (byAuthor[w.author] ||= []).push(w));
+  const groups = {};
+  if (c.group_by === "stance") {
+    // in date order within each side
+    for (const s of Object.keys(STANCE)) groups[STANCE[s]] = ws.filter(w => w.stance === s).sort((a, b) => (a.translation_year || 0) - (b.translation_year || 0));
+  } else {
+    ws.forEach(w => (groups[w.author] ||= []).push(w));
+  }
   view.innerHTML = `<p class="muted">${esc(c.description)}</p>
     ${c.themes ? `<div class="tags">${c.themes.map(t => `<a class="tag" href="#/search?theme=${enc(t)}&col=${enc(c.id)}">${esc(t)}</a>`).join("")}</div>` : ""}
     ${id === "harvard" ? `<a class="btn block" href="#/hc">See all 51 volumes</a>` : ""}
-    ${Object.entries(byAuthor).map(([a, list]) => `<h3>${esc(a)}</h3>${list.map(workRow).join("")}`).join("")}`;
+    ${Object.entries(groups).filter(([, l]) => l.length).map(([a, list]) => `<h3>${esc(a)} <span class="muted small">(${list.length})</span></h3>${list.map(workRow).join("")}`).join("")}`;
 }
 async function authorView({ params: [a] }) {
   setTitle(a);
@@ -491,6 +504,7 @@ async function workView({ params: [id] }) {
       ${w.translator && !/^none/i.test(w.translator) ? `Translator: <b>${esc(w.translator)}</b>${w.translation_year ? `, ${w.translation_year}` : ""}<br>` : ""}
       ${w.translation_note ? `${esc(w.translation_note)}<br>` : ""}
       ${w.harvard_volume ? `Harvard Classics, Vol. ${w.harvard_volume}<br>` : ""}
+      ${w.stance ? `Stance: <b>${esc(STANCE[w.stance] || w.stance)}</b><br>` : ""}
       Source: <a href="${esc(w.source.url)}" target="_blank" rel="noopener">${esc(w.source.url.replace(/^https:\/\//, ""))}</a>
     </div>
     <div class="btn-row">

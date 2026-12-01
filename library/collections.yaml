@@ -13,3 +13,11 @@
   description: Classic history and statecraft. Themes — leadership, war, character, empire.
   weight: 1.5
   themes: [leadership, war, character, empire]
+- id: government
+  name: "Government: Great Speeches"
+  description: >-
+    Famous speeches on what government is for, and what happens when it grows too heavy-handed.
+    Balanced on purpose: the case for government, warnings against overreach, and speeches that weigh both.
+  weight: 1
+  group_by: stance
+  themes: [government, liberty, leadership, duty]

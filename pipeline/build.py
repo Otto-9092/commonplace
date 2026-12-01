@@ -115,6 +115,7 @@ def build_work(w: dict, themes) -> dict:
         "translation_note": w.get("translation_note", ""), "original_date": w.get("original_date", ""),
         "source": {"type": w["source"]["type"], "url": url, **({"pg": w["source"]["id"]} if w["source"]["type"] == "gutenberg" else {})},
         "rights": rights, "collections": w["collections"], "harvard_volume": w.get("harvard_volume"),
+        **({"stance": w["stance"]} if w.get("stance") else {}),
         "cards": len(cards), "words": sum(wc), "themes": sorted({t for c in cards for t in c["tags"]}),
     }
 

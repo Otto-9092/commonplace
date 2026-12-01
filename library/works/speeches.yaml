@@ -1,0 +1,248 @@
+# Government: Great Speeches. Balanced on purpose: the case FOR government (what it can do
+# together that people can't alone) and WARNINGS against government that grows too heavy-handed.
+# stance: for | against-overreach | both   (shown in the app; keep the two sides roughly even)
+# Rights: everything here is US public domain, either published before 1930 or a work of the U.S.
+# federal government (a sitting president's official speech, 17 U.S.C. §105), whatever its date.
+_speech: &speech
+  translator: "none (written in English)"
+  collections: [government]
+  source_type_note: wikisource
+  mode: paragraphs
+_fed: &fed
+  rights: {status: public_domain, basis: "Work of the U.S. federal government (official address by a sitting president), 17 U.S.C. §105"}
+
+works:
+# ---------------------------------------------------------------- the case for government
+- id: speech-webster-reply-to-hayne
+  <<: *speech
+  title: "Second Reply to Hayne (“Liberty and Union, now and for ever”)"
+  author: Daniel Webster
+  translation_year: 1830
+  stance: for
+  rights: {status: public_domain, basis: "Delivered and published 1830"}
+  source: {type: wikisource, page: "The Great Speeches and Orations of Daniel Webster/The Reply to Hayne", single: true}
+  part_label_fixed: "Senate, January 26–27, 1830"
+
+- id: speech-lincoln-gettysburg
+  <<: [*speech, *fed]
+  title: The Gettysburg Address
+  author: Abraham Lincoln
+  translation_year: 1863
+  stance: for
+  translation_note: "The Bliss copy, Lincoln's last and only signed fair copy (1864)."
+  source: {type: wikisource, page: "Gettysburg Address (Bliss copy)", single: true}
+  part_label_fixed: "Gettysburg, November 19, 1863"
+
+- id: speech-tr-new-nationalism
+  <<: *speech
+  title: The New Nationalism
+  author: Theodore Roosevelt
+  translation_year: 1910
+  stance: for
+  rights: {status: public_domain, basis: "Delivered and published 1910 (before 1930)"}
+  source: {type: wikisource, page: "New Nationalism", single: true}
+  part_label_fixed: "Osawatomie, Kansas, August 31, 1910"
+
+- id: speech-wilson-first-inaugural
+  <<: [*speech, *fed]
+  title: First Inaugural Address
+  author: Woodrow Wilson
+  translation_year: 1913
+  stance: for
+  source: {type: wikisource, page: "Woodrow Wilson's First Inaugural Address", single: true}
+  part_label_fixed: "March 4, 1913"
+
+- id: speech-fdr-first-inaugural
+  <<: [*speech, *fed]
+  title: First Inaugural Address (“The only thing we have to fear…”)
+  author: Franklin D. Roosevelt
+  translation_year: 1933
+  stance: for
+  source: {type: wikisource, page: "Franklin D. Roosevelt's First Inaugural Address", single: true}
+  part_label_fixed: "March 4, 1933"
+
+- id: speech-fdr-four-freedoms
+  <<: [*speech, *fed]
+  title: The Four Freedoms (State of the Union, 1941)
+  author: Franklin D. Roosevelt
+  translation_year: 1941
+  stance: for
+  source: {type: wikisource, page: "Franklin Delano Roosevelt's Eighth State of the Union Address", single: true}
+  part_label_fixed: "January 6, 1941"
+
+- id: speech-jfk-inaugural
+  <<: [*speech, *fed]
+  title: Inaugural Address (“Ask not what your country can do for you…”)
+  author: John F. Kennedy
+  translation_year: 1961
+  stance: for
+  source: {type: wikisource, page: "John F. Kennedy's Inaugural Address", single: true}
+  part_label_fixed: "January 20, 1961"
+
+- id: speech-lbj-great-society
+  <<: [*speech, *fed]
+  title: The Great Society
+  author: Lyndon B. Johnson
+  translation_year: 1964
+  stance: for
+  source: {type: wikisource, page: "The Great Society (Johnson)", single: true}
+  part_label_fixed: "University of Michigan, May 22, 1964"
+
+- id: speech-lbj-we-shall-overcome
+  <<: [*speech, *fed]
+  title: “We Shall Overcome” (The American Promise)
+  author: Lyndon B. Johnson
+  translation_year: 1965
+  stance: for
+  source: {type: wikisource, page: "We Shall Overcome (Johnson)", single: true}
+  part_label_fixed: "Joint Session of Congress, March 15, 1965"
+
+# ---------------------------------------------------------------- warnings against overreach
+- id: speech-henry-liberty-or-death
+  <<: *speech
+  title: “Give Me Liberty, or Give Me Death!”
+  author: Patrick Henry
+  translation_year: 1775
+  stance: against-overreach
+  translation_note: "No transcript was made in 1775; this is the text as reconstructed by William Wirt in 1817 from witnesses, with Wirt's own narration woven in."
+  rights: {status: public_domain, basis: "Delivered 1775; text published by William Wirt, 1817"}
+  source: {type: wikisource, page: "Sketches of the Life and Character of Patrick Henry/Chapter 4", single: true}
+  ws_start: 'Mr\. President,” said he'
+  ws_end: 'give me liberty, or give me death'
+  ws_end_inclusive: true
+  part_label_fixed: "Second Virginia Convention, March 23, 1775"
+
+- id: speech-henry-against-constitution
+  <<: *speech
+  title: Speech against the Constitution (“consolidated government”)
+  author: Patrick Henry
+  translation_year: 1788
+  stance: against-overreach
+  translation_note: "From Elliot's Debates in the Several State Conventions (1836)."
+  rights: {status: public_domain, basis: "Delivered 1788; published 1836"}
+  source: {type: wikisource, page: "Henry's speech in the Virginia Ratifying Convention", single: true}
+  ws_end: '^Gov\. RANDOLPH'
+  part_label_fixed: "Virginia Ratifying Convention, June 5, 1788"
+
+- id: speech-burke-conciliation
+  <<: *speech
+  title: On Conciliation with America
+  author: Edmund Burke
+  translation_year: 1775
+  stance: against-overreach
+  rights: {status: public_domain, basis: "Delivered and published 1775"}
+  source: {type: wikisource, page: "Selected English Speeches/On Conciliation with America", single: true}
+  part_label_fixed: "House of Commons, March 22, 1775"
+
+- id: speech-jefferson-first-inaugural
+  <<: [*speech, *fed]
+  title: First Inaugural Address (“a wise and frugal Government”)
+  author: Thomas Jefferson
+  translation_year: 1801
+  stance: against-overreach
+  source: {type: wikisource, page: "Thomas Jefferson's First Inaugural Address", single: true}
+  part_label_fixed: "March 4, 1801"
+
+- id: speech-jackson-farewell
+  <<: [*speech, *fed]
+  title: Farewell Address
+  author: Andrew Jackson
+  translation_year: 1837
+  stance: against-overreach
+  source: {type: wikisource, page: "Andrew Jackson's Farewell Address", single: true}
+  part_label_fixed: "March 4, 1837"
+
+- id: speech-anthony-right-to-vote
+  <<: *speech
+  title: “Is It a Crime for a Citizen of the United States to Vote?” (On Women's Right to Vote)
+  author: Susan B. Anthony
+  translation_year: 1873
+  stance: against-overreach
+  rights: {status: public_domain, basis: "Delivered and published 1873"}
+  source: {type: wikisource, page: "On Women's Rights to Vote", single: true}
+  part_label_fixed: "1873, after her arrest for voting"
+
+- id: speech-cleveland-seed-bill-veto
+  <<: [*speech, *fed]
+  title: Veto of the Texas Seed Bill (“the Government should not support the people”)
+  author: Grover Cleveland
+  translation_year: 1887
+  stance: against-overreach
+  source: {type: wikisource, page: "Cleveland's Veto of the Texas Seed Bill", single: true}
+  part_label_fixed: "February 16, 1887"
+
+- id: speech-coolidge-inaugural
+  <<: [*speech, *fed]
+  title: Inaugural Address (“economy… to save people”)
+  author: Calvin Coolidge
+  translation_year: 1925
+  stance: against-overreach
+  source: {type: wikisource, page: "Calvin Coolidge's Inaugural Address", single: true}
+  part_label_fixed: "March 4, 1925"
+
+- id: speech-eisenhower-farewell
+  <<: [*speech, *fed]
+  title: Farewell Address (the “military-industrial complex”)
+  author: Dwight D. Eisenhower
+  translation_year: 1961
+  stance: against-overreach
+  source: {type: wikisource, page: "Eisenhower's farewell address (press copy)", single: true}
+  part_label_fixed: "January 17, 1961"
+
+- id: speech-reagan-first-inaugural
+  <<: [*speech, *fed]
+  title: First Inaugural Address (“government is not the solution to our problem”)
+  author: Ronald Reagan
+  translation_year: 1981
+  stance: against-overreach
+  source: {type: wikisource, page: "Ronald Reagan's First Inaugural Address", single: true}
+  part_label_fixed: "January 20, 1981"
+
+# ---------------------------------------------------------------- both: what government is for, and where it goes wrong
+- id: speech-washington-farewell
+  <<: [*speech, *fed]
+  title: Farewell Address
+  author: George Washington
+  translation_year: 1796
+  stance: both
+  source: {type: wikisource, page: "Washington's Farewell Address", single: true}
+  part_label_fixed: "September 19, 1796"
+
+- id: speech-lincoln-lyceum
+  <<: *speech
+  title: The Perpetuation of Our Political Institutions (Lyceum Address)
+  author: Abraham Lincoln
+  translation_year: 1838
+  stance: both
+  rights: {status: public_domain, basis: "Delivered and published 1838"}
+  source: {type: wikisource, page: "Life and Works of Abraham Lincoln/Volume 3/The Perpetuation of Our Political Institutions", single: true}
+  part_label_fixed: "Springfield, Illinois, January 27, 1838"
+
+- id: speech-douglass-fourth-of-july
+  <<: *speech
+  title: What to the Slave Is the Fourth of July?
+  author: Frederick Douglass
+  translation_year: 1852
+  stance: both
+  rights: {status: public_domain, basis: "Delivered and published 1852"}
+  source: {type: wikisource, page: "What to the Slave Is the Fourth of July?", single: true}
+  part_label_fixed: "Rochester, New York, July 5, 1852"
+
+- id: speech-tr-citizenship-in-a-republic
+  <<: *speech
+  title: Citizenship in a Republic (“The Man in the Arena”)
+  author: Theodore Roosevelt
+  translation_year: 1910
+  stance: both
+  rights: {status: public_domain, basis: "Delivered and published 1910 (before 1930)"}
+  source: {type: wikisource, page: "Citizenship in a Republic", single: true}
+  part_label_fixed: "Sorbonne, Paris, April 23, 1910"
+
+- id: speech-lincoln-second-inaugural
+  <<: [*speech, *fed]
+  title: Second Inaugural Address (“With malice toward none”)
+  author: Abraham Lincoln
+  translation_year: 1865
+  stance: both
+  source: {type: wikisource, page: "Abraham Lincoln's Second Inaugural Address", single: true}
+  part_label_fixed: "March 4, 1865"
