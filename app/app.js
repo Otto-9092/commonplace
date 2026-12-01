@@ -817,7 +817,13 @@ function applySettings() {
 }
 async function settingsView() {
   const s = state.settings;
-  const voices = "speechSynthesis" in window ? speechSynthesis.getVoices().filter(v => v.lang.startsWith("en")) : [];
+  // Best voices first (Premium > Enhanced > the rest); Apple's novelty voices hidden.
+  const NOVELTY = /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Junior|Kathy|Ralph|Grandma|Grandpa|Eddy|Flo|Reed|Rocko|Sandy|Shelley)\b/i;
+  const rank = v => /premium/i.test(v.voiceURI + v.name) ? 0 : /enhanced/i.test(v.voiceURI + v.name) ? 1 : 2;
+  const voices = "speechSynthesis" in window ? speechSynthesis.getVoices()
+    .filter(v => v.lang.startsWith("en") && !NOVELTY.test(v.name))
+    .sort((a, b) => rank(a) - rank(b) || a.name.localeCompare(b.name)) : [];
+  const vlabel = v => `${v.name}${rank(v) === 0 && !/premium/i.test(v.name) ? " (Premium)" : rank(v) === 1 && !/enhanced/i.test(v.name) ? " (Enhanced)" : ""} · ${v.lang}`;
   view.innerHTML = `
     <label>Appearance</label>
     <div class="pill-row">${["auto", "light", "dark"].map(t => `<button class="pill${s.theme === t ? " on" : ""}" data-th="${t}">${t === "auto" ? "Match phone" : t[0].toUpperCase() + t.slice(1)}</button>`).join("")}</div>
@@ -825,7 +831,9 @@ async function settingsView() {
     <input type="range" id="ts" min="16" max="30" step="1" value="${s.textSize}">
     <p class="passage" style="margin-top:6px">You have power over your mind — not outside events.</p>
     <label for="vc">Read-aloud voice</label>
-    <select id="vc"><option value="">Phone default</option>${voices.map(v => `<option ${v.name === s.voice ? "selected" : ""}>${esc(v.name)}</option>`).join("")}</select>
+    <select id="vc"><option value="">Phone default</option>${voices.map(v => `<option value="${esc(v.name)}" ${v.name === s.voice ? "selected" : ""}>${esc(vlabel(v))}</option>`).join("")}</select>
+    <div class="btn-row"><button class="btn" id="vtest">Test voice</button></div>
+    <p class="small muted">Want better voices? iPhone: Settings → Accessibility → Spoken Content → Voices → English, and download a “Premium” or “Enhanced” voice (free, on Wi-Fi). Android: Settings → Text-to-speech → Google → Install voice data. Then reopen this screen.</p>
     <label for="rt">Read-aloud speed: <span id="rtv">${s.rate}</span>×</label>
     <input type="range" id="rt" min="0.6" max="1.6" step="0.1" value="${s.rate}">
     <h3>Offline</h3>
@@ -842,6 +850,15 @@ async function settingsView() {
   $("#ts").oninput = e => { s.textSize = Number(e.target.value); $("#tsv").textContent = s.textSize; applySettings(); save(); };
   $("#rt").oninput = e => { s.rate = Number(e.target.value); $("#rtv").textContent = s.rate; save(); };
   $("#vc").onchange = e => { s.voice = e.target.value; save(); };
+  $("#vtest").onclick = () => {
+    if (!("speechSynthesis" in window)) return toast("Read-aloud isn't supported on this browser");
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance("You have power over your mind, not outside events. Realize this, and you will find strength.");
+    const v = speechSynthesis.getVoices().find(x => x.name === s.voice);
+    if (v) u.voice = v;
+    u.rate = s.rate || 1;
+    speechSynthesis.speak(u);
+  };
   $("#exp").onclick = exportBackup;
   $("#imp").onchange = e => importBackup(e.target.files[0]);
   $("#dl").onclick = async () => {
