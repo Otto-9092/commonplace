@@ -35,14 +35,21 @@ SYSTEM = """You help a busy modern reader get the most out of short passages fro
 1. plain_english: what the passage says, in clear modern English. Keep the author's meaning;
    don't add claims the text doesn't make. If the passage is a fragment of a longer argument,
    say what this part does.
-2. use_today: one concrete way the idea could be used in everyday life today (work, family,
-   money, health, leadership, dealing with setbacks). Practical, not preachy. If the passage is
-   pure narrative or description with no lesson, say briefly why it is still worth knowing.
+2. use_today: how the idea could be used in everyday life today (work, family, money, health,
+   leadership, dealing with setbacks). Be specific: name a real situation a person might be in
+   and what they would actually do differently. Practical, not preachy. If the passage is pure
+   narrative or description with no lesson, say briefly why it is still worth knowing.
 
-Rules: together the two parts must be 100 words or fewer (aim for about 45 + 40). Plain words,
-no headings, no quotation of long stretches of the original. Some passages come from scanned
-books and contain scanning errors; read through them, and don't mention them unless the text is
-too garbled to understand, in which case say so in plain_english and leave use_today empty."""
+Rules: together the two parts must be 250 words or fewer (aim for about 120 + 100; shorter is
+fine when the passage is simple). Plain words, no headings, no quotation of long stretches of
+the original. Some passages come from scanned books and contain scanning errors; read through
+them, and don't mention them unless the text is too garbled to understand, in which case say so
+in plain_english and leave use_today empty."""
+
+MAX_WORDS = 250                     # hard cap for plain_english + use_today together
+DEFAULT_MODEL = "claude-haiku-5-5"  # chosen after the 50-card comparison
+SCHEMA = {"type": "object", "additionalProperties": False, "required": ["plain_english", "use_today"],
+          "properties": {"plain_english": {"type": "string"}, "use_today": {"type": "string"}}}
 
 
 class Reading(BaseModel):
@@ -164,9 +171,155 @@ def sample():
         print(f"summary length: max {max(lens)} words, over 100: {sum(l > 100 for l in lens)}")
 
 
+def words_of(s: dict) -> int:
+    return len((s.get("plain_english", "") + " " + s.get("use_today", "")).split())
+
+
+def shorten(client, model: str, c: dict, s: dict):
+    """A summary over the cap is re-asked once with its own length stated; if still over, it is
+    cut back at sentence ends (never mid-sentence). Returns (summary, usage or None)."""
+    label, pin, pout, extra = MODELS[model]
+    n = words_of(s)
+    resp = client.messages.parse(
+        model=model, max_tokens=2000, system=SYSTEM, output_format=Reading, **extra,
+        messages=[{"role": "user", "content": user_message(c)},
+                  {"role": "assistant", "content": json.dumps({"plain_english": s["plain_english"], "use_today": s["use_today"]})},
+                  {"role": "user", "content": f"That is {n} words. Rewrite it in {MAX_WORDS - 30} words or fewer in total, keeping the most useful points."}])
+    if resp.stop_reason != "refusal" and resp.parsed_output:
+        r = resp.parsed_output
+        s = {"plain_english": r.plain_english.strip(), "use_today": r.use_today.strip()}
+    for key in ("use_today", "plain_english"):
+        while words_of(s) > MAX_WORDS:
+            sents = re.split(r"(?<=[.!?])\s+", s[key])
+            if len(sents) <= 1:
+                break
+            s[key] = " ".join(sents[:-1])
+    return s, resp.usage
+
+
+def trial(n=50):
+    """The 50-card sample again, chosen model only, with the current cap: measures length + cost."""
+    client = make_client()
+    model = DEFAULT_MODEL
+    label, pin, pout, _ = MODELS[model]
+    tin = tout = 0; lens = []; fixed = 0; out = {}
+    for c in pick_sample(n):
+        s, u, err = summarize(client, model, c)
+        tin += u.input_tokens; tout += u.output_tokens
+        if s and s["words"] > MAX_WORDS:
+            s, u2 = shorten(client, model, c, s); fixed += 1
+            tin += u2.input_tokens; tout += u2.output_tokens
+        if s:
+            lens.append(words_of(s)); out[c["id"]] = s
+    total_cards = sum(1 for c in all_cards() if not looks_garbled(c["text"]))
+    cost = tin / 1e6 * pin + tout / 1e6 * pout
+    per = cost / n
+    print(f"{label}, cap {MAX_WORDS}: {n} cards cost ${cost:.4f} | avg {tin/n:.0f} in / {tout/n:.0f} out tokens")
+    print(f"length: avg {sum(lens)/len(lens):.0f} words, max {max(lens)}, re-asked for being too long: {fixed}")
+    print(f"full library ({total_cards} cards): ≈ ${per*total_cards:.2f} standard, ≈ ${per*total_cards/2:.2f} with the batch discount")
+    (ROOT / "cache").mkdir(exist_ok=True)
+    (ROOT / "cache" / "trial.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
+
+
+# ---------------------------------------------------------------- full library (Message Batches, 50% off)
+STATE = ROOT / "cache" / "summaries_state.json"
+
+
+def run_all(model: str = DEFAULT_MODEL, chunk: int = 10000):
+    """Summarize every card (garbled scan cards skipped) with the Message Batches API.
+    Resumable: progress is kept in cache/summaries_state.json, finished cards are never re-sent."""
+    from anthropic.types.message_create_params import MessageCreateParamsNonStreaming
+    from anthropic.types.messages.batch_create_params import Request
+    client = make_client()
+    label, pin, pout, extra = MODELS[model]
+    state = json.loads(STATE.read_text()) if STATE.exists() else {"model": model, "batches": [], "done": {}, "usage": {"in": 0, "out": 0}}
+    cards = {c["id"]: c for c in all_cards() if not looks_garbled(c["text"])}
+    # 1) collect results of batches that already finished
+    collect(client, state, cards, model)
+    todo = [cid for cid in cards if cid not in state["done"]]
+    pending = [b for b in state["batches"] if not b.get("collected")]
+    if not todo and not pending:
+        write_outputs(state, cards, model); return
+    if pending:
+        print(f"{len(pending)} batch(es) still running; {len(todo)} cards not yet sent. Run again later.")
+        return
+    # 2) send what's left, in chunks (custom_id can't contain ':' so the card id is mapped to an index)
+    for i in range(0, len(todo), chunk):
+        part = todo[i:i + chunk]
+        reqs = [Request(custom_id=f"c{n}", params=MessageCreateParamsNonStreaming(
+                    model=model, max_tokens=1200, system=SYSTEM,
+                    messages=[{"role": "user", "content": user_message(cards[cid])}],
+                    thinking=extra["thinking"],
+                    output_config={**extra["output_config"], "format": {"type": "json_schema", "schema": SCHEMA}}))
+                for n, cid in enumerate(part)]
+        b = client.messages.batches.create(requests=reqs)
+        state["batches"].append({"id": b.id, "ids": part})
+        STATE.write_text(json.dumps(state))
+        print(f"sent batch {b.id} with {len(part)} cards", flush=True)
+    print("All batches sent. They usually finish within an hour; run this again to collect.")
+
+
+def collect(client, state, cards, model):
+    for b in state["batches"]:
+        if b.get("collected"):
+            continue
+        info = client.messages.batches.retrieve(b["id"])
+        if info.processing_status != "ended":
+            rc = info.request_counts
+            print(f"batch {b['id']}: {info.processing_status} (done {rc.succeeded + rc.errored}, processing {rc.processing})")
+            continue
+        over = []
+        for r in client.messages.batches.results(b["id"]):
+            cid = b["ids"][int(r.custom_id[1:])]
+            if r.result.type != "succeeded":
+                continue                       # errored / expired: left out of "done", re-sent next run
+            msg = r.result.message
+            state["usage"]["in"] += msg.usage.input_tokens; state["usage"]["out"] += msg.usage.output_tokens
+            if msg.stop_reason == "refusal":
+                state["done"][cid] = None; continue
+            try:
+                d = json.loads(next(x.text for x in msg.content if x.type == "text"))
+                s = {"plain_english": d["plain_english"].strip(), "use_today": d["use_today"].strip()}
+            except Exception:
+                continue
+            state["done"][cid] = s
+            if words_of(s) > MAX_WORDS:
+                over.append(cid)
+        # anything over the cap: re-asked one at a time (normal price, few cards)
+        for cid in over:
+            s, u = shorten(client, model, cards[cid], state["done"][cid])
+            state["done"][cid] = s
+            if u:
+                state["usage"]["in"] += u.input_tokens * 2; state["usage"]["out"] += u.output_tokens * 2  # x2: not discounted
+        b["collected"] = True
+        STATE.write_text(json.dumps(state))
+        print(f"collected batch {b['id']}: {len(b['ids'])} cards, {len(over)} shortened", flush=True)
+
+
+def write_outputs(state, cards, model):
+    """One file per work: app/data/summaries/<work>.json (the app loads it with the work's cards)."""
+    label, pin, pout, _ = MODELS[model]
+    by_work = {}
+    for cid, s in state["done"].items():
+        if s and cid in cards:
+            by_work.setdefault(cards[cid]["work_id"], {})[cid] = s
+    OUT.mkdir(parents=True, exist_ok=True)
+    for wid, m in by_work.items():
+        (OUT / f"{wid}.json").write_text(json.dumps(
+            {"model": model, "model_label": label, "max_words": MAX_WORDS, "cards": m}, ensure_ascii=False, separators=(",", ":")))
+    u = state["usage"]
+    cost = (u["in"] / 1e6 * pin + u["out"] / 1e6 * pout) / 2      # batch price
+    print(f"wrote summaries for {sum(len(m) for m in by_work.values())} cards in {len(by_work)} works; "
+          f"spent ≈ ${cost:.2f}")
+
+
 if __name__ == "__main__":
     if "--sample" in sys.argv:
         sample()
+    elif "--trial" in sys.argv:
+        trial()
+    elif "--all" in sys.argv:
+        run_all()
     elif "--pick" in sys.argv:
         for c in pick_sample():
             print(c["_pool"], c["id"], c["words"])
