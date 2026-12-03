@@ -197,6 +197,21 @@ def shorten(client, model: str, c: dict, s: dict):
     return s, resp.usage
 
 
+def trim_to_cap(s: dict) -> dict:
+    s = dict(s)
+    for key in ("use_today", "plain_english"):
+        while words_of(s) > MAX_WORDS:
+            sents = re.split(r"(?<=[.!?])\s+", s[key])
+            if len(sents) <= 1:
+                break
+            s[key] = " ".join(sents[:-1])
+    if words_of(s) > MAX_WORDS:        # one very long sentence: hard cut at the cap
+        w = s["use_today"].split()
+        keep = max(0, MAX_WORDS - len(s["plain_english"].split()))
+        s["use_today"] = " ".join(w[:keep]).rstrip(",;:") + "…"
+    return s
+
+
 def trial(n=50):
     """The 50-card sample again, chosen model only, with the current cap: measures length + cost."""
     client = make_client()
@@ -225,20 +240,31 @@ def trial(n=50):
 STATE = ROOT / "cache" / "summaries_state.json"
 
 
-def run_all(model: str = DEFAULT_MODEL, chunk: int = 10000):
+def run_all(model: str = DEFAULT_MODEL, chunk: int = 10000, limit: int | None = None, state_path: Path | None = None):
     """Summarize every card (garbled scan cards skipped) with the Message Batches API.
     Resumable: progress is kept in cache/summaries_state.json, finished cards are never re-sent."""
     from anthropic.types.message_create_params import MessageCreateParamsNonStreaming
     from anthropic.types.messages.batch_create_params import Request
+    global STATE
+    if state_path:
+        STATE = state_path
+    STATE.parent.mkdir(parents=True, exist_ok=True)
     client = make_client()
     label, pin, pout, extra = MODELS[model]
     state = json.loads(STATE.read_text()) if STATE.exists() else {"model": model, "batches": [], "done": {}, "usage": {"in": 0, "out": 0}}
     cards = {c["id"]: c for c in all_cards() if not looks_garbled(c["text"])}
+    if limit:
+        cards = dict(list(cards.items())[:limit])
     # 1) collect results of batches that already finished
     collect(client, state, cards, model)
     todo = [cid for cid in cards if cid not in state["done"]]
     pending = [b for b in state["batches"] if not b.get("collected")]
     if not todo and not pending:
+        if limit:   # test run: show results, don't write app files
+            u = state["usage"]; cost = (u["in"] / 1e6 * pin + u["out"] / 1e6 * pout) / 2
+            lens = [words_of(v) for v in state["done"].values() if v]
+            print(f"TEST OK: {len(lens)} summaries, words avg {sum(lens)/max(1,len(lens)):.0f} max {max(lens or [0])}, cost ${cost:.4f}")
+            return
         write_outputs(state, cards, model); return
     if pending:
         print(f"{len(pending)} batch(es) still running; {len(todo)} cards not yet sent. Run again later.")
@@ -285,12 +311,10 @@ def collect(client, state, cards, model):
             state["done"][cid] = s
             if words_of(s) > MAX_WORDS:
                 over.append(cid)
-        # anything over the cap: re-asked one at a time (normal price, few cards)
+        # anything over the cap (about 1 in 20): trimmed at the last whole sentence that fits.
+        # Free and instant; re-asking ~4,000 cards one by one would take hours at full price.
         for cid in over:
-            s, u = shorten(client, model, cards[cid], state["done"][cid])
-            state["done"][cid] = s
-            if u:
-                state["usage"]["in"] += u.input_tokens * 2; state["usage"]["out"] += u.output_tokens * 2  # x2: not discounted
+            state["done"][cid] = trim_to_cap(state["done"][cid])
         b["collected"] = True
         STATE.write_text(json.dumps(state))
         print(f"collected batch {b['id']}: {len(b['ids'])} cards, {len(over)} shortened", flush=True)
@@ -320,6 +344,8 @@ if __name__ == "__main__":
         trial()
     elif "--all" in sys.argv:
         run_all()
+    elif "--test-batch" in sys.argv:     # 20 cards through the real batch path; run again to collect
+        run_all(limit=20, state_path=ROOT / "cache" / "summaries_test_state.json")
     elif "--pick" in sys.argv:
         for c in pick_sample():
             print(c["_pool"], c["id"], c["words"])

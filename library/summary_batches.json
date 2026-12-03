@@ -1,0 +1,54 @@
+{
+ "note": "Haiku 5.5 summary batches (Message Batches API, results kept 29 days). Each batch holds a run of cards in the order pipeline/summarize.py lists them (garbled scan cards skipped).",
+ "model": "claude-haiku-5-5",
+ "batches": [
+  {
+   "id": "msgbatch_01DRQWnEniAN4HfTzkcNCGnJ",
+   "count": 10000,
+   "first": "augustine-confessions:1",
+   "last": "hc06-poems-and-songs:594"
+  },
+  {
+   "id": "msgbatch_01CPVchTV58GXrLjN6FjXgho",
+   "count": 10000,
+   "first": "hc06-poems-and-songs:595",
+   "last": "hc16-stories-from-the-thousand-and-one-nights:447"
+  },
+  {
+   "id": "msgbatch_01HSgA3bAmHLkuoPL5JtpxKy",
+   "count": 10000,
+   "first": "hc16-stories-from-the-thousand-and-one-nights:448",
+   "last": "hc24-on-the-revolution-in-france:552"
+  },
+  {
+   "id": "msgbatch_0167kBJ88Gh5yN6K8FL9yZbD",
+   "count": 10000,
+   "first": "hc24-on-the-revolution-in-france:553",
+   "last": "hc33-an-account-of-egypt:100"
+  },
+  {
+   "id": "msgbatch_01R8fqVWz4ZZB5ZaeDZeQLGC",
+   "count": 10000,
+   "first": "hc33-an-account-of-egypt:101",
+   "last": "hc42-poems-2-2-2-2-2-2-2-2-2-2-2-2-2-2:5"
+  },
+  {
+   "id": "msgbatch_017c5vgb7V7Xude4MtyLVd6K",
+   "count": 10000,
+   "first": "hc42-poems-2-2-2-2-2-2-2-2-2-2-2-2-2-2:6",
+   "last": "hc51-lecture-prose-fiction:33"
+  },
+  {
+   "id": "msgbatch_01X8S9ogSJYQWMriXfggko1Q",
+   "count": 10000,
+   "first": "hc51-lecture-prose-fiction:34",
+   "last": "plutarch-lives:4725"
+  },
+  {
+   "id": "msgbatch_01VPU5bYrZWotAD4pTz9q7bE",
+   "count": 7926,
+   "first": "plutarch-lives:4726",
+   "last": "xenophon-memorabilia:587"
+  }
+ ]
+}
