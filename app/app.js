@@ -206,7 +206,14 @@ function citation(card) {
   return `— ${card.author}, ${card.work}${card.loc ? ` (${card.loc})` : ""}${tr}. ${card.rights?.label || ""}. ${card.source_url}`;
 }
 async function shareCard(card) {
-  const text = `${card.text}\n\n${citation(card)}`;
+  // Passage + source first, then the AI modern reading (labelled as AI so it's never mistaken for the original)
+  const m = card.modern;
+  const modern = m && (m.plain_english || m.use_today)
+    ? `\n\n— Modern reading (AI summary, ${m.model || "AI"}) —` +
+      (m.plain_english ? `\n\nIn plain English: ${m.plain_english}` : "") +
+      (m.use_today ? `\n\nUse it today: ${m.use_today}` : "")
+    : "";
+  const text = `${card.text}\n\n${citation(card)}${modern}`;
   try {
     if (navigator.share) { await navigator.share({ title: card.title, text }); return; }
   } catch (e) { if (e.name === "AbortError") return; }
